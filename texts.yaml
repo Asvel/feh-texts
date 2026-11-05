@@ -74183,6 +74183,62 @@ MSID - Skill:
       - 反攻隊形
       - 反攻队形
       - Counter Fighter
+  反攻隊形・見切反撃:
+    .:
+      - 反攻隊形・見切反撃
+      - 反攻隊形・識破反擊
+      - 反攻队形・识破反击
+      - Counter Savvy
+    H:
+      - |-
+        敵から攻撃された時、または、
+        戦闘開始時、自身のＨＰが２５％以上の時、
+        戦闘中、敵の攻撃、速さ、守備、魔防－４、
+        自分は、
+        与えるダメージ＋攻撃の２０％（範囲奥義を除く）、
+        受けるダメージ－攻撃の２０％（範囲奥義を除く）、
+        反撃不可を無効、かつ
+        攻撃時に発動する奥義を装備している時、戦闘中、
+        敵の最初の「攻撃前」と
+        敵の最初の「追撃前」に自分の奥義発動カウント－２
+      - |-
+        受到敵人攻擊時，
+        或戰鬥開始時，自身ＨＰ在２５％以上，
+        戰鬥中，敵人的攻擊、速度、防守、魔防－４，
+        自己給予的傷害＋（攻擊×２０％）（範圍奧義除外），
+        自己所受傷害－（攻擊×２０％）（範圍奧義除外），
+        抵銷無法反擊狀態，
+        且若裝備有在攻擊時發動的奧義，戰鬥中，
+        在敵人初次「攻擊前」
+        及在敵人初次「追擊前」，自身奧義發動計量－２
+      - |-
+        受到敌人攻击时，
+        或战斗开始时，自身ＨＰ在２５％以上，
+        战斗中，敌人的攻击、速度、防守、魔防－４，
+        自己给予的伤害＋（攻击×２０％）（范围奥义除外），
+        自己所受伤害－（攻击×２０％）（范围奥义除外），
+        抵消无法反击状态，
+        且若装备有在攻击时发动的奥义，战斗中，
+        在敌人初次「攻击前」
+        及在敌人初次「追击前」，自身奥义发动计量－２
+      - |-
+        If foe initiates combat or unit's HP ≥ 25% at
+        start of combat, inflicts Atk/Spd/Def/Res-4 on
+        foe, deals damage = 20% of unit's Atk
+        (excluding area-of-effect Specials), reduces
+        damage from foe's attacks by 20% of unit's Atk
+        (excluding area-of-effect Specials), and
+        neutralizes effects that prevent unit's
+        counterattacks during combat, and also,
+        if unit's attack can trigger unit's Special, grants
+        Special cooldown count-2 to unit before foe's
+        first attack and before foe's first follow-up
+        attack during combat.
+    SEARCH:
+      - 反攻隊形･見切反撃
+      - 反攻隊形･識破反擊
+      - 反攻队形･识破反击
+      - Counter Savvy
   反竜穿:
     .:
       - 反竜穿
@@ -164815,6 +164871,148 @@ MSID - Skill:
       - 止水4
       - 止水4
       - Still Water 4
+  止水雷轟の構え:
+    .:
+      - 止水雷轟の構え
+      - 止水雷轟架勢
+      - 止水雷轰架势
+      - Storm's Eye
+    H:
+      - |-
+        $a奥義発動時、守備の値を奥義ダメージに加算
+
+        敵から攻撃された時、距離に関係なく反撃、かつ
+        戦闘中、【神速追撃：ダメージ１００％】を発動
+
+        自分と、自身を中心とした縦３列と横３列の味方は、
+        戦闘中、攻撃、速さ、守備、魔防＋５、弱化を無効、
+        敵の奥義発動カウント変動量＋を無効、かつ
+        自身の奥義発動カウント変動量－を無効
+
+        戦闘中、受けた攻撃のダメージを４０％軽減
+        （範囲奥義を除く）
+
+        戦闘中、敵の追撃のダメージを最大１に軽減する
+        （この効果は、下記のいずれかの場合のみ発動
+        　Ａ：自分と敵のマスの距離が４以上で
+        　　　敵から攻撃された戦闘
+        　Ｂ：各ターンについて、このスキル所持者が
+        　　　「自分と敵のマスの距離が３以下で
+        　　　敵から攻撃された」最初と２回目の戦闘）
+
+        【神速追撃：ダメージ１００％】
+        自分の通常の追撃の直後、さらに追撃が発動する
+        神速追撃で与えるダメージは通常の攻撃時の１００％
+        （自分が追撃できない時は、通常の追撃のタイミングで発動）
+        （神速追撃は追撃として扱い、
+        　「ダメージを◯◯％軽減」等の対象となる、ただし、
+        　追撃不可、２回攻撃の効果は受けない）
+        （同系統効果複数時、最大値適用）
+      - |-
+        $a發動奧義時，增加防守數值的奧義傷害
+
+        受到敵人攻擊時，可無視距離進行反擊，
+        且戰鬥中發動【神速追擊：傷害１００％】
+
+        自己和位於自身縱向３列及橫向３列內的我方，
+        戰鬥中的攻擊、速度、防守、魔防＋５，抵銷弱化狀態，
+        抵銷敵人的奧義發動計量變化量＋，
+        並抵銷自己的奧義發動計量變化量－
+
+        將戰鬥中受到的攻擊傷害降低４０％
+        （範圍奧義除外）
+
+        戰鬥中，將敵人的追擊傷害降低至最大１
+        （此效果只會在下列任一情況下發動
+        　Ａ：自己和敵人的格子距離為４以上
+        　　　受到敵人攻擊的戰鬥
+        　Ｂ：在各回合中，持有此技能者
+        　　　「自己和敵人的格子距離為３以下
+        　　　受到敵人攻擊」的初次及第２次戰鬥）
+
+        【神速追擊：傷害１００％】
+        於自己的一般追擊後，立刻發動額外追擊
+        透過神速追擊給予的傷害為一般攻擊時的１００％
+        （自己無法追擊時，將於一般追擊的時間點發動）
+        （神速追擊將被視為追擊，
+        　會受「傷害降低◯◯％」等效果影響，
+        　但不受無法追擊、攻擊２次的效果影響）
+        （若有多個相同系統效果，僅取最大值）
+      - |-
+        $a发动奥义时，增加防守数值的奥义伤害
+
+        受到敌人攻击时，可无视距离进行反击，
+        且战斗中发动【神速追击：伤害１００％】
+
+        自己和位于自身纵向３列及横向３列内的我方，
+        战斗中的攻击、速度、防守、魔防＋５，抵消弱化状态，
+        抵消敌人的奥义发动计量变化量＋，
+        并抵消自己的奥义发动计量变化量－
+
+        将战斗中受到的攻击伤害降低４０％
+        （范围奥义除外）
+
+        战斗中，将敌人的追击伤害降低至最大１
+        （此效果只会在下列任一情况下发动
+        　Ａ：自己和敌人的格子距离为４以上
+        　　　受到敌人攻击的战斗
+        　Ｂ：在各回合中，持有此技能者
+        　　　「自己和敌人的格子距离为３以下
+        　　　受到敌人攻击」的初次及第２次战斗）
+
+        【神速追击：伤害１００％】
+        于自己的一般追击后，立刻发动额外追击
+        透过神速追击给予的伤害为一般攻击时的１００％
+        （自己无法追击时，将于一般追击的时间点发动）
+        （神速追击将被视为追击，
+        　会受「伤害降低◯◯％」等效果影响，
+        　但不受无法追击、攻击２次的效果影响）
+        （若有多个相同系统效果，仅取最大值）
+      - |-
+        $aWhen Special triggers, boosts damage by
+        unit's Def.
+
+        If foe initiates combat, unit can counterattack
+        regardless of foe's range and triggers
+        【Potent Follow 100%】during combat.
+
+        For unit and allies within 3 rows or 3 columns
+        centered on unit, grants Atk/Spd/Def/Res+5,
+        neutralizes penalties, and neutralizes effects
+        that grant "Special cooldown charge +X" to foe
+        or inflict "Special cooldown charge -X" on unit
+        or ally during combat.
+
+        Reduces damage from foe's attacks during
+        combat by 40% (excluding area-of-effect
+        Specials).
+
+        If foe initiates combat and the number of
+        spaces from unit's space to foe's space ≥ 4,
+        or if it is unit's first or second combat this turn
+        initiated by foe where the number of spaces
+        from unit's space to foe's space ≤ 3, reduces
+        damage from foe's follow-up attack to a
+        maximum of 1 during combat.
+
+        【Potent Follow 100%】
+        Triggers an additional follow-up attack
+        immediately after unit's standard follow-up
+        attack and deals damage = 100% of
+        unit's normal attack damage (if unit cannot
+        make a follow-up attack, this effect triggers
+        when the standard follow-up attack would
+        occur; this effect is treated like a follow-up
+        attack, so effects like "reduce damage by
+        X%" still apply, but this effect is not affected
+        by effects that prevent follow-ups or
+        "attacks twice" effects; only highest
+        value applied; does not stack).
+    SEARCH:
+      - 止水雷轟の構え
+      - 止水雷轟架勢
+      - 止水雷轰架势
+      - Storm's Eye
   正々堂々の剣:
     .:
       - 正々堂々の剣
@@ -187792,6 +187990,181 @@ MSID - Skill:
       - 草耙+
       - 草耙+
       - Kumade+
+  熱き猛将の斧:
+    .:
+      - 熱き猛将の斧
+      - 熱血猛將之斧
+      - 热血猛将之斧
+      - Brash Axe
+    H:
+      - |-
+        $a奥義が発動しやすい（発動カウント－１）
+
+        自軍ターン開始時、および、敵軍ターン開始時、
+        自分と周囲２マス以内の味方の
+        守備、魔防＋６、【真強化増幅】、
+        「受けた範囲奥義のダメージを８０％軽減
+        　（巨影の範囲奥義を除く）」、
+        「戦闘中、絶対追撃」を付与（１ターン）
+
+        ターン開始時、自分の攻撃、守備、魔防の【大器】＋２
+
+        戦闘中、敵から攻撃を受けていたら、
+        戦闘後、自分の攻撃、守備、魔防の【大器】＋４
+
+        戦闘中、攻撃、守備、魔防＋１６、
+        与えるダメージ＋２５（範囲奥義を除く）、
+        受けるダメージ－１５
+        （範囲奥義を含む（巨影の範囲奥義は除く））、
+        さらに、敵の奥義による攻撃で
+        受けるダメージ－１５
+        （範囲奥義を含む（巨影の範囲奥義は除く））、
+        自分の最初の攻撃前に奥義発動カウント－１、
+        自分の最初の追撃前に奥義発動カウント－１
+
+        （このスキルによる【大器】の上限は２０）
+
+        【真強化増幅】
+        戦闘中、攻撃、速さ、守備、魔防が
+        自分と周囲２マス以内にいる味方のうち
+        強化が最も高い値だけ上昇（能力値ごとに計算、１ターン）
+
+        【大器】
+        マップ終了時まで、【大器】＋○の値を
+        指定の能力に加算する
+
+        （【大器】は、
+        　各スキルの上限を超えて加算されない、
+        　加算後の能力値の上限は９９、
+        　有利な状態としては扱わない）
+      - |-
+        $a容易發動奧義（發動計量－１）
+
+        我軍回合及敵軍回合開始時，
+        自己和周圍２格內的我方單位
+        防守及魔防＋６，並賦予【真強化增幅】、
+        「受到的範圍奧義傷害降低８０％
+        （巨影的範圍奧義除外）」、
+        「戰鬥中必定可進行追擊」的效果（１回合）
+
+        回合開始時，自己的攻擊、防守、魔防的【大器】＋２
+
+        戰鬥中，若受到敵人攻擊，
+        戰鬥後，自己的攻擊、防守、魔防的【大器】＋４
+
+        戰鬥中的攻擊、防守、魔防＋１６，
+        給予的傷害＋２５（範圍奧義除外），
+        所受傷害－１５
+        （包括範圍奧義（巨影的範圍奧義除外）），
+        受到敵人奧義攻擊的傷害再－１５
+        （包括範圍奧義（巨影的範圍奧義除外）），
+        自己在初次攻擊前奧義發動計量－１，
+        自己在初次追擊前奧義發動計量－１
+
+        （受此技能影響的【大器】上限為２０）
+
+        【真強化增幅】
+        戰鬥中的攻擊、速度、防守、魔防提升
+        （提升數值為：自己和周圍２格內的我方單位當中
+        　最高的強化值）（依能力值不同分開計算，１回合）
+
+        【大器】
+        依【大器】＋○的數值提升指定能力，
+        直到地圖結束
+
+        （【大器】的提升值
+        　不會超越各技能的上限，
+        　提升後的能力值上限為９９。
+        　不會被視為有利的狀態）
+      - |-
+        $a容易发动奥义（发动计量－１）
+
+        我军回合及敌军回合开始时，
+        自己和周围２格内的我方单位
+        防守及魔防＋６，并赋予【真强化增幅】、
+        「受到的范围奥义伤害降低８０％
+        （巨影的范围奥义除外）」、
+        「战斗中必定可进行追击」的效果（１回合）
+
+        回合开始时，自己的攻击、防守、魔防的【大器】＋２
+
+        战斗中，若受到敌人攻击，
+        战斗后，自己的攻击、防守、魔防的【大器】＋４
+
+        战斗中的攻击、防守、魔防＋１６，
+        给予的伤害＋２５（范围奥义除外），
+        所受伤害－１５
+        （包括范围奥义（巨影的范围奥义除外）），
+        受到敌人奥义攻击的伤害再－１５
+        （包括范围奥义（巨影的范围奥义除外）），
+        自己在初次攻击前奥义发动计量－１，
+        自己在初次追击前奥义发动计量－１
+
+        （受此技能影响的【大器】上限为２０）
+
+        【真强化增幅】
+        战斗中的攻击、速度、防守、魔防提升
+        （提升数值为：自己和周围２格内的我方单位当中
+        　最高的强化值）（依能力值不同分开计算，１回合）
+
+        【大器】
+        依【大器】＋○的数值提升指定能力，
+        直到地图结束
+
+        （【大器】的提升值
+        　不会超越各技能的上限，
+        　提升后的能力值上限为９９。
+        　不会被视为有利的状态）
+      - |-
+        $aAccelerates Special trigger (cooldown count-1).
+
+        At start of player phase or enemy phase, grants
+        Def/Res+6,【Fringe Bonus】, "reduces damage
+        from area-of-effect Specials by 80% (excluding
+        Røkkr area-of-effect Specials)," and "unit makes
+        a guaranteed follow-up attack during combat"
+        to unit and allies within 2 spaces of unit for
+        1 turn.
+
+        At start of turn, grants Atk/Def/Res
+        【Great Talent】+2 to unit.
+
+        If unit was attacked by foe during combat,
+        grants Atk/Def/Res【Great Talent】+4 to unit
+        after combat.
+
+        Grants Atk/Def/Res+16 to unit, unit deals +25
+        damage (excluding area-of-effect Specials),
+        reduces damage from foe's attacks by 15
+        (including area-of-effect Specials; excluding
+        Røkkr area-of-effect Specials), reduces
+        damage from foe's Specials by an additional 15
+        (including area-of-effect Specials; excluding
+        Røkkr area-of-effect Specials), and grants
+        Special cooldown count-1 to unit before unit's
+        first attack and before unit's first follow-up
+        attack during combat.
+
+        (This skill grants max of【Great Talent】+20.)
+
+        【Fringe Bonus】
+        Grants bonus to Atk/Spd/Def/Res during
+        combat = highest bonus on each stat between
+        unit and allies within 2 spaces of unit for 1 turn.
+        Calculates each stat bonus independently.
+
+        【Great Talent】
+        Adds value of Great Talent (+X) to specified
+        stats (until end of battle; max value of X is
+        determined by the stat reaching the limit of 99,
+        each stat calculated separately and cannot
+        exceed max value for each skill; stat increases
+        are not treated as Bonus effects).
+    SEARCH:
+      - 熱き猛将の斧
+      - 熱血猛將之斧
+      - 热血猛将之斧
+      - Brash Axe
   熱帯魚の本:
     .:
       - 熱帯魚の本
@@ -232835,6 +233208,113 @@ MSID - Skill:
         move to the nearest spaces that are within unit's
         range from that foe (unless space is impassable
         terrain).
+  紋章ヘクトル:
+    H:
+      - |-
+        $a奥義発動時、奥義発動カウント最大値×４を
+        奥義ダメージに加算（範囲奥義を除く）
+
+        敵から攻撃された時、
+        戦闘中、【神速追撃：ダメージ○％】を発動
+        （○は、自分が２回攻撃でない、かつ
+        　追撃ができない時は１００、それ以外は５０）
+
+        戦闘中、敵の追撃のダメージを最大１に軽減する
+        （この効果は、下記のいずれかの場合のみ発動
+        　Ａ：自分と敵のマスの距離が４以上で
+        　　　敵から攻撃された戦闘
+        　Ｂ：各ターンについて、このスキル所持者が
+        　　　「自分と敵のマスの距離が３以下で
+        　　　敵から攻撃された」最初の戦闘）
+
+        【神速追撃：ダメージ○％】
+        自分の通常の追撃の直後、さらに追撃が発動する
+        神速追撃で与えるダメージは通常の攻撃時の○％
+        （自分が追撃できない時は、通常の追撃のタイミングで発動）
+        （神速追撃は追撃として扱い、
+        　「ダメージを◯◯％軽減」等の対象となる、ただし、
+        　追撃不可、２回攻撃の効果は受けない）
+        （同系統効果複数時、最大値適用）
+      - |-
+        $a發動奧義時，增加奧義發動計量最大值×４的奧義傷害
+        （範圍奧義除外）
+
+        受到敵人攻擊時，
+        戰鬥中發動【神速追擊：傷害○％】
+        （○的數值為：自己無攻擊２次
+        　且無法追擊時為１００，若非上述情形時則為５０）
+
+        戰鬥中，將敵人的追擊傷害降低至最大１
+        （此效果只會在下列任一情況下發動
+        　Ａ：自己和敵人的格子距離為４以上
+        　　　受到敵人攻擊的戰鬥
+        　Ｂ：在各回合中，持有此技能者
+        　　　「自己和敵人的格子距離為３以下
+        　　　受到敵人攻擊」的初次戰鬥）
+
+        【神速追擊：傷害○％】
+        於自己的一般追擊後，立刻發動額外追擊
+        透過神速追擊給予的傷害為一般攻擊時的○％
+        （自己無法追擊時，將於一般追擊的時間點發動）
+        （神速追擊將被視為追擊，
+        　會受「傷害降低◯◯％」等效果影響，
+        　但不受無法追擊、攻擊２次的效果影響）
+        （若有多個相同系統效果，僅取最大值）
+      - |-
+        $a发动奥义时，增加奥义发动计量最大值×４的奥义伤害
+        （范围奥义除外）
+
+        受到敌人攻击时，
+        战斗中发动【神速追击：伤害○％】
+        （○的数值为：自己无攻击２次
+        　且无法追击时为１００，若非上述情形时则为５０）
+
+        战斗中，将敌人的追击伤害降低至最大１
+        （此效果只会在下列任一情况下发动
+        　Ａ：自己和敌人的格子距离为４以上
+        　　　受到敌人攻击的战斗
+        　Ｂ：在各回合中，持有此技能者
+        　　　「自己和敌人的格子距离为３以下
+        　　　受到敌人攻击」的初次战斗）
+
+        【神速追击：伤害○％】
+        于自己的一般追击后，立刻发动额外追击
+        透过神速追击给予的伤害为一般攻击时的○％
+        （自己无法追击时，将于一般追击的时间点发动）
+        （神速追击将被视为追击，
+        　会受「伤害降低◯◯％」等效果影响，
+        　但不受无法追击、攻击２次的效果影响）
+        （若有多个相同系统效果，仅取最大值）
+      - |-
+        $aWhen Special triggers, boosts damage by
+        unit's max Special cooldown count value × 4
+        (excluding area-of-effect Specials).
+
+        If foe initiates combat, triggers
+        【Potent Follow X%】during combat (if
+        unit cannot perform follow-up and attack twice,
+        X = 100; otherwise, X = 50).
+
+        If foe initiates combat and the number of
+        spaces from unit's space to foe's space ≥ 4,
+        or if it is unit's first combat this turn initiated by
+        foe where the number of spaces from unit's
+        space to foe's space ≤ 3, reduces damage from
+        foe's follow-up attack to a maximum of 1
+        during combat.
+
+        【Potent Follow X%】
+        Triggers an additional follow-up attack
+        immediately after unit's standard follow-up
+        attack and deals damage = X% of unit's normal
+        attack damage (if unit cannot make a follow-up
+        attack, this effect triggers when the standard
+        follow-up attack would occur; this effect is
+        treated like a follow-up attack, so effects like
+        "reduce damage by X%" still apply, but this
+        effect is not affected by effects that prevent
+        follow-ups or "attacks twice" effects; only
+        highest value applied; does not stack).
   紋章ベレト:
     H:
       - |-
@@ -261340,6 +261820,386 @@ MSID - Skill:
       - 親愛之花
       - 亲爱之花
       - Flower of Caring
+  角の睨み1:
+    .:
+      - 角の睨み１
+      - 角之瞪視１
+      - 角之瞪视１
+      - Piercing Glare 1
+    H:
+      - |-
+        自分の斜め方向１マスを敵は移動しづらくなる
+        （移動する際、移動をさらに＋１消費する。
+        　敵の移動タイプの基本移動力を超えて消費しない。
+        　「自分が移動可能な地形を平地のように移動可能」
+        　の効果はこの影響を受けない。
+        　同系統効果複数時、最大値適用）
+
+        戦闘中、攻撃、守備、魔防＋２
+      - |-
+        在自己斜對角方向的１格，敵人會變得較難移動
+        （移動時，移動會額外消耗１。
+        　不會消耗超越敵人移動方式的基本移動力。
+        　「可在自己能移動的地形如在平地般移動」
+        　的效果不受此效果影響。
+        　若有多個相同系統效果，僅取最大值）
+
+        戰鬥中的攻擊、防守、魔防＋２
+      - |-
+        在自己斜对角方向的１格，敌人会变得较难移动
+        （移动时，移动会额外消耗１。
+        　不会消耗超越敌人移动方式的基本移动力。
+        　「可在自己能移动的地形如在平地般移动」
+        　的效果不受此效果影响。
+        　若有多个相同系统效果，仅取最大值）
+
+        战斗中的攻击、防守、魔防＋２
+      - |-
+        Spaces diagonally adjacent to unit act as
+        difficult terrain for foes (moving over these
+        spaces costs +1 movement; does not apply
+        to "cannot be slowed by terrain" effects;
+        movement cost cannot exceed unit's allowed
+        movement; only highest value applied; does
+        not stack).
+
+        Grants Atk/Def/Res+2 to unit during combat.
+    SEARCH:
+      - 角の睨み1
+      - 角之瞪視1
+      - 角之瞪视1
+      - Piercing Glare 1
+  角の睨み2:
+    .:
+      - 角の睨み２
+      - 角之瞪視２
+      - 角之瞪视２
+      - Piercing Glare 2
+    H:
+      - |-
+        $a自分の斜め方向１マスを敵は移動しづらくなる
+        （移動する際、移動をさらに＋１消費する。
+        　敵の移動タイプの基本移動力を超えて消費しない。
+        　「自分が移動可能な地形を平地のように移動可能」
+        　の効果はこの影響を受けない。
+        　同系統効果複数時、最大値適用）
+
+        敵軍ターン開始時、自分と周囲１マス以内の味方に
+        【見切り・護られ不可】を付与（１ターン）
+
+        戦闘中、攻撃、守備、魔防＋５
+
+        【見切り・護られ不可】
+        【護られ不可】の効果を無効にする
+        （無効になるのは状態のみ、
+        　「自身の戦闘時、敵の護り手は発動しない」などの
+        　スキル効果は無効化しない）
+
+        【護られ不可】
+        自分は「護り手」で護られることができない状態異常
+        （敵の次回行動終了まで）
+      - |-
+        $a在自己斜對角方向的１格，敵人會變得較難移動
+        （移動時，移動會額外消耗１。
+        　不會消耗超越敵人移動方式的基本移動力。
+        　「可在自己能移動的地形如在平地般移動」
+        　的效果不受此效果影響。
+        　若有多個相同系統效果，僅取最大值）
+
+        敵軍回合開始時，賦予自己和周圍１格內的我方
+        【識破・無法被守護】的效果（１回合）
+
+        戰鬥中的攻擊、防守、魔防＋５
+
+        【識破・無法被守護】
+        抵銷【無法被守護】的效果
+        （抵銷範圍僅限狀態，
+        　不會抵銷「自己在戰鬥時，敵人的守護人不會發動」等
+        　技能效果）
+
+        【無法被守護】
+        自己無法被「守護人」守護的異常狀態
+        （直到敵人下次行動結束）
+      - |-
+        $a在自己斜对角方向的１格，敌人会变得较难移动
+        （移动时，移动会额外消耗１。
+        　不会消耗超越敌人移动方式的基本移动力。
+        　「可在自己能移动的地形如在平地般移动」
+        　的效果不受此效果影响。
+        　若有多个相同系统效果，仅取最大值）
+
+        敌军回合开始时，赋予自己和周围１格内的我方
+        【识破・无法被守护】的效果（１回合）
+
+        战斗中的攻击、防守、魔防＋５
+
+        【识破・无法被守护】
+        抵消【无法被守护】的效果
+        （抵消范围仅限状态，
+        　不会抵消「自己在战斗时，敌人的守护人不会发动」等
+        　技能效果）
+
+        【无法被守护】
+        自己无法被「守护人」守护的异常状态
+        （直到敌人下次行动结束）
+      - |-
+        $aSpaces diagonally adjacent to unit act as
+        difficult terrain for foes (moving over these
+        spaces costs +1 movement; does not apply
+        to "cannot be slowed by terrain" effects;
+        movement cost cannot exceed unit's allowed
+        movement; only highest value applied; does
+        not stack).
+
+        At start of enemy phase, grants
+        【Null Undefended】to unit and adjacent
+        allies for 1 turn.
+
+        Grants Atk/Def/Res+5 to unit during combat.
+
+        【Null Undefended】
+        Neutralizes effects of【Undefended】.
+        (Only the Undefended status is neutralized,
+        does not neutralize effects such as "when
+        unit is in combat, foes' Savior effects will
+        not trigger".)
+
+        【Undefended】
+        Unit cannot be protected by Savior through
+        their next action.
+    SEARCH:
+      - 角の睨み2
+      - 角之瞪視2
+      - 角之瞪视2
+      - Piercing Glare 2
+  角の睨み3:
+    .:
+      - 角の睨み３
+      - 角之瞪視３
+      - 角之瞪视３
+      - Piercing Glare 3
+    H:
+      - |-
+        $a自分の斜め方向１マスを敵は移動しづらくなる
+        （移動する際、移動をさらに＋１消費する。
+        　敵の移動タイプの基本移動力を超えて消費しない。
+        　「自分が移動可能な地形を平地のように移動可能」
+        　の効果はこの影響を受けない。
+        　同系統効果複数時、最大値適用）
+
+        敵軍ターン開始時、自分と周囲２マス以内の味方に
+        【見切り・護られ不可】を付与（１ターン）
+
+        戦闘中、攻撃、守備、魔防＋８
+
+        【見切り・護られ不可】
+        【護られ不可】の効果を無効にする
+        （無効になるのは状態のみ、
+        　「自身の戦闘時、敵の護り手は発動しない」などの
+        　スキル効果は無効化しない）
+
+        【護られ不可】
+        自分は「護り手」で護られることができない状態異常
+        （敵の次回行動終了まで）
+      - |-
+        $a在自己斜對角方向的１格，敵人會變得較難移動
+        （移動時，移動會額外消耗１。
+        　不會消耗超越敵人移動方式的基本移動力。
+        　「可在自己能移動的地形如在平地般移動」
+        　的效果不受此效果影響。
+        　若有多個相同系統效果，僅取最大值）
+
+        敵軍回合開始時，賦予自己和周圍２格內的我方
+        【識破・無法被守護】的效果（１回合）
+
+        戰鬥中的攻擊、防守、魔防＋８
+
+        【識破・無法被守護】
+        抵銷【無法被守護】的效果
+        （抵銷範圍僅限狀態，
+        　不會抵銷「自己在戰鬥時，敵人的守護人不會發動」等
+        　技能效果）
+
+        【無法被守護】
+        自己無法被「守護人」守護的異常狀態
+        （直到敵人下次行動結束）
+      - |-
+        $a在自己斜对角方向的１格，敌人会变得较难移动
+        （移动时，移动会额外消耗１。
+        　不会消耗超越敌人移动方式的基本移动力。
+        　「可在自己能移动的地形如在平地般移动」
+        　的效果不受此效果影响。
+        　若有多个相同系统效果，仅取最大值）
+
+        敌军回合开始时，赋予自己和周围２格内的我方
+        【识破・无法被守护】的效果（１回合）
+
+        战斗中的攻击、防守、魔防＋８
+
+        【识破・无法被守护】
+        抵消【无法被守护】的效果
+        （抵消范围仅限状态，
+        　不会抵消「自己在战斗时，敌人的守护人不会发动」等
+        　技能效果）
+
+        【无法被守护】
+        自己无法被「守护人」守护的异常状态
+        （直到敌人下次行动结束）
+      - |-
+        $aSpaces diagonally adjacent to unit act as
+        difficult terrain for foes (moving over these
+        spaces costs +1 movement; does not apply
+        to "cannot be slowed by terrain" effects;
+        movement cost cannot exceed unit's allowed
+        movement; only highest value applied; does
+        not stack).
+
+        At start of enemy phase, grants
+        【Null Undefended】to unit and allies
+        within 2 spaces of unit for 1 turn.
+
+        Grants Atk/Def/Res+8 to unit during combat.
+
+        【Null Undefended】
+        Neutralizes effects of【Undefended】.
+        (Only the Undefended status is neutralized,
+        does not neutralize effects such as "when
+        unit is in combat, foes' Savior effects will
+        not trigger".)
+
+        【Undefended】
+        Unit cannot be protected by Savior through
+        their next action.
+    SEARCH:
+      - 角の睨み3
+      - 角之瞪視3
+      - 角之瞪视3
+      - Piercing Glare 3
+  角の睨み4:
+    .:
+      - 角の睨み４
+      - 角之瞪視４
+      - 角之瞪视４
+      - Piercing Glare 4
+    H:
+      - |-
+        $aＨＰ＋７
+
+        自分の斜め方向１マスを敵は移動しづらくなる
+        （移動する際、移動をさらに＋１消費する。
+        　敵の移動タイプの基本移動力を超えて消費しない。
+        　「自分が移動可能な地形を平地のように移動可能」
+        　の効果はこの影響を受けない。
+        　同系統効果複数時、最大値適用）
+
+        敵軍ターン開始時、自分と周囲２マス以内の味方に
+        【見切り・護られ不可】を付与（１ターン）
+
+        戦闘中、攻撃、守備、魔防＋１１、
+        与えるダメージ＋７（範囲奥義を除く）、
+        受けるダメージ－７（範囲奥義を除く）、
+        戦闘後、７回復
+
+        【見切り・護られ不可】
+        【護られ不可】の効果を無効にする
+        （無効になるのは状態のみ、
+        　「自身の戦闘時、敵の護り手は発動しない」などの
+        　スキル効果は無効化しない）
+
+        【護られ不可】
+        自分は「護り手」で護られることができない状態異常
+        （敵の次回行動終了まで）
+      - |-
+        $aＨＰ＋７
+
+        在自己斜對角方向的１格，敵人會變得較難移動
+        （移動時，移動會額外消耗１。
+        　不會消耗超越敵人移動方式的基本移動力。
+        　「可在自己能移動的地形如在平地般移動」
+        　的效果不受此效果影響。
+        　若有多個相同系統效果，僅取最大值）
+
+        敵軍回合開始時，賦予自己和周圍２格內的我方
+        【識破・無法被守護】的效果（１回合）
+
+        戰鬥中的攻擊、防守、魔防＋１１，
+        給予的傷害＋７（範圍奧義除外），
+        所受傷害－７（範圍奧義除外），
+        戰鬥後回復ＨＰ７
+
+        【識破・無法被守護】
+        抵銷【無法被守護】的效果
+        （抵銷範圍僅限狀態，
+        　不會抵銷「自己在戰鬥時，敵人的守護人不會發動」等
+        　技能效果）
+
+        【無法被守護】
+        自己無法被「守護人」守護的異常狀態
+        （直到敵人下次行動結束）
+      - |-
+        $aＨＰ＋７
+
+        在自己斜对角方向的１格，敌人会变得较难移动
+        （移动时，移动会额外消耗１。
+        　不会消耗超越敌人移动方式的基本移动力。
+        　「可在自己能移动的地形如在平地般移动」
+        　的效果不受此效果影响。
+        　若有多个相同系统效果，仅取最大值）
+
+        敌军回合开始时，赋予自己和周围２格内的我方
+        【识破・无法被守护】的效果（１回合）
+
+        战斗中的攻击、防守、魔防＋１１，
+        给予的伤害＋７（范围奥义除外），
+        所受伤害－７（范围奥义除外），
+        战斗后回复ＨＰ７
+
+        【识破・无法被守护】
+        抵消【无法被守护】的效果
+        （抵消范围仅限状态，
+        　不会抵消「自己在战斗时，敌人的守护人不会发动」等
+        　技能效果）
+
+        【无法被守护】
+        自己无法被「守护人」守护的异常状态
+        （直到敌人下次行动结束）
+      - |-
+        $aGrants HP+7.
+
+        Spaces diagonally adjacent to unit act as
+        difficult terrain for foes (moving over these
+        spaces costs +1 movement; does not apply
+        to "cannot be slowed by terrain" effects;
+        movement cost cannot exceed unit's allowed
+        movement; only highest value applied; does
+        not stack).
+
+        At start of enemy phase, grants
+        【Null Undefended】to unit and allies
+        within 2 spaces of unit for 1 turn.
+
+        Grants Atk/Def/Res+11 to unit, unit deals +7
+        damage (excluding area-of-effect Specials),
+        and reduces damage from foe's attacks by 7
+        during combat (excluding area-of-effect
+        Specials), and restores 7 HP to unit after
+        combat.
+
+        【Null Undefended】
+        Neutralizes effects of【Undefended】.
+        (Only the Undefended status is neutralized,
+        does not neutralize effects such as "when
+        unit is in combat, foes' Savior effects will
+        not trigger".)
+
+        【Undefended】
+        Unit cannot be protected by Savior through
+        their next action.
+    SEARCH:
+      - 角の睨み4
+      - 角之瞪視4
+      - 角之瞪视4
+      - Piercing Glare 4
   角逐:
     .:
       - 角逐
@@ -389177,6 +390037,52 @@ MPID - Person:
       - 東山奈央(Nao Toyama)
       - 东山奈央(Nao Toyama)
       - Erica Lindbeck
+  紋章ヘクトル:
+    .:
+      - ヘクトル
+      - 海克托爾
+      - 海克托尔
+      - Hector
+    H:
+      - |-
+        異なるエレオス大陸に顕現した紋章士のひとり。
+        「熱き猛将の腕輪」に宿る。
+        （『ファイアーエムブレム　烈火の剣・エンゲージ』）
+      - |-
+        於另一個艾雷歐斯大陸顯現的紋章士之一。
+        寄宿於「熱血猛將的手鐲」中。
+        （登場作品：
+        　『ファイアーエムブレム　烈火の剣・ENGAGE』）
+      - |-
+        于另一个艾雷欧斯大陆显现的纹章士之一。
+        寄宿于「热血猛将的手镯」中。
+        （登场作品：
+        　『ファイアーエムブレム　烈火の剣・ENGAGE』）
+      - |-
+        One of the Emblems who were summoned to
+        another Elyos. Resides in the Bracelet of the
+        Brash General. Appears in Fire Emblem:
+        The Blazing Blade / Fire Emblem Engage.
+    HONOR:
+      - 天雷の紋章士
+      - 天雷紋章士
+      - 天雷纹章士
+      - Of Strength
+    ILLUST:
+      - 萩谷薫
+      - 萩谷薫(Kaoru HAGIYA)
+      - 萩谷薫(Kaoru HAGIYA)
+      - HAGIYA Kaoru (萩谷薫)
+    SEARCH:
+      - へくとる
+      - 海克托爾
+      - 海克托尔
+      - Hector
+    VOICE:
+      - 鳥海浩輔
+      - 鳥海浩輔(Kohsuke Toriumi)
+      - 鸟海浩辅(Kohsuke Toriumi)
+      - Patrick Seitz
   紋章ベレト:
     .:
       - ベレト
@@ -424051,6 +424957,17 @@ MDAID - Dress Accessory:
         A fierce-looking mask given to you
         by Rinkah. The Flame Tribe considers
         it to be a legendary item.
+  鬼人の仮面・金:
+    .:
+      - 鬼人の仮面・金
+      - 鬼人的面具・金
+      - 鬼人的面具・金
+      - Gold Oni Savage Mask
+    H:
+      - 紋章士英雄ヘクトルに勝利した証。
+      - 戰勝紋章士英雄海克托爾的證明。
+      - 战胜纹章士英雄海克托尔的证明。
+      - Proof of victory over Emblem Hector.
   魔女の仮面:
     .:
       - 魔女の仮面
@@ -474084,6 +475001,77 @@ MID:
             过关<第9部>第3章-第5节(超难)。
           - |-
             Clear Book IX, Chapter 3: Part 5 on Lunatic
+            difficulty. All four allies must survive.
+    M202611A:
+      A15:
+        H:
+          - |-
+            ＜第９部＞４章－１節ルナティックを
+            ４人全員生存でクリア。
+          - |-
+            在4人皆生存的狀態下
+            過關<第9部>第4章-第1節(超難)。
+          - |-
+            在4人皆生存的状态下
+            过关<第9部>第4章-第1节(超难)。
+          - |-
+            Clear Book IX, Chapter 4: Part 1 on Lunatic
+            difficulty. All four allies must survive.
+      A16:
+        H:
+          - |-
+            ＜第９部＞４章－２節ルナティックを
+            ４人全員生存でクリア。
+          - |-
+            在4人皆生存的狀態下
+            過關<第9部>第4章-第2節(超難)。
+          - |-
+            在4人皆生存的状态下
+            过关<第9部>第4章-第2节(超难)。
+          - |-
+            Clear Book IX, Chapter 4: Part 2 on Lunatic
+            difficulty. All four allies must survive.
+      A17:
+        H:
+          - |-
+            ＜第９部＞４章－３節ルナティックを
+            ４人全員生存でクリア。
+          - |-
+            在4人皆生存的狀態下
+            過關<第9部>第4章-第3節(超難)。
+          - |-
+            在4人皆生存的状态下
+            过关<第9部>第4章-第3节(超难)。
+          - |-
+            Clear Book IX, Chapter 4: Part 3 on Lunatic
+            difficulty. All four allies must survive.
+      A18:
+        H:
+          - |-
+            ＜第９部＞４章－４節ルナティックを
+            ４人全員生存でクリア。
+          - |-
+            在4人皆生存的狀態下
+            過關<第9部>第4章-第4節(超難)。
+          - |-
+            在4人皆生存的状态下
+            过关<第9部>第4章-第4节(超难)。
+          - |-
+            Clear Book IX, Chapter 4: Part 4 on Lunatic
+            difficulty. All four allies must survive.
+      A19:
+        H:
+          - |-
+            ＜第９部＞４章－５節ルナティックを
+            ４人全員生存でクリア。
+          - |-
+            在4人皆生存的狀態下
+            過關<第9部>第4章-第5節(超難)。
+          - |-
+            在4人皆生存的状态下
+            过关<第9部>第4章-第5节(超难)。
+          - |-
+            Clear Book IX, Chapter 4: Part 5 on Lunatic
             difficulty. All four allies must survive.
     NONE:
       - 現在、ミッションは存在しません。
@@ -586021,6 +587009,17 @@ MID:
         - 伊修瑪爾
         - 伊修玛尔
         - L & M Hero Battle
+    L0106:
+      .:
+        - ヘクトル
+        - 海克托爾
+        - 海克托尔
+        - Hector
+      HONOR:
+        - 天雷の紋章士
+        - 天雷紋章士
+        - 天雷纹章士
+        - Of Strength
     MJOLNIR:
       .:
         - ミョルニル
@@ -587975,6 +588974,11 @@ MID:
       - 另一個黎明
       - 另一个黎明
       - Light the Way
+    PB332:
+      - 天雷の紋章士
+      - 天雷紋章士
+      - 天雷纹章士
+      - Of Strength
     PC001:
       - 一石二鳥
       - 一石二鳥
@@ -598159,6 +599163,11 @@ MID:
         - 技能篇３３１
         - 技能篇３３１
         - Skill Studies 331
+      PB332:
+        - スキル編３３２
+        - 技能篇３３２
+        - 技能篇３３２
+        - Skill Studies 332
       PC001:
         - 超難問１
         - 超難題１
@@ -633917,6 +634926,26 @@ MID:
                 They encourage allies and cut straight
                 through enemy lines! Ally morale rises
                 until it turns into immense power!
+      v1010c:
+        legend:
+          01:
+            紋章ヘクトル:
+              - |-
+                勇烈(いさ)め、天雷の紋章士!前線で敵に睨み
+                を利かせ進攻を阻み、襲い来る敵は薙ぎ倒す!
+                エンゲージの加護で、反撃時に神速追撃発動!
+              - |-
+                勇烈、天雷紋章士！在前線威懾敵軍
+                以阻擋攻勢，並橫掃來襲的敵人！
+                利用結合的加護，在反擊時發動神速追擊！
+              - |-
+                勇烈、天雷纹章士！在前线威慑敌军
+                以阻挡攻势，并横扫来袭的敌人！
+                利用结合的加护，在反击时发动神速追击！
+              - |-
+                Glares at foes on the front line, halting
+                their advance! Engage triggers Potent
+                Follow when countering!
   TITLE:
     ASK:
       NAME:
@@ -657551,10 +658580,16 @@ MID:
         - 炽热燃烧吧！伟大的英雄
         - Heroes Aglow
       202610:
-        - 汝の道を選ぶのじゃ
-        - 選擇你的道路
-        - 选择你的道路
-        - Select Your Path
+        .:
+          - 汝の道を選ぶのじゃ
+          - 選擇你的道路
+          - 选择你的道路
+          - Select Your Path
+        01:
+          - 絆を紡ぐもの
+          - 締結情誼之人
+          - 缔结情谊之人
+          - That Which Unites
     TITLE:
       - 投票大戦
       - 投票大戰
