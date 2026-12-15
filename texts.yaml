@@ -83257,6 +83257,248 @@ MSID - Skill:
       - 夏夜夢之角
       - 夏夜梦之角
       - Raydream Horn
+  夏夜の夢の角R:
+    H:
+      - |-
+        戦闘中、攻撃＋１１、敵の攻撃－１１、
+        自分は、
+        与えるダメージ＋２５（範囲奥義を除く）、
+        敵の最初の攻撃前に自分の奥義発動カウント－２
+      - |-
+        戰鬥中的攻擊＋１１，敵人的攻擊－１１，
+        自己給予的傷害＋２５（範圍奧義除外），
+        在敵人初次攻擊前，自身奧義發動計量－２
+      - |-
+        战斗中的攻击＋１１，敌人的攻击－１１，
+        自己给予的伤害＋２５（范围奥义除外），
+        在敌人初次攻击前，自身奥义发动计量－２
+      - |-
+        Grants Atk+11 to unit, inflicts Atk-11 on foe,
+        unit deals +25 damage (excluding area-of-effect
+        Specials), and grants Special cooldown count-2
+        to unit before foe's first attack during combat.
+  夏夜の夢の角改:
+    H:
+      - |-
+        $a【化身・騎馬２】効果
+        攻撃＋３
+        【再移動（マス間の距離＋１、最大４）】を発動可能
+
+        自軍ターン開始時、および、敵軍ターン開始時、
+        自分と周囲２マス以内の味方に【状態奪取無効】、
+        【防壁】、【双界効果・盾】を付与（１ターン）、
+        このとき付与される【不利な状態異常】を無効化
+
+        戦闘中、攻撃＋６、敵の攻撃－６、自分は絶対追撃、
+        自分が受けるダメージ－１５（範囲奥義を除く）、
+        さらに、敵の奥義による攻撃で
+        自分が受けるダメージ－１５（範囲奥義を除く）
+
+        【化身・騎馬２】
+        ターン開始時、竜、獣以外の味方と隣接していない場合
+        化身状態になる（そうでない場合、化身状態を解除）
+        化身状態なら、攻撃＋２、かつ
+        戦闘中、敵の攻撃、守備が、
+        攻撃した側の移動前と移動後のマスの距離（最大３）＋３
+        だけ減少、かつ移動前と移動後のマスの距離が２以上の時、
+        戦闘中、自分が最初に受けた攻撃のダメージを３０％軽減
+
+        【再移動（マス間の距離＋１、最大４）】
+        自分から攻撃、補助、地形破壊の行動をした後、
+        直後に移動できる
+
+        移動できる距離は、
+        上記の行動前の移動前と移動後のマスの距離＋１
+        （最大４）
+
+        【状態奪取無効】
+        戦闘中、攻撃、速さ、守備、魔防＋４
+
+        この状態を受けている者に対して、
+        【エーギル奪取】などによる
+        　「敵が受けている【有利な状態】を付与」かつ
+        　「敵の【有利な状態】を解除」の効果が発動された時、
+        自分および他の対象への、その効果を無効化し、
+        敵の【有利な状態】を解除
+        （同時に付与される敵の【有利な状態】は解除されない）
+
+        【防壁】
+        射程１の敵は、自分の周囲１マス以内を
+        通過できない（すり抜けを持つ敵には無効）
+        射程２の敵は、自分の周囲２マス以内を
+        通過できない（すり抜けを持つ敵には無効）
+
+        【双界効果・盾】
+        戦闘中、守備、魔防＋４
+        各自軍ターン、各敵軍ターンそれぞれについて、
+        自身の最初の戦闘のみ、敵は追撃不可
+      - |-
+        $a【化身・騎馬２】效果
+        攻擊＋３
+        可發動【再移動（格子間的距離＋１，最大４）】
+
+        我軍回合及敵軍回合開始時，
+        賦予自己和周圍２格內的我方【狀態奪取無效】、
+        【防護屏障】、【雙界效果・盾】的效果（１回合），
+        抵銷於此時被附加的【不利的異常狀態】
+
+        戰鬥中攻擊＋６，敵人的攻擊－６，自己必定可進行追擊，
+        自己所受傷害－１５（範圍奧義除外），
+        自己受到敵人奧義攻擊的傷害再－１５（範圍奧義除外）
+
+        【化身・騎馬２】
+        回合開始時，若未與龍、獸以外的我方相鄰則為化身狀態
+        （若非上述情形，將解除化身狀態）
+        處於化身狀態時，攻擊＋２，
+        且戰鬥中，敵人的攻擊及防守下降
+        （下降數值為：
+        　攻擊方移動前與移動後的格子距離（最大３）＋３），
+        且移動前與移動後的格子距離若為２以上，
+        將自己在戰鬥中受到的第一發攻擊傷害降低３０％
+
+        【再移動（格子間的距離＋１，最大４）】
+        由自己發動攻擊、輔助及破壞地形的行動後，
+        可馬上移動
+
+        可移動的範圍為
+        上述行動前的移動前與移動後的格子距離＋１
+        （最大４）
+
+        【狀態奪取無效】
+        戰鬥中的攻擊、速度、防守、魔防＋４
+
+        對受到此狀態者，
+        發動【奪取埃基璐】等技能的
+        「賦予敵人受到的【有利的狀態】」以及
+        「解除敵人的【有利的狀態】」的效果時，
+        抵銷自己和其他目標的該效果，
+        並解除敵人的【有利的狀態】
+        （無法解除敵人於同一時間賦予的【有利的狀態】）
+
+        【防護屏障】
+        讓攻擊射程為１格的敵人無法穿越
+        自己周圍１格以內的格子（對持有穿越的敵人無效）
+        讓攻擊射程為２格的敵人無法穿越
+        自己周圍２格以內的格子（對持有穿越的敵人無效）
+
+        【雙界效果・盾】
+        戰鬥中的防守及魔防＋４
+        僅分別在我軍與敵軍的各回合當中，
+        自身於初次戰鬥時，敵方無法追擊
+      - |-
+        $a【化身・骑马２】效果
+        攻击＋３
+        可发动【再移动（格子间的距离＋１，最大４）】
+
+        我军回合及敌军回合开始时，
+        赋予自己和周围２格内的我方【状态夺取无效】、
+        【防护屏障】、【双界效果・盾】的效果（１回合），
+        抵消于此时被附加的【不利的异常状态】
+
+        战斗中攻击＋６，敌人的攻击－６，自己必定可进行追击，
+        自己所受伤害－１５（范围奥义除外），
+        自己受到敌人奥义攻击的伤害再－１５（范围奥义除外）
+
+        【化身・骑马２】
+        回合开始时，若未与龙、兽以外的我方相邻则为化身状态
+        （若非上述情形，将解除化身状态）
+        处于化身状态时，攻击＋２，
+        且战斗中，敌人的攻击及防守下降
+        （下降数值为：
+        　攻击方移动前与移动后的格子距离（最大３）＋３），
+        且移动前与移动后的格子距离若为２以上，
+        将自己在战斗中受到的第一发攻击伤害降低３０％
+
+        【再移动（格子间的距离＋１，最大４）】
+        由自己发动攻击、辅助及破坏地形的行动后，
+        可马上移动
+
+        可移动的范围为
+        上述行动前的移动前与移动后的格子距离＋１
+        （最大４）
+
+        【状态夺取无效】
+        战斗中的攻击、速度、防守、魔防＋４
+
+        对受到此状态者，
+        发动【夺取埃基璐】等技能的
+        「赋予敌人受到的【有利的状态】」以及
+        「解除敌人的【有利的状态】」的效果时，
+        抵消自己和其他目标的该效果，
+        并解除敌人的【有利的状态】
+        （无法解除敌人于同一时间赋予的【有利的状态】）
+
+        【防护屏障】
+        让攻击射程为１格的敌人无法穿越
+        自己周围１格以内的格子（对持有穿越的敌人无效）
+        让攻击射程为２格的敌人无法穿越
+        自己周围２格以内的格子（对持有穿越的敌人无效）
+
+        【双界效果・盾】
+        战斗中的防守及魔防＋４
+        仅分别在我军与敌军的各回合当中，
+        自身于初次战斗时，敌方无法追击
+      - |-
+        $aGrants Atk+3.
+        Enables【Canto (Dist. +1; Max ４)】.
+        Effect:【Beast (Cavalry 2)】
+
+        At start of player phase or enemy phase, grants
+        【Drain Cancel】,【Bulwark】, and
+        【Resonance: Shields】to unit and allies within
+        2 spaces of unit for 1 turn, and neutralizes any
+        Penalty that takes effect on unit or those allies
+        at this time.
+
+        Grants Atk+6 to unit, inflicts Atk-6 on foe, unit
+        makes a guaranteed follow-up attack, reduces
+        damage from foe's attacks by 15 (excluding
+        area-of-effect Specials), and reduces damage
+        from foe's Specials by an additional 15 during
+        combat (excluding area-of-effect Specials).
+
+        【Canto (Dist. +1; Max ４)】
+        After an attack, Assist skill, or structure
+        destruction, unit can move spaces = number
+        of spaces from start position to end position
+        of unit before the above, +1. (Max ４.)
+
+        【Beast (Cavalry 2)】
+        At start of turn, if unit is adjacent to only beast
+        or dragon allies or if unit is not adjacent to any
+        ally, unit transforms (otherwise, unit reverts).
+        If unit transforms, grants Atk+2 to unit, inflicts
+        Atk/Def-X on foe during combat (X = number
+        of spaces from start position to end position
+        of whoever initiated combat + 3; max 6), and
+        also, if X ≥ 5, reduces damage from foe's first
+        attack by 30% during combat.
+
+        【Drain Cancel】
+        Grants Atk/Spd/Def/Res+4 to unit during
+        combat.
+
+        When a foe triggers both "grants the Bonus
+        effects active on foe" and "neutralizes any
+        Bonus active on foe" effects from skills such
+        as Essence Drain on unit with this status active,
+        prevents those effects on unit and other targets
+        and neutralizes any Bonus effects active on
+        that foe (does not neutralize Bonus effects
+        applied at the same time).
+
+        【Bulwark】
+        Foes with Range = 1 cannot move through
+        spaces adjacent to unit (does not affect foes
+        with Pass skills). Foes with Range = 2 cannot
+        move through spaces within 2 spaces of unit
+        (does not affect foes with Pass skills).
+
+        【Resonance: Shields】
+        Grants Def/Res+4 during combat and the
+        following effect: "During unit's first combat
+        in player phase or enemy phase, foe cannot
+        make a follow-up attack."
   夏夜の悪夢の角:
     .:
       - 夏夜の悪夢の角
@@ -94824,6 +95066,151 @@ MSID - Skill:
       - 妖豔的夜之書
       - 妖艳的夜之书
       - Bewitching Tome
+  妹思いの兄の槍:
+    .:
+      - 妹思いの兄の槍
+      - 疼愛妹妹的哥哥之槍
+      - 疼爱妹妹的哥哥之枪
+      - Caring Lance
+    H:
+      - |-
+        $aターン開始時、および、
+        行動後（再移動が発動した時は再移動後）、
+        最も近い敵とその周囲２マス以内の敵の
+        攻撃、守備－７、
+        【混乱】、反撃不可の状態異常を付与
+        （敵の次回行動終了まで）
+
+        戦闘中、攻撃、速さ、守備、魔防＋１０、
+        受けるダメージ－１５（範囲奥義を除く）、
+        さらに、敵の奥義による攻撃で
+        受けるダメージ－１５（範囲奥義を除く）、
+        自分の攻撃でダメージを与えた時、７回復
+
+        【混乱】
+        戦闘中、攻撃、速さ、守備、魔防が
+        自分と周囲２マス以内にいる味方のうち
+        弱化が最も高い値だけ減少（能力値ごとに計算）
+      - |-
+        $a回合開始時及
+        行動後（發動再移動時則於再移動結束後），
+        離自己最近的敵人與其周圍２格內的敵人
+        攻擊及防守－７，
+        並附加【混亂】、無法反擊的異常狀態
+        （直到敵人下次行動結束）
+
+        戰鬥中的攻擊、速度、防守、魔防＋１０，
+        所受傷害－１５（範圍奧義除外），
+        受到敵人奧義攻擊的傷害再－１５（範圍奧義除外），
+        以自己的攻擊給予傷害時，回復ＨＰ７
+
+        【混亂】
+        戰鬥中的攻擊、速度、防守、魔防下降
+        （下降數值為：
+        　自己和周圍２格內的我方單位當中最高的弱化值）
+        （依能力值不同分開計算）
+      - |-
+        $a回合开始时及
+        行动后（发动再移动时则于再移动结束后），
+        离自己最近的敌人与其周围２格内的敌人
+        攻击及防守－７，
+        并附加【混乱】、无法反击的异常状态
+        （直到敌人下次行动结束）
+
+        战斗中的攻击、速度、防守、魔防＋１０，
+        所受伤害－１５（范围奥义除外），
+        受到敌人奥义攻击的伤害再－１５（范围奥义除外），
+        以自己的攻击给予伤害时，回复ＨＰ７
+
+        【混乱】
+        战斗中的攻击、速度、防守、魔防下降
+        （下降数值为：
+        　自己和周围２格内的我方单位当中最高的弱化值）
+        （依能力值不同分开计算）
+      - |-
+        $aAt start of turn, and after unit acts (if Canto
+        triggers, after Canto), inflicts Atk/Def-7,
+        【Sabotage】, and status preventing
+        counterattacks on closest foes and any foe
+        within 2 spaces of those foes through their
+        next actions.
+
+        Grants Atk/Spd/Def/Res+10 to unit, reduces
+        damage from foe's attacks by 15 (excluding
+        area-of-effect Specials), reduces damage from
+        foe's Specials by an additional 15 (excluding
+        area-of-effect Specials), and restores 7 HP to
+        unit when unit deals damage to foe during
+        combat.
+
+        【Sabotage】
+        Inflicts penalty on unit's Atk/Spd/Def/Res
+        during combat = highest penalty on each
+        stat between unit and allies within 2 spaces
+        of unit. Calculates each stat penalty
+        independently.
+    SEARCH:
+      - 妹思いの兄の槍
+      - 疼愛妹妹的哥哥之槍
+      - 疼爱妹妹的哥哥之枪
+      - Caring Lance
+  妹思いの兄の槍R:
+    H:
+      - |-
+        $a【再移動（マス間の距離＋１、最大４）】を発動可能
+
+        戦闘中、攻撃、速さ、守備、魔防＋５、
+        与えるダメージ＋２５（範囲奥義を除く）、
+        絶対追撃
+
+        【再移動（マス間の距離＋１、最大４）】
+        自分から攻撃、補助、地形破壊の行動をした後、
+        直後に移動できる
+
+        移動できる距離は、
+        上記の行動前の移動前と移動後のマスの距離＋１
+        （最大４）
+      - |-
+        $a可發動【再移動（格子間的距離＋１，最大４）】
+
+        戰鬥中的攻擊、速度、防守、魔防＋５，
+        給予的傷害＋２５（範圍奧義除外），
+        必定可進行追擊
+
+        【再移動（格子間的距離＋１，最大４）】
+        由自己發動攻擊、輔助及破壞地形的行動後，
+        可馬上移動
+
+        可移動的範圍為
+        上述行動前的移動前與移動後的格子距離＋１
+        （最大４）
+      - |-
+        $a可发动【再移动（格子间的距离＋１，最大４）】
+
+        战斗中的攻击、速度、防守、魔防＋５，
+        给予的伤害＋２５（范围奥义除外），
+        必定可进行追击
+
+        【再移动（格子间的距离＋１，最大４）】
+        由自己发动攻击、辅助及破坏地形的行动后，
+        可马上移动
+
+        可移动的范围为
+        上述行动前的移动前与移动后的格子距离＋１
+        （最大４）
+      - |-
+        $aEnables【Canto (Dist. +1; Max ４)】.
+
+        Grants Atk/Spd/Def/Res+5 to unit, unit deals
+        +25 damage (excluding area-of-effect Specials),
+        and unit makes a guaranteed follow-up attack
+        during combat.
+
+        【Canto (Dist. +1; Max ４)】
+        After an attack, Assist skill, or structure
+        destruction, unit can move spaces = number
+        of spaces from start position to end position
+        of unit before the above, +1. (Max ４.)
   始まりの鼓動1:
     .:
       - 始まりの鼓動１
@@ -143533,6 +143920,62 @@ MSID - Skill:
       - 攻擊魔防的十字牽制
       - 攻击魔防的十字牵制
       - Atk/Res Crux
+  攻撃魔防の吟詠:
+    .:
+      - 攻撃魔防の吟詠
+      - 攻擊魔防的吟詠
+      - 攻击魔防的吟咏
+      - Atk/Res Verse
+    H:
+      - |-
+        自分から攻撃した時、または、
+        周囲３マス以内に味方がいる時、
+        戦闘中、攻撃、魔防が
+        奥義発動カウントの最大値＋８だけ増加、
+        与えるダメージ＋奥義発動カウントの最大値×○
+        （範囲奥義を除く）
+        （○は、奥義発動時は５、そうでない時は３）、
+        最初に受けた攻撃と２回攻撃のダメージ－７、
+        自身の奥義発動カウント変動量－を無効
+      - |-
+        由自己發動攻擊時，
+        或周圍３格內有我方單位時，
+        戰鬥中的攻擊及魔防提升
+        （提升數值為：奧義發動計量最大值＋８），
+        給予的傷害＋（奧義發動計量最大值×○）
+        （範圍奧義除外）
+        （○的數值為：奧義發動時為５，若非上述情形時則為３），
+        將戰鬥中一開始受到的攻擊和攻擊２次的傷害－７，
+        抵銷自己的奧義發動計量變化量－
+      - |-
+        由自己发动攻击时，
+        或周围３格内有我方单位时，
+        战斗中的攻击及魔防提升
+        （提升数值为：奥义发动计量最大值＋８），
+        给予的伤害＋（奥义发动计量最大值×○）
+        （范围奥义除外）
+        （○的数值为：奥义发动时为５，若非上述情形时则为３），
+        将战斗中一开始受到的攻击和攻击２次的伤害－７，
+        抵消自己的奥义发动计量变化量－
+      - |-
+        If unit initiates combat or is within 3 spaces of
+        an ally, grants bonus to unit's Atk/Res = unit's
+        maximum Special cooldown count value + 8,
+        unit deals damage = unit's maximum Special
+        cooldown count value × X (excluding
+        area-of-effect Specials; when Special triggers,
+        X = 5; otherwise, X = 3), reduces damage from
+        foe's first attack by 7 ("first attack" normally
+        means only the first strike; for effects that
+        grant "unit attacks twice," it means the first and
+        second strikes), and neutralizes effects that
+        inflict "Special cooldown charge -X" on unit
+        during combat.
+    SEARCH:
+      - 攻撃魔防の吟詠
+      - 攻擊魔防的吟詠
+      - 攻击魔防的吟咏
+      - Atk/Res Verse
   攻撃魔防の大共謀1:
     .:
       - 攻撃魔防の大共謀１
@@ -168156,6 +168599,321 @@ MSID - Skill:
       - 純正･獨行俠
       - 纯正･独行侠
       - Matchless Wolf
+  正真・閉界:
+    .:
+      - 正真・閉界
+      - 純正・閉界
+      - 纯正・闭界
+      - Entombment
+    H:
+      - |-
+        $a奥義発動時、攻撃の○％を奥義ダメージに加算
+        （○は、敵が【不利な状態異常】を受けている時は８０、
+        　そうでない時は７０）
+
+        ターン開始時、および、
+        行動後（再移動が発動した時は再移動後）、
+        最も近い敵とその周囲２マス以内の敵の速さ、魔防－７、
+        【暗闘】、【混乱】を付与（敵の次回行動終了まで）
+
+        戦闘中、戦闘相手以外の敵軍のスキルを無効化、
+        攻撃を受けた時のダメージを○％軽減
+        （○は、自分から攻撃している時は４０＋
+        　敵の周囲２マス以内にいる【暗闘】が付与されている
+        　敵の数（戦闘相手を含む）×１０（最大８０）、
+        　そうでない時は４０、範囲奥義を除く）、
+        追撃の速さ条件を－１０した状態で
+        追撃の速さ条件を満たしている時
+        （絶対追撃、追撃不可は含まない）、
+        戦闘中、【神速追撃：ダメージ１００％】を発動
+
+        自分、または、マップ上の味方は、
+        自分から攻撃した戦闘後（【再攻撃】後を除く）、
+        その戦闘で戦闘相手に「暗闘効果」が発動していれば、
+        周囲○マス以内の敵に【再攻撃】が可能
+        （○は、再攻撃する自分または味方の射程＋１）
+        （自軍で１ターン１回のみ）
+        （「暗闘効果」は、【暗闘】やスキルの効果で
+        　戦闘相手以外の敵軍スキルを無効化している状態、
+        　ただし「○属性の敵軍スキルを無効化」などは含まない）
+
+        【暗闘】
+        戦闘中、自分以外の味方のスキルを無効化する状態異常
+
+        【混乱】
+        戦闘中、攻撃、速さ、守備、魔防が
+        自分と周囲２マス以内にいる味方のうち
+        弱化が最も高い値だけ減少（能力値ごとに計算）
+
+        【神速追撃：ダメージ１００％】
+        自分の通常の追撃の直後、さらに追撃が発動する
+        神速追撃で与えるダメージは通常の攻撃時の１００％
+        （自分が追撃できない時は、通常の追撃のタイミングで発動）
+        （神速追撃は追撃として扱い、
+        　「ダメージを◯◯％軽減」等の対象となる、ただし、
+        　追撃不可、２回攻撃の効果は受けない）
+        （同系統効果複数時、最大値適用）
+
+        【再攻撃】
+        自分から攻撃した戦闘後
+        （戦闘後スキル発動後、行動後スキルや再移動発動前、
+        　行動終了時までの【不利な状態異常】は解除される）、
+        再度、指定範囲内の敵を距離に関係なく攻撃できる
+
+        下記のいずれかの条件を満たしている時、反撃を受ける
+        （条件Ａ：敵が「距離に関係なく反撃」を持つ時
+        　条件Ｂ：自分と敵の射程が同じ時
+        　条件Ｃ：敵の射程が自分と敵の距離と同じ時）
+        スキル効果の射程の判定は、自分の武器の射程で判定、
+        スキルで参照する自分の移動前のマスや残り移動力は、
+        再攻撃前の状態を維持
+        移動不可、スタイル使用不可、地形破壊不可、
+        範囲奥義発動不可、戦闘後移動スキルは無効、
+        他の再攻撃効果の範囲と重複する敵に再攻撃を行った場合、
+        他の効果も含めて再攻撃を行ったものとする、
+        同系統効果重複時、最大値適用
+        飛空城の罠や予知の罠の効果を受けた時は発動しない、
+        英雄決闘では再攻撃の使用は自軍で１ターン１回のみ、
+        ロキの盤上遊戯では発動しない
+      - |-
+        $a發動奧義時，增加攻擊×○％的奧義傷害
+        （○的數值為：敵人受到【不利的異常狀態】時為８０，
+        　若非上述情形時則為７０）
+
+        回合開始時及
+        行動後（發動再移動時則於再移動結束後），
+        離自己最近的敵人與其周圍２格內的敵人速度及魔防－７，
+        並附加【暗鬥】、【混亂】的異常狀態
+        （直到敵人下次行動結束）
+
+        戰鬥中，抵銷來自戰鬥對手以外的敵軍技能，
+        所受到的攻擊傷害降低○％
+        （○的數值為：由自己發動攻擊時為４０＋
+        　對方周圍２格內被附加【暗鬥】的
+        　敵人數量（包含戰鬥對手）×１０（最大８０），
+        　若非上述情形時則為４０，範圍奧義除外），
+        在追擊的速度條件－１０的狀態下
+        滿足追擊的速度條件時
+        （不包含絕對追擊、無法追擊），
+        戰鬥中發動【神速追擊：傷害１００％】
+
+        自己或地圖上的我方，
+        由自己發動攻擊的戰鬥後（【再次攻擊】後除外），
+        若在此戰鬥中對戰鬥對手發動了「暗鬥效果」，
+        可對周圍○格內的敵人發動【再次攻擊】
+        （○的數值為：發動再次攻擊的自己或我方的射程＋１）
+        （我軍１回合僅能發動１次）
+        （「暗鬥效果」：在【暗鬥】或技能的效果下，
+        　抵銷來自戰鬥對手以外的敵軍技能的狀態，
+        　但不包含「抵銷來自○屬性的敵軍技能」等）
+
+        【暗鬥】
+        戰鬥中，抵銷來自自己以外的我方技能的異常狀態
+
+        【混亂】
+        戰鬥中的攻擊、速度、防守、魔防下降
+        （下降數值為：
+        　自己和周圍２格內的我方單位當中最高的弱化值）
+        （依能力值不同分開計算）
+
+        【神速追擊：傷害１００％】
+        於自己的一般追擊後，立刻發動額外追擊
+        透過神速追擊給予的傷害為一般攻擊時的１００％
+        （自己無法追擊時，將於一般追擊的時間點發動）
+        （神速追擊將被視為追擊，
+        　會受「傷害降低◯◯％」等效果影響，
+        　但不受無法追擊、攻擊２次的效果影響）
+        （若有多個相同系統效果，僅取最大值）
+
+        【再次攻擊】
+        由自己發動攻擊的戰鬥後
+        （戰鬥後技能發動後，行動後技能及再移動發動前，
+        　解除直到行動結束為止的【不利的異常狀態】），
+        可無視距離再次攻擊指定範圍內的敵人
+
+        滿足下列任一條件時，將受到反擊
+        （條件Ａ：敵人擁有「可無視距離進行反擊」時
+        　條件Ｂ：自己與敵人的射程相同時
+        　條件Ｃ：敵人射程和自己與敵人的距離相同時）
+        技能效果的射程判定以自己的武器射程判定，
+        技能參照的自己移動前的格子及剩餘移動力
+        維持再次攻擊前的狀態
+        無法移動，無法使用戰法，無法破壞地形，
+        無法發動範圍奧義，戰鬥後移動技能會無效，
+        再次攻擊與其他再次攻擊效果的範圍重疊的敵人時，
+        其他效果也會視為已進行再次攻擊，
+        若有多個相同系統效果，僅取最大值
+        受到飛空城陷阱及預知陷阱的效果時不會發動，
+        在英雄決鬥中，我軍１回合僅可使用１次再次攻擊，
+        在洛基的棋盤遊戲中則不會發動
+      - |-
+        $a发动奥义时，增加攻击×○％的奥义伤害
+        （○的数值为：敌人受到【不利的异常状态】时为８０，
+        　若非上述情形时则为７０）
+
+        回合开始时及
+        行动后（发动再移动时则于再移动结束后），
+        离自己最近的敌人与其周围２格内的敌人速度及魔防－７，
+        并附加【暗斗】、【混乱】的异常状态
+        （直到敌人下次行动结束）
+
+        战斗中，抵消来自战斗对手以外的敌军技能，
+        所受到的攻击伤害降低○％
+        （○的数值为：由自己发动攻击时为４０＋
+        　对方周围２格内被附加【暗斗】的
+        　敌人数量（包含战斗对手）×１０（最大８０），
+        　若非上述情形时则为４０，范围奥义除外），
+        在追击的速度条件－１０的状态下
+        满足追击的速度条件时
+        （不包含绝对追击、无法追击），
+        战斗中发动【神速追击：伤害１００％】
+
+        自己或地图上的我方，
+        由自己发动攻击的战斗后（【再次攻击】后除外），
+        若在此战斗中对战斗对手发动了「暗斗效果」，
+        可对周围○格内的敌人发动【再次攻击】
+        （○的数值为：发动再次攻击的自己或我方的射程＋１）
+        （我军１回合仅能发动１次）
+        （「暗斗效果」：在【暗斗】或技能的效果下，
+        　抵消来自战斗对手以外的敌军技能的状态，
+        　但不包含「抵消来自○属性的敌军技能」等）
+
+        【暗斗】
+        战斗中，抵消来自自己以外的我方技能的异常状态
+
+        【混乱】
+        战斗中的攻击、速度、防守、魔防下降
+        （下降数值为：
+        　自己和周围２格内的我方单位当中最高的弱化值）
+        （依能力值不同分开计算）
+
+        【神速追击：伤害１００％】
+        于自己的一般追击后，立刻发动额外追击
+        透过神速追击给予的伤害为一般攻击时的１００％
+        （自己无法追击时，将于一般追击的时间点发动）
+        （神速追击将被视为追击，
+        　会受「伤害降低◯◯％」等效果影响，
+        　但不受无法追击、攻击２次的效果影响）
+        （若有多个相同系统效果，仅取最大值）
+
+        【再次攻击】
+        由自己发动攻击的战斗后
+        （战斗后技能发动后，行动后技能及再移动发动前，
+        　解除直到行动结束为止的【不利的异常状态】），
+        可无视距离再次攻击指定范围内的敌人
+
+        满足下列任一条件时，将受到反击
+        （条件Ａ：敌人拥有「可无视距离进行反击」时
+        　条件Ｂ：自己与敌人的射程相同时
+        　条件Ｃ：敌人射程和自己与敌人的距离相同时）
+        技能效果的射程判定以自己的武器射程判定，
+        技能参照的自己移动前的格子及剩余移动力
+        维持再次攻击前的状态
+        无法移动，无法使用战法，无法破坏地形，
+        无法发动范围奥义，战斗后移动技能会无效，
+        再次攻击与其他再次攻击效果的范围重叠的敌人时，
+        其他效果也会视为已进行再次攻击，
+        若有多个相同系统效果，仅取最大值
+        受到飞空城陷阱及预知陷阱的效果时不会发动，
+        在英雄决斗中，我军１回合仅可使用１次再次攻击，
+        在洛基的棋盘游戏中则不会发动
+      - |-
+        $aBoosts damage by X% of unit's Atk when
+        Special triggers (if Penalty effects are
+        active on foe, X = 80; otherwise, X = 70).
+
+        At start of turn and after unit acts (if Canto
+        triggers, after Canto), inflicts Spd/Res-7,
+        【Feud】, and【Sabotage】on closest foes
+        and any foes within 2 spaces of those foes
+        through their next actions.
+
+        Reduces damage from foe's attacks by Y%
+        (if unit initiates combat, Y = number of foes
+        within 2 spaces of target with【Feud】active,
+        including target, × 10, + 40, max 80; otherwise,
+        Y = 40; excluding area-of-effect Specials) and
+        disables skills of all foes excluding foe in
+        combat during combat. If decreasing the Spd
+        difference necessary to make a follow-up attack
+        by 10 would allow unit to trigger a follow-up
+        attack (excluding guaranteed or prevented
+        follow-ups), triggers【Potent Follow 100%】
+        during combat.
+
+        If unit or ally on the map initiates combat and
+        the Feud effect triggers on foe during that
+        combat, enables【Cadenza】against any foe
+        within Z spaces of unit or ally after combat
+        (excluding after【Cadenza】; Z = attack range
+        of unit or ally who triggers Cadenza +1; once
+        per turn for whole team; the "Feud effect"
+        applies to both the【Feud】status effect and
+        other effects that disable the skills of all foes
+        except foe in combat, but not to effects that
+        disable skills of all foes of a certain color).
+
+        【Feud】
+        Disables all ally skills (excluding unit's)
+        during combat.
+
+        【Sabotage】
+        Inflicts penalty on unit's Atk/Spd/Def/Res
+        during combat = highest penalty on each
+        stat between unit and allies within 2 spaces
+        of unit. Calculates each stat penalty
+        independently.
+
+        【Potent Follow 100%】
+        Triggers an additional follow-up attack
+        immediately after unit's standard follow-up
+        attack and deals damage = 100% of
+        unit's normal attack damage (if unit cannot
+        make a follow-up attack, this effect triggers
+        when the standard follow-up attack would
+        occur; this effect is treated like a follow-up
+        attack, so effects like "reduce damage by
+        X%" still apply, but this effect is not affected
+        by effects that prevent follow-ups or
+        "attacks twice" effects; only highest
+        value applied; does not stack).
+
+        【Cadenza】
+        After combat initiated by unit (after
+        post-combat skills are triggered; before
+        post-action skills and Canto are triggered;
+        Penalty effects that last through unit's action
+        are neutralized), unit can attack foe again
+        once, within a specified distance, regardless
+        of unit's Range.
+
+        Unit suffers a counterattack if any of the
+        following conditions are met: foe can
+        counterattack regardless of unit's Range,
+        unit's Range = foe's Range, or foe's Range is
+        the same as the distance between unit and
+        foe. Skill effect's Range is determined by
+        unit's weapon's Range. Unit's space before
+        movement and unit's remaining movement
+        referenced by the skill remain the same as
+        before Cadenza. Unit cannot move, use Style,
+        or attack structures; unit's area-of-effect
+        Specials cannot be triggered, and after-combat
+        movement effects do not occur. If unit uses
+        Cadenza on foe that is within range of another
+        Cadenza effect, Cadenza is treated as if having
+        been triggered, including the other effect.
+        Only highest value applied; does not stack.
+        Does not trigger when affected by effects of
+        Foresight Snare or traps in Aether Raids.
+        Cadenza can be used only once per turn for
+        player team in Summoner Duels. Does not
+        trigger in Pawns of Loki.
+    SEARCH:
+      - 正真･閉界
+      - 純正･閉界
+      - 纯正･闭界
+      - Entombment
   正真執着:
     .:
       - 正真執着
@@ -171809,6 +172567,209 @@ MSID - Skill:
       - 步行之躍動4
       - 步行之跃动4
       - Infantry Pulse 4
+  歴戦の武の斧:
+    .:
+      - 歴戦の武の斧
+      - 身經百戰的武藝之斧
+      - 身经百战的武艺之斧
+      - Veteran's Axe
+    H:
+      - |-
+        $a奥義が発動しやすい（発動カウント－１）
+
+        自軍ターン開始時、および、敵軍ターン開始時、
+        自分と周囲２マス以内の味方の
+        攻撃、守備＋６、【真強化増幅】、
+        「戦闘中、奥義発動カウント変動量＋１
+        　（同系統効果複数時、最大値適用）」を付与
+        （１ターン）
+
+        敵軍ターン開始時、
+        自分に【護り手・理・双】を付与（１ターン）
+
+        戦闘中、攻撃、速さ、守備、魔防＋１５、
+        与えるダメージ＋２５（範囲奥義を除く）、
+        受けるダメージ－１５（範囲奥義を除く）、
+        さらに、敵の奥義による攻撃で
+        受けるダメージ－１５（範囲奥義を除く）、絶対追撃
+        かつ、敵から攻撃された時、
+        自分が与えるダメージを１５０％、
+        敵から受けるダメージを８０％で計算（範囲奥義を除く）
+        （神速追撃など
+        　他のダメージを○％で計算する効果と重複する）
+
+        【真強化増幅】
+        戦闘中、攻撃、速さ、守備、魔防が
+        自分と周囲２マス以内にいる味方のうち
+        強化が最も高い値だけ上昇（能力値ごとに計算、１ターン）
+
+        【護り手・理・双】
+        この状態を付与された者の周囲２マス以内の味方が、
+        剣、槍、斧、弓、暗器、獣の敵から攻撃された時、
+        この状態を付与された者は「護り手」を発動可能
+        （この効果は、この状態を付与された者が
+        　他の護り手効果のスキルを装備していない時のみ発動、
+        　複数の「護り手」を発動可能な状態が付与されている時、
+        　各状態の「護り手」は発動しない）
+
+        敵が剣、槍、斧、弓、暗器、獣の時、戦闘中、
+        敵の「敵の守備か魔防の低い方でダメージ計算」を無効
+        （範囲奥義を含む）、奥義スキルが持つ
+        １戦闘１回のみの「ダメージを◯◯％軽減」の効果を
+        １戦闘２回まで可能にする
+        （エンゲージで付与された奥義効果は除く。
+        　同系統効果複数時、最大値適用）
+      - |-
+        $a容易發動奧義（發動計量－１）
+
+        我軍回合及敵軍回合開始時，
+        自己和周圍２格內的我方單位
+        攻擊及防守＋６，並賦予【真強化增幅】、
+        「戰鬥中的奧義發動計量變化量＋１
+        （若有多個相同系統效果，僅取最大值）」的效果
+        （１回合）
+
+        敵軍回合開始時，
+        賦予自己【守護人・理・雙】的效果（１回合）
+
+        戰鬥中的攻擊、速度、防守、魔防＋１５，
+        給予的傷害＋２５（範圍奧義除外），
+        所受傷害－１５（範圍奧義除外），
+        受到敵人奧義攻擊的傷害再－１５（範圍奧義除外），
+        必定可進行追擊
+        且受到敵人攻擊時，
+        自己給予的傷害以１５０％計算，
+        受到敵人攻擊時的傷害以８０％計算（範圍奧義除外）
+        （可與神速追擊等
+        　其他傷害以○％計算的效果累計）
+
+        【真強化增幅】
+        戰鬥中的攻擊、速度、防守、魔防提升
+        （提升數值為：自己和周圍２格內的我方單位當中
+        　最高的強化值）（依能力值不同分開計算，１回合）
+
+        【守護人・理・雙】
+        被賦予此狀態者的周圍２格內的我方
+        受到劍、槍、斧、弓、暗器、獸的敵人攻擊時，
+        被賦予此狀態者可發動「守護人」
+        （此效果只會在被賦予此狀態者
+        　並未裝備其他有守護人效果的技能時發動，
+        　被賦予多個可發動「守護人」的狀態時，
+        　各狀態的「守護人」不會發動）
+
+        敵人為劍、槍、斧、弓、暗器、獸時，戰鬥中，
+        抵銷敵人的「以其防守及魔防中較低方計算傷害」效果
+        （包括範圍奧義），
+        將奧義技能中的「傷害降低◯◯％」效果
+        從每次戰鬥僅能發動一次
+        變為每次戰鬥能發動兩次
+        （透過結合賦予的奧義效果除外。
+        　若有多個相同系統效果，僅取最大值）
+      - |-
+        $a容易发动奥义（发动计量－１）
+
+        我军回合及敌军回合开始时，
+        自己和周围２格内的我方单位
+        攻击及防守＋６，并赋予【真强化增幅】、
+        「战斗中的奥义发动计量变化量＋１
+        （若有多个相同系统效果，仅取最大值）」的效果
+        （１回合）
+
+        敌军回合开始时，
+        赋予自己【守护人・理・双】的效果（１回合）
+
+        战斗中的攻击、速度、防守、魔防＋１５，
+        给予的伤害＋２５（范围奥义除外），
+        所受伤害－１５（范围奥义除外），
+        受到敌人奥义攻击的伤害再－１５（范围奥义除外），
+        必定可进行追击
+        且受到敌人攻击时，
+        自己给予的伤害以１５０％计算，
+        受到敌人攻击时的伤害以８０％计算（范围奥义除外）
+        （可与神速追击等
+        　其他伤害以○％计算的效果累计）
+
+        【真强化增幅】
+        战斗中的攻击、速度、防守、魔防提升
+        （提升数值为：自己和周围２格内的我方单位当中
+        　最高的强化值）（依能力值不同分开计算，１回合）
+
+        【守护人・理・双】
+        被赋予此状态者的周围２格内的我方
+        受到剑、枪、斧、弓、暗器、兽的敌人攻击时，
+        被赋予此状态者可发动「守护人」
+        （此效果只会在被赋予此状态者
+        　并未装备其他有守护人效果的技能时发动，
+        　被赋予多个可发动「守护人」的状态时，
+        　各状态的「守护人」不会发动）
+
+        敌人为剑、枪、斧、弓、暗器、兽时，战斗中，
+        抵消敌人的「以其防守及魔防中较低方计算伤害」效果
+        （包括范围奥义），
+        将奥义技能中的「伤害降低◯◯％」效果
+        从每次战斗仅能发动一次
+        变为每次战斗能发动两次
+        （透过结合赋予的奥义效果除外。
+        　若有多个相同系统效果，仅取最大值）
+      - |-
+        $aAccelerates Special trigger (cooldown count-1).
+
+        At start of player phase or enemy phase,
+        grants Atk/Def+6,【Fringe Bonus】,
+        and "Special cooldown charge +1 per attack
+        during combat (only highest value applied;
+        does not stack)" to unit and allies within 2
+        spaces of unit for 1 turn.
+
+        At start of enemy phase, grants
+        【Physical Twin Save】to unit for 1 turn.
+
+        Grants Atk/Spd/Def/Res+15 to unit, unit deals
+        +25 damage (excluding area-of-effect
+        Specials), reduces damage from foe's attacks
+        by 15 (excluding area-of-effect Specials),
+        reduces damage from foe's Specials by an
+        additional 15 (excluding area-of-effect
+        Specials), and unit makes a guaranteed
+        follow-up attack during combat. If foe initiates
+        combat, calculates damage from unit's attacks
+        at 150% and calculates damage from foe's
+        attacks at 80% during combat (excluding
+        area-of-effect Specials; this calculation stacks
+        with other effects that calculate damage at X%
+        such as Potent Follow).
+
+        【Fringe Bonus】
+        Grants bonus to Atk/Spd/Def/Res during
+        combat = highest bonus on each stat between
+        unit and allies within 2 spaces of unit for 1 turn.
+        Calculates each stat bonus independently.
+
+        【Physical Twin Save】
+        If a sword, lance, axe, bow, dagger, or beast
+        foe initiates combat against an ally within 2
+        spaces of unit, triggers Savior on unit (triggers
+        only if unit is not equipped with a skill that can
+        trigger another Savior effect; if unit is granted
+        multiple statuses that enable "Savior" effects to
+        trigger, Savior will not trigger).
+
+        If foe uses sword, lance, axe, bow, dagger,
+        or beast damage, disables foe's effects that
+        "calculate damage using the lower of foe's
+        Def or Res" (including area-of-effect Specials),
+        and any "reduces damage by X%" effect that
+        can be triggered only once per combat by
+        unit's equipped Special skill can be triggered
+        up to twice per combat during combat
+        (excludes boosted Special effects from
+        engaging; only highest value applied; does
+        not stack).
+    SEARCH:
+      - 歴戦の武の斧
+      - 身經百戰的武藝之斧
+      - 身经百战的武艺之斧
+      - Veteran's Axe
   死からは逃れ…・神:
     .:
       - 死からは逃れ…・神
@@ -172670,6 +173631,174 @@ MSID - Skill:
       - 死斧格利特尼爾
       - 死斧格利特尼尔
       - Headsman Glitnir
+  死斧グリトニルR:
+    H:
+      - |-
+        $a自軍ターン開始時、および、敵軍ターン開始時、
+        自分と周囲２マス以内の味方の
+        攻撃、守備＋６、
+        【真奮激】、「敵の強化の＋を無効」を付与
+        （１ターン）
+
+        戦闘中、敵の攻撃、速さ、守備－５、
+        自分は、
+        与えるダメージ＋２５（範囲奥義を除く）、
+        受けるダメージ－１５（範囲奥義を除く）、
+        さらに、敵の奥義による攻撃で
+        受けるダメージ－１５（範囲奥義を除く）
+
+        【真奮激】
+        戦闘中、攻撃、速さ、守備、魔防が、攻撃した側の
+        移動前と移動後のマスの距離×２だけ増加（最大８）
+      - |-
+        $a我軍回合及敵軍回合開始時，
+        自己和周圍２格內的我方單位
+        攻擊及防守＋６，
+        並賦予【真奮激】、「抵銷敵人的＋強化狀態」的效果
+        （１回合）
+
+        戰鬥中，敵人的攻擊、速度、防守－５，
+        自己給予的傷害＋２５（範圍奧義除外），
+        自己所受傷害－１５（範圍奧義除外），
+        受到敵人奧義攻擊的傷害再－１５（範圍奧義除外）
+
+        【真奮激】
+        戰鬥中的攻擊、速度、防守、魔防提升
+        （提升數值為：
+        　攻擊方移動前與移動後的格子距離×２（最大８））
+      - |-
+        $a我军回合及敌军回合开始时，
+        自己和周围２格内的我方单位
+        攻击及防守＋６，
+        并赋予【真奋激】、「抵消敌人的＋强化状态」的效果
+        （１回合）
+
+        战斗中，敌人的攻击、速度、防守－５，
+        自己给予的伤害＋２５（范围奥义除外），
+        自己所受伤害－１５（范围奥义除外），
+        受到敌人奥义攻击的伤害再－１５（范围奥义除外）
+
+        【真奋激】
+        战斗中的攻击、速度、防守、魔防提升
+        （提升数值为：
+        　攻击方移动前与移动后的格子距离×２（最大８））
+      - |-
+        $aAt start of player phase or enemy phase, grants
+        Atk/Def+6,【Truly Incited】, and "neutralizes
+        foe's bonuses during combat" to unit and allies
+        within 2 spaces of unit for 1 turn.
+
+        Inflicts Atk/Spd/Def-5 on foe, unit deals +25
+        damage (excluding area-of-effect Specials),
+        reduces damage from foe's attacks by 15
+        (excluding area-of-effect Specials), and
+        reduces damage from foe's Specials by an
+        additional 15 during combat (excluding
+        area-of-effect Specials).
+
+        【Truly Incited】
+        Grants bonus to Atk/Spd/Def/Res during
+        combat = number of spaces from start
+        position to end position of whoever
+        initiated combat × 2 (max 8).
+  死斧グリトニル改:
+    H:
+      - |-
+        $a奥義が発動しやすい（発動カウント－１）
+
+        戦闘中、敵の攻撃、速さ、守備－１０、
+        自身の奥義発動カウント変動量＋１、
+        敵の奥義発動カウント変動量－１
+        （同系統効果複数時、最大値適用）、
+        自分は絶対追撃、
+        かつ、
+        敵が反撃可能なら、または、
+        敵から攻撃された時、または、
+        守備が敵より１以上高い時、
+        戦闘中、【神速追撃：ダメージ○％】を発動
+        （○は、自分が２回攻撃でない、かつ
+        　追撃ができない時は１００、それ以外は５０）
+
+        【神速追撃：ダメージ○％】
+        自分の通常の追撃の直後、さらに追撃が発動する
+        神速追撃で与えるダメージは通常の攻撃時の○％
+        （自分が追撃できない時は、通常の追撃のタイミングで発動）
+        （神速追撃は追撃として扱い、
+        　「ダメージを◯◯％軽減」等の対象となる、ただし、
+        　追撃不可、２回攻撃の効果は受けない）
+        （同系統効果複数時、最大値適用）
+      - |-
+        $a容易發動奧義（發動計量－１）
+
+        戰鬥中，敵人的攻擊、速度、防守－１０，
+        自身奧義發動計量變化量＋１，
+        敵人奧義發動計量變化量－１
+        （若有多個相同系統效果，僅取最大值），
+        自己必定可進行追擊，
+        且若敵人可反擊，
+        或受到敵人攻擊時，
+        或防守高於敵人時，
+        戰鬥中發動【神速追擊：傷害○％】
+        （○的數值為：自己無攻擊２次
+        　且無法追擊時為１００，若非上述情形時則為５０）
+
+        【神速追擊：傷害○％】
+        於自己的一般追擊後，立刻發動額外追擊
+        透過神速追擊給予的傷害為一般攻擊時的○％
+        （自己無法追擊時，將於一般追擊的時間點發動）
+        （神速追擊將被視為追擊，
+        　會受「傷害降低◯◯％」等效果影響，
+        　但不受無法追擊、攻擊２次的效果影響）
+        （若有多個相同系統效果，僅取最大值）
+      - |-
+        $a容易发动奥义（发动计量－１）
+
+        战斗中，敌人的攻击、速度、防守－１０，
+        自身奥义发动计量变化量＋１，
+        敌人奥义发动计量变化量－１
+        （若有多个相同系统效果，仅取最大值），
+        自己必定可进行追击，
+        且若敌人可反击，
+        或受到敌人攻击时，
+        或防守高于敌人时，
+        战斗中发动【神速追击：伤害○％】
+        （○的数值为：自己无攻击２次
+        　且无法追击时为１００，若非上述情形时则为５０）
+
+        【神速追击：伤害○％】
+        于自己的一般追击后，立刻发动额外追击
+        透过神速追击给予的伤害为一般攻击时的○％
+        （自己无法追击时，将于一般追击的时间点发动）
+        （神速追击将被视为追击，
+        　会受「伤害降低◯◯％」等效果影响，
+        　但不受无法追击、攻击２次的效果影响）
+        （若有多个相同系统效果，仅取最大值）
+      - |-
+        $aAccelerates Special trigger (cooldown count-1).
+
+        Inflicts Atk/Spd/Def-10 on foe, grants Special
+        cooldown charge +1 to unit per attack and
+        inflicts Special cooldown charge -1 on foe per
+        attack (only highest value applied; does not
+        stack), and unit makes a guaranteed follow-up
+        attack during combat. If foe can counter, if foe
+        initiates combat, or if unit's Def > foe's Def,
+        triggers【Potent Follow X%】during combat
+        (if unit cannot perform follow-up and attack
+        twice, X = 100; otherwise, X = 50).
+
+        【Potent Follow X%】
+        Triggers an additional follow-up attack
+        immediately after unit's standard follow-up
+        attack and deals damage = X% of unit's normal
+        attack damage (if unit cannot make a follow-up
+        attack, this effect triggers when the standard
+        follow-up attack would occur; this effect is
+        treated like a follow-up attack, so effects like
+        "reduce damage by X%" still apply, but this
+        effect is not affected by effects that prevent
+        follow-ups or "attacks twice" effects; only
+        highest value applied; does not stack).
   死神の暗器:
     .:
       - 死神の暗器
@@ -200384,6 +201513,152 @@ MSID - Skill:
       - 活祭品聖女之杖
       - 活祭品圣女之杖
       - Martyr's Staff
+  男装の闘士の斧:
+    .:
+      - 男装の闘士の斧
+      - 女扮男裝的鬥士之斧
+      - 女扮男装的斗士之斧
+      - Disguise Axe
+    H:
+      - |-
+        $a奥義が発動しやすい（発動カウント－１）
+
+        ターン開始時、
+        自分と、自身を中心とした縦３列と横３列の味方の
+        攻撃、速さの【大器】＋２
+
+        戦闘中に攻撃していれば、戦闘後、
+        自分と、自身を中心とした縦３列と横３列の味方の
+        攻撃、速さの【大器】＋４
+
+        戦闘中、自身の攻撃、速さ、守備、魔防＋１５、
+        敵の強化の＋を無効、
+        自分は、
+        与えるダメージ＋２５＋攻撃と速さの【大器】の合計値
+        （範囲奥義を除く）、
+        受けるダメージ－１５（範囲奥義を除く）、
+        さらに、敵の奥義による攻撃で
+        受けるダメージ－１５（範囲奥義を除く）、
+        敵の奥義以外のスキルによる
+        「ダメージを◯◯％軽減」を半分無効
+        （無効にする数値は端数切捨て）
+        （範囲奥義を除く）
+
+        （このスキルによる【大器】の上限は、
+        　自分は２０、味方は１０）
+
+        【大器】
+        マップ終了時まで、【大器】＋○の値を
+        指定の能力に加算する
+
+        （【大器】は、
+        　各スキルの上限を超えて加算されない、
+        　加算後の能力値の上限は９９、
+        　有利な状態としては扱わない）
+      - |-
+        $a容易發動奧義（發動計量－１）
+
+        回合開始時，
+        自己和位於自身縱向３列及橫向３列內的我方
+        攻擊及速度的【大器】＋２
+
+        若在戰鬥時進行攻擊，戰鬥後，
+        自己和位於自身縱向３列及橫向３列內的我方
+        攻擊及速度的【大器】＋４
+
+        自己在戰鬥中的攻擊、速度、防守、魔防＋１５，
+        抵銷敵人的＋強化狀態，
+        自己給予的傷害＋２５＋攻擊及速度的【大器】合計值
+        （範圍奧義除外），
+        自己所受傷害－１５（範圍奧義除外），
+        受到敵人奧義攻擊的傷害再－１５（範圍奧義除外），
+        使敵人奧義相關技能以外的
+        「傷害降低◯◯％」效果減少一半
+        （計算效果時，小數點後無條件捨去）
+        （範圍奧義除外）
+
+        （受此技能影響的【大器】上限：
+        　自己為２０，我方為１０）
+
+        【大器】
+        依【大器】＋○的數值提升指定能力，
+        直到地圖結束
+
+        （【大器】的提升值
+        　不會超越各技能的上限，
+        　提升後的能力值上限為９９。
+        　不會被視為有利的狀態）
+      - |-
+        $a容易发动奥义（发动计量－１）
+
+        回合开始时，
+        自己和位于自身纵向３列及横向３列内的我方
+        攻击及速度的【大器】＋２
+
+        若在战斗时进行攻击，战斗后，
+        自己和位于自身纵向３列及横向３列内的我方
+        攻击及速度的【大器】＋４
+
+        自己在战斗中的攻击、速度、防守、魔防＋１５，
+        抵消敌人的＋强化状态，
+        自己给予的伤害＋２５＋攻击及速度的【大器】合计值
+        （范围奥义除外），
+        自己所受伤害－１５（范围奥义除外），
+        受到敌人奥义攻击的伤害再－１５（范围奥义除外），
+        使敌人奥义相关技能以外的
+        「伤害降低◯◯％」效果减少一半
+        （计算效果时，小数点后无条件舍去）
+        （范围奥义除外）
+
+        （受此技能影响的【大器】上限：
+        　自己为２０，我方为１０）
+
+        【大器】
+        依【大器】＋○的数值提升指定能力，
+        直到地图结束
+
+        （【大器】的提升值
+        　不会超越各技能的上限，
+        　提升后的能力值上限为９９。
+        　不会被视为有利的状态）
+      - |-
+        $aAccelerates Special trigger (cooldown count-1).
+
+        At start of turn, grants Atk/Spd
+        【Great Talent】+2 to unit and allies within 3
+        rows or 3 columns centered on unit.
+
+        After combat, if unit attacked, grants
+        Atk/Spd【Great Talent】+4 to unit and allies
+        within 3 rows or 3 columns centered on unit.
+
+        Grants Atk/Spd/Def/Res+15 to unit, neutralizes
+        foe's bonuses, and unit deals damage = 25 +
+        total value of Atk/Spd【Great Talent】(excluding
+        area-of-effect Specials), reduces damage from
+        foe's attacks by 15 (excluding area-of-effect
+        Specials), reduces damage from foe's Specials
+        by an additional 15 (excluding area-of-effect
+        Specials), and reduces the percentage of foe's
+        non-Special "reduce damage by X%" skills by
+        50% during combat (excluding area-of-effect
+        Specials).
+
+        (This skill grants max of【Great Talent】+20
+        for unit and【Great Talent】+10 for allies.)
+
+        【Great Talent】
+        Adds value of Great Talent (+X) to specified
+        stats (until end of battle; max value of X is
+        determined by the stat reaching the limit of 99,
+        each stat calculated separately and cannot
+        exceed max value for each skill; stat increases
+        are not treated as Bonus effects).
+    SEARCH:
+      - 男装の闘士の斧
+      - 女扮男裝的鬥士之斧
+      - 女扮男装的斗士之斧
+      - Disguise Axe
   異常なしであります:
     .:
       - 異常なしであります
@@ -210887,6 +212162,171 @@ MSID - Skill:
       - 真天才
       - 真天才
       - True Genius
+  真奮激・不治の幻煙:
+    .:
+      - 真奮激・不治の幻煙
+      - 真奮激・不治的幻煙
+      - 真奋激・不治的幻烟
+      - Truly Instigated
+    H:
+      - |-
+        $a戦闘中と戦闘後、敵はＨＰを回復できない
+
+        自軍ターン開始時、および、敵軍ターン開始時、
+        自分に【真奮激】を付与（１ターン）
+
+        戦闘中、攻撃、速さ、守備、魔防＋４、
+        与えるダメージ＋５（範囲奥義を除く）、
+        最初に受けた攻撃と２回攻撃のダメージ－５、
+        敵の奥義以外のスキルによる
+        「ダメージを◯◯％軽減」を半分無効
+        （無効にする数値は端数切捨て）
+        （範囲奥義を除く）、
+        敵の奥義以外の「敵の致死攻撃を受けた時、
+        ダメージをＨＰが１残るように軽減」する効果を無効
+
+        戦闘後、敵とその周囲２マスの敵に
+        【回復不可】、
+        「奥義以外の「敵の致死攻撃を受けた時、
+        　ダメージをＨＰが１残るように軽減」する効果を無効」
+        を付与（敵の次回行動終了まで）、
+        敵とその周囲２マスの敵の【治癒】を解除
+
+        【真奮激】
+        戦闘中、攻撃、速さ、守備、魔防が、攻撃した側の
+        移動前と移動後のマスの距離×２だけ増加（最大８）
+
+        【回復不可】
+        ＨＰを回復できない状態異常
+        （敵の次回行動終了まで）
+
+        【治癒】
+        戦闘中、【回復不可】を５０％無効
+        戦闘開始後（戦闘開始後にダメージを受ける効果の後）、
+        最大ＨＰの４０％回復
+        （同系統効果複数時、最大値適用）（１ターン）
+      - |-
+        $a戰鬥中與戰鬥後，敵人無法回復ＨＰ
+
+        我軍回合及敵軍回合開始時，
+        賦予自己【真奮激】的效果（１回合）
+
+        戰鬥中的攻擊、速度、防守、魔防＋４，
+        給予的傷害＋５（範圍奧義除外），
+        將戰鬥中一開始受到的攻擊和攻擊２次的傷害－５，
+        使敵人奧義相關技能以外的
+        「傷害降低◯◯％」效果減少一半
+        （計算效果時，小數點後無條件捨去）
+        （範圍奧義除外），
+        抵銷敵人奧義以外的「遭受敵人致命攻擊時，
+        將傷害降低至自身ＨＰ會剩下１」的效果
+
+        戰鬥後，為對方與其周圍２格內的敵人
+        附加【無法回復】、
+        「抵銷奧義以外的『遭受敵人致命攻擊時，
+        　將傷害降低至自身ＨＰ會剩下１』的效果」的異常狀態
+        （直到敵人下次行動結束），
+        解除對方與其周圍２格內的敵人的【治癒】
+
+        【真奮激】
+        戰鬥中的攻擊、速度、防守、魔防提升
+        （提升數值為：
+        　攻擊方移動前與移動後的格子距離×２（最大８））
+
+        【無法回復】
+        無法回復ＨＰ的異常狀態
+        （直到敵人下次行動結束）
+
+        【治癒】
+        戰鬥中，抵銷【無法回復】的５０％效果
+        戰鬥開始後（戰鬥開始後受到傷害效果之後），
+        回復最高ＨＰ的４０％
+        （若有多個相同系統效果，僅取最大值）（１回合）
+      - |-
+        $a战斗中与战斗后，敌人无法回复ＨＰ
+
+        我军回合及敌军回合开始时，
+        赋予自己【真奋激】的效果（１回合）
+
+        战斗中的攻击、速度、防守、魔防＋４，
+        给予的伤害＋５（范围奥义除外），
+        将战斗中一开始受到的攻击和攻击２次的伤害－５，
+        使敌人奥义相关技能以外的
+        「伤害降低◯◯％」效果减少一半
+        （计算效果时，小数点后无条件舍去）
+        （范围奥义除外），
+        抵消敌人奥义以外的「遭受敌人致命攻击时，
+        将伤害降低至自身ＨＰ会剩下１」的效果
+
+        战斗后，为对方与其周围２格内的敌人
+        附加【无法回复】、
+        「抵消奥义以外的『遭受敌人致命攻击时，
+        　将伤害降低至自身ＨＰ会剩下１』的效果」的异常状态
+        （直到敌人下次行动结束），
+        解除对方与其周围２格内的敌人的【治愈】
+
+        【真奋激】
+        战斗中的攻击、速度、防守、魔防提升
+        （提升数值为：
+        　攻击方移动前与移动后的格子距离×２（最大８））
+
+        【无法回复】
+        无法回复ＨＰ的异常状态
+        （直到敌人下次行动结束）
+
+        【治愈】
+        战斗中，抵消【无法回复】的５０％效果
+        战斗开始后（战斗开始后受到伤害效果之后），
+        回复最高ＨＰ的４０％
+        （若有多个相同系统效果，仅取最大值）（１回合）
+      - |-
+        $aFoe cannot recover HP during or after combat.
+
+        At start of player phase or enemy phase, grants
+        【Truly Incited】to unit for 1 turn.
+
+        Grants Atk/Spd/Def/Res+4 to unit, unit deals
+        +5 damage (excluding area-of-effect Specials),
+        reduces damage from foe's first attack by 5
+        ("first attack" normally means only the first
+        strike; for effects that grant "unit attacks twice,"
+        it means the first and second strikes), reduces
+        the percentage of foe's non-Special "reduce
+        damage by X%" skills by 50% (excluding
+        area-of-effect Specials), and neutralizes foe's
+        non-Special "if foe would reduce unit's HP to 0,
+        unit survives with 1 HP" effects during combat.
+
+        After combat, for target and foes within
+        2 spaces of target, inflicts【Deep Wounds】
+        and a penalty that neutralizes non-Special
+        "if foe would reduce unit's HP to 0, unit survives
+        with 1 HP" effects through their next actions,
+        and neutralizes【Imbue】on target and those
+        foes.
+
+        【Truly Incited】
+        Grants bonus to Atk/Spd/Def/Res during
+        combat = number of spaces from start
+        position to end position of whoever
+        initiated combat × 2 (max 8).
+
+        【Deep Wounds】
+        Unit's HP cannot be healed through its
+        next action.
+
+        【Imbue】
+        Reduces the effect of【Deep Wounds】on unit by
+        50% during combat, and restores 40% of unit's
+        maximum HP as unit's combat begins for 1 turn
+        (triggers after effects that deal damage as
+        combat begins; only highest value applied;
+        does not stack).
+    SEARCH:
+      - 真奮激･不治の幻煙
+      - 真奮激･不治的幻煙
+      - 真奋激･不治的幻烟
+      - Truly Instigated
   真奮激・謀策:
     .:
       - 真奮激・謀策
@@ -219750,6 +221190,261 @@ MSID - Skill:
       - 玻璃圓缸+
       - 玻璃圆缸+
       - Seashell Bowl+
+  碧き薔薇のビウエラ:
+    .:
+      - 碧き薔薇のビウエラ
+      - 藍薔薇的比維拉琴
+      - 蓝蔷薇的比维拉琴
+      - Bluest Vihuela
+    H:
+      - |-
+        $a奥義が発動しやすい（発動カウント－１）
+
+        自軍ターン開始時、および、敵軍ターン開始時、
+        自分と周囲２マス以内の味方の攻撃、魔防＋６、
+        【多感】、【強化ダメージ＋】を付与（１ターン）
+
+        戦闘中、攻撃、速さ、守備、魔防＋１５、
+        与えるダメージ＋２５（範囲奥義を除く）、
+        受けるダメージ－１５（範囲奥義を除く）、かつ
+        戦闘中、自分のＨＰが２以上で敵の致死攻撃を受けた時、
+        ダメージをＨＰが１残るように軽減
+        （１戦闘１回のみ、奥義以外の
+        　「敵の致死攻撃を受けた時、ダメージをＨＰが
+        　　１残るように軽減する効果」とは重複しない）
+
+        下記の【スタイル・射程＋】を使用可能
+        ―――【スタイル・射程＋】：情動のリザイア―――
+        ３マス離れた敵を攻撃可能（２マス離れた敵は攻撃不可）
+
+        戦闘中、攻撃＋７、【回復不可】を無効、
+        自分の攻撃でダメージを与えた時、１０回復
+        このスタイルは１ターン１回のみ使用可能
+        ――――――――――――――――――――――――
+
+        【多感】
+        戦闘中、攻撃、速さ、守備、魔防が
+        自軍と敵軍の
+        強化を除く【有利な状態】と
+        弱化を除く【不利な状態異常】の種類数だけ増加
+        （最大７）
+
+        【強化ダメージ＋】
+        ダメージ＋自分が受けている強化の合計値
+
+        【スタイル・射程＋】
+        画面下の「スタイルボタン」で、スタイルを使用可能
+
+        スタイルの状態は、スキル所有者の行動時にのみ有効
+        自分がダブル状態の時、または
+        スタイルを持つスキルを複数装備している時、
+        スタイルは無効となる
+
+        【防壁】の効果を発動している敵の周囲○マス以内を
+        通過できない（すり抜けを持つ場合は無効）
+        （○は、スタイル使用時に攻撃可能となる距離）
+        下記のいずれかの条件を満たしている時、反撃を受ける
+        （条件Ａ：敵が重装、かつ、敵の射程が
+        　　　　　「スタイル使用前の自分の射程」と同じ時
+        　条件Ｂ：敵が「距離に関係なく反撃」を持つ時
+        　条件Ｃ：敵の射程が自分と敵の距離と同じ時）
+        戦闘後移動スキルは無効
+        スキル効果の射程の判定は、
+        「スタイル使用前の自分の射程」で行う
+
+        【回復不可】
+        ＨＰを回復できない状態異常
+        （敵の次回行動終了まで）
+      - |-
+        $a容易發動奧義（發動計量－１）
+
+        我軍回合及敵軍回合開始時，
+        自己和周圍２格內的我方單位攻擊及魔防＋６，
+        並賦予【多愁善感】、【強化傷害＋】的效果（１回合）
+
+        戰鬥中的攻擊、速度、防守、魔防＋１５，
+        給予的傷害＋２５（範圍奧義除外），
+        所受傷害－１５（範圍奧義除外），
+        並當自己在戰鬥中的ＨＰ在２以上，且遭受敵人致命攻擊時，
+        將傷害降低至自身ＨＰ會剩下１
+        （每次戰鬥僅能發動一次，不可和奧義以外的
+        　「遭受敵人致命攻擊時，將傷害降低至
+        　自身ＨＰ會剩下１的效果」重複發動）
+
+        可使用下述的【戰法・射程＋】
+        ―――【戰法・射程＋】：激動之聖吸―――
+        可攻擊與自己相距３格的敵人
+        （無法攻擊與自己相距２格的敵人）
+
+        戰鬥中的攻擊＋７，抵銷【無法回復】，
+        以自己的攻擊給予傷害時，回復ＨＰ１０
+        此戰法１回合僅可使用１次
+        ――――――――――――――――――――
+
+        【多愁善感】
+        戰鬥中的攻擊、速度、防守、魔防提升
+        （提升數值為：我軍及敵軍受到的
+        　強化以外【有利的狀態】及
+        　弱化以外【不利的異常狀態】種類數量）
+        （最大７）
+
+        【強化傷害＋】
+        傷害＋自己身上的強化狀態合計值
+
+        【戰法・射程＋】
+        點觸畫面下方的「戰法按鈕」，即可使用戰法
+
+        戰法狀態僅在技能持有者行動時有效
+        若自身處於雙人組合狀態，
+        或裝備多個持有戰法的技能，
+        戰法將無效
+
+        敵人發動【防護屏障】效果時，無法穿越
+        其周圍○格以內的格子（若持有穿越則無效）
+        （○的數值為：使用戰法時可攻擊的距離）
+        滿足下列任一條件時，將受到反擊
+        （條件Ａ：敵人為重裝，且敵人射程
+        　　　　　和「使用戰法前的自己射程」相同時
+        　條件Ｂ：敵人擁有「可無視距離進行反擊」時
+        　條件Ｃ：敵人射程和自己與敵人的距離相同時）
+        戰鬥後移動技能會無效
+        技能效果的射程判定視為
+        「使用戰法前的自己射程」
+
+        【無法回復】
+        無法回復ＨＰ的異常狀態
+        （直到敵人下次行動結束）
+      - |-
+        $a容易发动奥义（发动计量－１）
+
+        我军回合及敌军回合开始时，
+        自己和周围２格内的我方单位攻击及魔防＋６，
+        并赋予【多愁善感】、【强化伤害＋】的效果（１回合）
+
+        战斗中的攻击、速度、防守、魔防＋１５，
+        给予的伤害＋２５（范围奥义除外），
+        所受伤害－１５（范围奥义除外），
+        并当自己在战斗中的ＨＰ在２以上，且遭受敌人致命攻击时，
+        将伤害降低至自身ＨＰ会剩下１
+        （每次战斗仅能发动一次，不可和奥义以外的
+        　「遭受敌人致命攻击时，将伤害降低至
+        　自身ＨＰ会剩下１的效果」重复发动）
+
+        可使用下述的【战法・射程＋】
+        ―――【战法・射程＋】：激动之圣吸―――
+        可攻击与自己相距３格的敌人
+        （无法攻击与自己相距２格的敌人）
+
+        战斗中的攻击＋７，抵消【无法回复】，
+        以自己的攻击给予伤害时，回复ＨＰ１０
+        此战法１回合仅可使用１次
+        ――――――――――――――――――――
+
+        【多愁善感】
+        战斗中的攻击、速度、防守、魔防提升
+        （提升数值为：我军及敌军受到的
+        　强化以外【有利的状态】及
+        　弱化以外【不利的异常状态】种类数量）
+        （最大７）
+
+        【强化伤害＋】
+        伤害＋自己身上的强化状态合计值
+
+        【战法・射程＋】
+        点触画面下方的「战法按钮」，即可使用战法
+
+        战法状态仅在技能持有者行动时有效
+        若自身处于双人组合状态，
+        或装备多个持有战法的技能，
+        战法将无效
+
+        敌人发动【防护屏障】效果时，无法穿越
+        其周围○格以内的格子（若持有穿越则无效）
+        （○的数值为：使用战法时可攻击的距离）
+        满足下列任一条件时，将受到反击
+        （条件Ａ：敌人为重装，且敌人射程
+        　　　　　和「使用战法前的自己射程」相同时
+        　条件Ｂ：敌人拥有「可无视距离进行反击」时
+        　条件Ｃ：敌人射程和自己与敌人的距离相同时）
+        战斗后移动技能会无效
+        技能效果的射程判定视为
+        「使用战法前的自己射程」
+
+        【无法回复】
+        无法回复ＨＰ的异常状态
+        （直到敌人下次行动结束）
+      - |-
+        $aAccelerates Special trigger (cooldown count-1).
+
+        At start of player phase or enemy phase, grants
+        Atk/Res+6,【Empathy】, and【Treachery】
+        to unit and allies within 2 spaces of unit for 1
+        turn.
+
+        Grants Atk/Spd/Def/Res+15 to unit, unit deals
+        +25 damage (excluding area-of-effect
+        Specials), and reduces damage from foe's
+        attacks by 15 during combat (excluding
+        area-of-effect Specials). If unit's HP > 1 and
+        foe would reduce unit's HP to 0, unit survives
+        with 1 HP (once per combat; does not stack
+        with non-Special effects that allow unit to
+        survive with 1 HP if foe's attack would reduce
+        HP to 0).
+
+        Unit can use the following【Range+ Style】:
+        ―――――― Ardent Nosferatu Style ――――――
+        Unit can attack foes 3 spaces away (unit
+        cannot attack foes 2 spaces away).
+
+        Grants Atk+7 to unit, neutralizes【Deep Wounds】,
+        and restores 10 HP to unit when unit deals
+        damage to foe during combat. This Style can
+        be used only once per turn.
+        ―――――――――――――――――――――――――
+
+        【Empathy】
+        Grants bonus to unit's Atk/Spd/Def/Res =
+        number of types of Bonus effects, excluding
+        stat bonuses, and Penalty effects, excluding
+        stat penalties, active on player team and
+        enemy team during combat (max 7).
+
+        【Treachery】
+        Unit deals additional damage = total bonuses
+        on unit.
+
+        【Range+ Style】
+        Change Style using the Style button at the
+        bottom of the screen.
+
+        A unit's Style is only active when that unit
+        is taking an action. Style use is disabled when
+        unit is deployed using Pair Up or when unit is
+        equipped with multiple skills that have a Style.
+
+        Cannot move through spaces within X spaces
+        of foe that has triggered the Bulwark effect
+        (does not apply if unit has a Pass skill;
+        X = unit's Range when using this Style).
+        Unit suffers a counterattack if any of the
+        following conditions are met: foe is armored
+        with Range = unit's Range prior to using this
+        Style, foe can counterattack regardless of
+        unit's range, or foe's Range is the same as the
+        distance between unit and foe. After-combat
+        movement effects do not occur. Skill effect's
+        Range is treated as the unit's Range prior to
+        using this Style.
+
+        【Deep Wounds】
+        Unit's HP cannot be healed through its
+        next action.
+    SEARCH:
+      - 碧き薔薇のびうえら
+      - 藍薔薇的比維拉琴
+      - 蓝蔷薇的比维拉琴
+      - Bluest Vihuela
   碧き風空の剣:
     .:
       - 碧き風空の剣
@@ -231184,6 +232879,54 @@ MSID - Skill:
       - 第112迷宮的霸王3
       - 第112迷宫的霸王3
       - Squad Ace DH 3
+  第113迷宮の覇者1:
+    .:
+      - 第113迷宮の覇者１
+      - 第113迷宮的霸王１
+      - 第113迷宫的霸王１
+      - Squad Ace DI 1
+    H:
+      - ＨＰ＋４、攻撃、魔防＋２
+      - ＨＰ＋４、攻擊及魔防＋２
+      - ＨＰ＋４、攻击及魔防＋２
+      - Grants HP+4, Atk/Res+2.
+    SEARCH:
+      - 第113迷宮の覇者1
+      - 第113迷宮的霸王1
+      - 第113迷宫的霸王1
+      - Squad Ace DI 1
+  第113迷宮の覇者2:
+    .:
+      - 第113迷宮の覇者２
+      - 第113迷宮的霸王２
+      - 第113迷宫的霸王２
+      - Squad Ace DI 2
+    H:
+      - ＨＰ＋５、攻撃、魔防＋３
+      - ＨＰ＋５、攻擊及魔防＋３
+      - ＨＰ＋５、攻击及魔防＋３
+      - Grants HP+5, Atk/Res+3.
+    SEARCH:
+      - 第113迷宮の覇者2
+      - 第113迷宮的霸王2
+      - 第113迷宫的霸王2
+      - Squad Ace DI 2
+  第113迷宮の覇者3:
+    .:
+      - 第113迷宮の覇者３
+      - 第113迷宮的霸王３
+      - 第113迷宫的霸王３
+      - Squad Ace DI 3
+    H:
+      - ＨＰ＋６、攻撃、魔防＋４
+      - ＨＰ＋６、攻擊及魔防＋４
+      - ＨＰ＋６、攻击及魔防＋４
+      - Grants HP+6, Atk/Res+4.
+    SEARCH:
+      - 第113迷宮の覇者3
+      - 第113迷宮的霸王3
+      - 第113迷宫的霸王3
+      - Squad Ace DI 3
   第11迷宮の覇者1:
     .:
       - 第１１迷宮の覇者１
@@ -269898,6 +271641,207 @@ MSID - Skill:
         combat, if unit attacked, inflicts Def/Res-7 on
         target and foes within 2 spaces of target
         through their next actions.
+  負けず嫌い:
+    .:
+      - 負けず嫌い
+      - 爭強好勝
+      - 争强好胜
+      - Competitive Zeal
+    H:
+      - |-
+        $a【再移動（マス間の距離、最大３、最低１）】を発動可能
+
+        魔防の差を比較するスキルの比較判定時、
+        自身の魔防＋５として判定
+
+        マップ上の
+        戦闘開始時に自分より魔防が１以上低い敵は、
+        戦闘中、攻撃、速さ、守備、魔防－○（最大７）
+        （○は、自軍と敵軍の
+        　強化を除く【有利な状態】と
+        　弱化を除く【不利な状態異常】の種類数）、
+        戦闘相手から受けた攻撃のダメージ＋１０
+        （範囲奥義を除く）、
+        奥義以外のスキルによる
+        「ダメージを◯◯％軽減」を半分無効
+        （無効にする数値は端数切捨て）
+        （範囲奥義を除く）
+
+        戦闘中、自身の攻撃＋奥義発動カウント最大値×４、
+        敵の攻撃、速さ、魔防－５、
+        自分は、
+        受けるダメージ－魔防の２０％（範囲奥義を除く）、
+        自分の最初の攻撃前に奥義発動カウント－２、
+        自分の最初の追撃前に奥義発動カウント－２、かつ
+        自分の速さ＋魔防が「敵の速さ＋魔防－１０」以上の時、
+        戦闘中、【神速追撃：ダメージ○％】を発動
+        （○は、自分が２回攻撃でない、かつ
+        　追撃ができない時は１００、それ以外は５０）
+
+        【再移動（マス間の距離、最大３、最低１）】
+        自分から攻撃、補助、地形破壊の行動をした後、
+        直後に移動できる
+
+        移動できる距離は、
+        上記の行動前の移動前と移動後のマスの距離
+        （最大３、最低１（ワープ移動時も最低１））
+
+        【神速追撃：ダメージ○％】
+        自分の通常の追撃の直後、さらに追撃が発動する
+        神速追撃で与えるダメージは通常の攻撃時の○％
+        （自分が追撃できない時は、通常の追撃のタイミングで発動）
+        （神速追撃は追撃として扱い、
+        　「ダメージを◯◯％軽減」等の対象となる、ただし、
+        　追撃不可、２回攻撃の効果は受けない）
+        （同系統効果複数時、最大値適用）
+      - |-
+        $a可發動【再移動（格子間的距離，最大３、最少１）】
+
+        若有會將魔防差距列入條件的技能，
+        則將自身的魔防＋５後再進行比較
+
+        地圖上
+        戰鬥開始時魔防低於自己的敵人，
+        戰鬥中的攻擊、速度、防守、魔防－○（最大７）
+        （○的數值為：我軍及敵軍受到的
+        　強化以外【有利的狀態】及
+        　弱化以外【不利的異常狀態】種類數量），
+        受到戰鬥對手攻擊時的傷害＋１０
+        （範圍奧義除外），
+        奧義相關技能以外的
+        「傷害降低◯◯％」效果減少一半
+        （計算效果時，小數點後無條件捨去）
+        （範圍奧義除外）
+
+        自己在戰鬥中的攻擊＋（奧義發動計量最大值×４），
+        敵人的攻擊、速度、魔防－５，
+        自己所受傷害－（魔防×２０％）（範圍奧義除外），
+        自己在初次攻擊前奧義發動計量－２，
+        自己在初次追擊前奧義發動計量－２，
+        且自己的速度＋魔防為
+        （敵人的速度＋魔防－１０）以上時，
+        戰鬥中發動【神速追擊：傷害○％】
+        （○的數值為：自己無攻擊２次
+        　且無法追擊時為１００，若非上述情形時則為５０）
+
+        【再移動（格子間的距離，最大３、最少１）】
+        由自己發動攻擊、輔助及破壞地形的行動後，
+        可馬上移動
+
+        可移動的範圍為
+        上述行動前的移動前與移動後的格子距離
+        （最大３、最少１（傳送時也為最少１））
+
+        【神速追擊：傷害○％】
+        於自己的一般追擊後，立刻發動額外追擊
+        透過神速追擊給予的傷害為一般攻擊時的○％
+        （自己無法追擊時，將於一般追擊的時間點發動）
+        （神速追擊將被視為追擊，
+        　會受「傷害降低◯◯％」等效果影響，
+        　但不受無法追擊、攻擊２次的效果影響）
+        （若有多個相同系統效果，僅取最大值）
+      - |-
+        $a可发动【再移动（格子间的距离，最大３、最少１）】
+
+        若有会将魔防差距列入条件的技能，
+        则将自身的魔防＋５后再进行比较
+
+        地图上
+        战斗开始时魔防低于自己的敌人，
+        战斗中的攻击、速度、防守、魔防－○（最大７）
+        （○的数值为：我军及敌军受到的
+        　强化以外【有利的状态】及
+        　弱化以外【不利的异常状态】种类数量），
+        受到战斗对手攻击时的伤害＋１０
+        （范围奥义除外），
+        奥义相关技能以外的
+        「伤害降低◯◯％」效果减少一半
+        （计算效果时，小数点后无条件舍去）
+        （范围奥义除外）
+
+        自己在战斗中的攻击＋（奥义发动计量最大值×４），
+        敌人的攻击、速度、魔防－５，
+        自己所受伤害－（魔防×２０％）（范围奥义除外），
+        自己在初次攻击前奥义发动计量－２，
+        自己在初次追击前奥义发动计量－２，
+        且自己的速度＋魔防为
+        （敌人的速度＋魔防－１０）以上时，
+        战斗中发动【神速追击：伤害○％】
+        （○的数值为：自己无攻击２次
+        　且无法追击时为１００，若非上述情形时则为５０）
+
+        【再移动（格子间的距离，最大３、最少１）】
+        由自己发动攻击、辅助及破坏地形的行动后，
+        可马上移动
+
+        可移动的范围为
+        上述行动前的移动前与移动后的格子距离
+        （最大３、最少１（传送时也为最少１））
+
+        【神速追击：伤害○％】
+        于自己的一般追击后，立刻发动额外追击
+        透过神速追击给予的伤害为一般攻击时的○％
+        （自己无法追击时，将于一般追击的时间点发动）
+        （神速追击将被视为追击，
+        　会受「伤害降低◯◯％」等效果影响，
+        　但不受无法追击、攻击２次的效果影响）
+        （若有多个相同系统效果，仅取最大值）
+      - |-
+        $aEnables【Canto (Dist.; Max ３, Min １)】.
+
+        If a skill compares unit's Res to a foe's or ally's
+        Res, treats unit's Res as if granted +5.
+
+        For foes on the map whose Res < unit's Res at
+        start of combat, inflicts Atk/Spd/Def/Res-Y
+        (Y = number of types of Bonus effects,
+        excluding stat bonuses, and Penalty effects,
+        excluding stat penalties, active on player team
+        and enemy team; max 7), reduces the
+        percentage of foe's non-Special "reduce
+        damage by X%" skills by 50% (excluding
+        area-of-effect Specials), and foe suffers +10
+        damage during combat (excluding
+        area-of-effect Specials).
+
+        Grants Atk+Z to unit (Z = unit's max Special
+        cooldown count value × 4), inflicts
+        Atk/Spd/Res-5 on foe, reduces damage from
+        foe's attacks by 20% of unit's Res (excluding
+        area-of-effect Specials), grants Special
+        cooldown count-2 to unit before unit's first
+        attack, and grants Special cooldown count-2 to
+        unit before unit's first follow-up attack during
+        combat. If unit's Spd + Res ≥ foe's Spd +
+        Res - 10, triggers【Potent Follow X%】
+        during combat (if unit cannot perform follow-up
+        and attack twice, X = 100; otherwise, X = 50).
+
+        【Canto (Dist.; Max ３, Min １)】
+        After an attack, Assist skill, or structure
+        destruction, unit can move spaces = number
+        of spaces from start position to end position
+        unit moved prior to taking action (max ３;
+        min １; if unit used a movement skill
+        that warped them, unit can move １ space(s).)
+
+        【Potent Follow X%】
+        Triggers an additional follow-up attack
+        immediately after unit's standard follow-up
+        attack and deals damage = X% of unit's normal
+        attack damage (if unit cannot make a follow-up
+        attack, this effect triggers when the standard
+        follow-up attack would occur; this effect is
+        treated like a follow-up attack, so effects like
+        "reduce damage by X%" still apply, but this
+        effect is not affected by effects that prevent
+        follow-ups or "attacks twice" effects; only
+        highest value applied; does not stack).
+    SEARCH:
+      - 負けず嫌い
+      - 爭強好勝
+      - 争强好胜
+      - Competitive Zeal
   負の力:
     .:
       - 負の力
@@ -273260,6 +275204,287 @@ MSID - Skill:
       - 軍師諫言之杖
       - 军师谏言之杖
       - Diplomacy Staff
+  軍師の諫言の杖R:
+    H:
+      - |-
+        $aマップ上の
+        戦闘開始時に自分より魔防が１以上低い敵は、
+        戦闘中、攻撃、守備、魔防－○（最大７）
+        （○は、自軍と敵軍の
+        　強化を除く【有利な状態】と
+        　弱化を除く【不利な状態異常】の種類数）、
+        奥義以外のスキルによる
+        「ダメージを◯◯％軽減」を半分無効
+        （無効にする数値は端数切捨て）
+        （範囲奥義を除く）、
+        戦闘中と戦闘後、ＨＰを回復できない
+        （スキル所持者以外の戦闘で
+        　【暗闘】などの効果が発動している時、
+        　戦闘後にＨＰを回復できない効果も無効化される）
+
+        戦闘中、攻撃、速さ、守備、魔防＋１０、
+        与えるダメージ＋２５（範囲奥義を除く）
+
+        【暗闘】
+        戦闘中、自分以外の味方のスキルを無効化する状態異常
+      - |-
+        $a地圖上
+        戰鬥開始時魔防低於自己的敵人，
+        戰鬥中的攻擊、防守、魔防－○（最大７）
+        （○的數值為：我軍及敵軍受到的
+        　強化以外【有利的狀態】及
+        　弱化以外【不利的異常狀態】種類數量），
+        奧義相關技能以外的
+        「傷害降低◯◯％」效果減少一半
+        （計算效果時，小數點後無條件捨去）
+        （範圍奧義除外），
+        戰鬥中與戰鬥後，無法回復ＨＰ
+        （在持有此技能者以外的戰鬥中
+        　發動【暗鬥】等效果時，
+        　戰鬥後無法回復ＨＰ的效果也會被抵銷）
+
+        戰鬥中的攻擊、速度、防守、魔防＋１０，
+        給予的傷害＋２５（範圍奧義除外）
+
+        【暗鬥】
+        戰鬥中，抵銷來自自己以外的我方技能的異常狀態
+      - |-
+        $a地图上
+        战斗开始时魔防低于自己的敌人，
+        战斗中的攻击、防守、魔防－○（最大７）
+        （○的数值为：我军及敌军受到的
+        　强化以外【有利的状态】及
+        　弱化以外【不利的异常状态】种类数量），
+        奥义相关技能以外的
+        「伤害降低◯◯％」效果减少一半
+        （计算效果时，小数点后无条件舍去）
+        （范围奥义除外），
+        战斗中与战斗后，无法回复ＨＰ
+        （在持有此技能者以外的战斗中
+        　发动【暗斗】等效果时，
+        　战斗后无法回复ＨＰ的效果也会被抵消）
+
+        战斗中的攻击、速度、防守、魔防＋１０，
+        给予的伤害＋２５（范围奥义除外）
+
+        【暗斗】
+        战斗中，抵消来自自己以外的我方技能的异常状态
+      - |-
+        $aFor foes on the map whose Res < unit's Res at
+        start of combat, inflicts Atk/Def/Res-X
+        (X = number of types of Bonus effects,
+        excluding stat bonuses, and Penalty effects,
+        excluding stat penalties, active on player team
+        and enemy team; max 7) and reduces the
+        percentage of foe's non-Special "reduce
+        damage by X%" skills by 50% during combat
+        (excluding area-of-effect Specials), and those
+        foes cannot recover HP during or after combat
+        (when an effect such as 【Feud】is triggered
+        for allies, excluding unit, that effect will also
+        neutralize this skill's "cannot recover HP after
+        combat" effect on their foes).
+
+        Grants Atk/Spd/Def/Res+10 to unit and unit
+        deals +25 damage during combat (excluding
+        area-of-effect Specials).
+
+        【Feud】
+        Disables all ally skills (excluding unit's)
+        during combat.
+  軍師の諫言の杖改:
+    H:
+      - |-
+        $a杖は他の武器同様のダメージ計算になる
+
+        ターン開始時、自分と後述の対象の奥義発動カウント－２
+
+        自軍ターン開始時、および、敵軍ターン開始時、
+        自分と後述の対象の攻撃、守備、魔防＋６、
+        【七色の叫び】、「戦闘中、絶対追撃」を付与、かつ
+        味方が１人以上撃破されている時、さらに、
+        【待ち伏せ】、【団結】、「敵は追撃不可」を付与
+        （１ターン）
+        （対象：
+        　自軍内に支援を結んでいる相手がいる時は、支援相手、
+        　自軍内に支援を結んでいる相手がいない時は、
+        　自軍内で出撃時の守備が最も高い味方（自分を除く））
+
+        戦闘中、攻撃、速さ、守備、魔防＋５、
+        受けるダメージ－１５（範囲奥義を除く）、
+        自分の最初の攻撃前に奥義発動カウント－１
+
+        【七色の叫び】
+        戦闘中、攻撃、速さ、守備、魔防＋５、かつ
+        攻撃時に発動する奥義を装備している時、
+        戦闘中、自分の最初の攻撃前に、
+        自身の奥義発動カウント－○
+        ○は、「２回攻撃」の効果を発動している時、または
+        奥義発動カウントの最大値が本来より減少している時
+        （奥義が発動しやすい時）は１、そうでない時は２
+
+        【待ち伏せ】
+        敵から攻撃された時、先制攻撃
+
+        【団結】
+        戦闘中、攻撃、速さ、守備、魔防＋○
+        （○は、マップ上の【団結】が付与されている
+        　味方の数（自分を含む）×２（最大８））
+
+        応援、移動系補助を使用した時、または、
+        自分に使用された時、相手に【団結】を付与（１ターン）
+
+        自分から攻撃した戦闘後、
+        周囲３マス以内の味方に【団結】を付与（１ターン）
+
+        周囲３マス以内で味方が自分から攻撃した戦闘後、
+        その味方に【団結】を付与（１ターン）
+      - |-
+        $a杖的傷害計算公式和其他武器相同
+
+        回合開始時，自己和下述對象的奧義發動計量－２
+
+        我軍回合及敵軍回合開始時，
+        自己和下述對象的攻擊、防守、魔防＋６，
+        賦予【七彩吶喊】、「戰鬥中必定可進行追擊」的效果，
+        且若已有我方單位遭到擊敗，
+        再賦予【埋伏】、【團結】、「敵方無法追擊」的效果
+        （１回合）
+        （對象：若我軍內有締結支援的對象時為支援對象，
+        　若我軍內沒有締結支援的對象時，
+        　則為我軍內出擊時防守最高的我方（自己除外））
+
+        戰鬥中的攻擊、速度、防守、魔防＋５，
+        所受傷害－１５（範圍奧義除外），
+        自己在初次攻擊前奧義發動計量－１
+
+        【七彩吶喊】
+        戰鬥中的攻擊、速度、防守、魔防＋５，
+        且若裝備有在攻擊時發動的奧義，
+        戰鬥中，在自己初次攻擊前，
+        自己的奧義發動計量－○
+        ○的數值為發動「攻擊２次」效果時，
+        或奧義發動計量最大值比原本低時
+        （容易發動奧義時）為１，
+        若非上述情形時則為２
+
+        【埋伏】
+        受到敵人攻擊時，可搶先攻擊
+
+        【團結】
+        戰鬥中的攻擊、速度、防守、魔防＋○，
+        （○的數值為：地圖上被賦予【團結】的
+        　我方人數（包含自己）×２（最大８））
+
+        使用或被施放支援、移動系輔助技能時，
+        賦予對方【團結】的效果（１回合）
+
+        由自己發動攻擊的戰鬥後，
+        賦予周圍３格內的我方【團結】的效果（１回合）
+
+        周圍３格內有我方單位由自己發動攻擊的戰鬥後，
+        賦予該我方單位【團結】的效果（１回合）
+      - |-
+        $a杖的伤害计算公式和其他武器相同
+
+        回合开始时，自己和下述对象的奥义发动计量－２
+
+        我军回合及敌军回合开始时，
+        自己和下述对象的攻击、防守、魔防＋６，
+        赋予【七彩呐喊】、「战斗中必定可进行追击」的效果，
+        且若已有我方单位遭到击败，
+        再赋予【埋伏】、【团结】、「敌方无法追击」的效果
+        （１回合）
+        （对象：若我军内有缔结支援的对象时为支援对象，
+        　若我军内没有缔结支援的对象时，
+        　则为我军内出击时防守最高的我方（自己除外））
+
+        战斗中的攻击、速度、防守、魔防＋５，
+        所受伤害－１５（范围奥义除外），
+        自己在初次攻击前奥义发动计量－１
+
+        【七彩呐喊】
+        战斗中的攻击、速度、防守、魔防＋５，
+        且若装备有在攻击时发动的奥义，
+        战斗中，在自己初次攻击前，
+        自己的奥义发动计量－○
+        ○的数值为发动「攻击２次」效果时，
+        或奥义发动计量最大值比原本低时
+        （容易发动奥义时）为１，
+        若非上述情形时则为２
+
+        【埋伏】
+        受到敌人攻击时，可抢先攻击
+
+        【团结】
+        战斗中的攻击、速度、防守、魔防＋○，
+        （○的数值为：地图上被赋予【团结】的
+        　我方人数（包含自己）×２（最大８））
+
+        使用或被施放支援、移动系辅助技能时，
+        赋予对方【团结】的效果（１回合）
+
+        由自己发动攻击的战斗后，
+        赋予周围３格内的我方【团结】的效果（１回合）
+
+        周围３格内有我方单位由自己发动攻击的战斗后，
+        赋予该我方单位【团结】的效果（１回合）
+      - |-
+        $aCalculates damage from staff like other
+        weapons.
+
+        At start of turn, grants Special cooldown
+        count-2 to unit and certain target ally.
+
+        For unit and certain target ally, at start of
+        player phase or enemy phase, grants
+        Atk/Def/Res+6,【Rally Spectrum】, and "unit
+        makes a guaranteed follow-up attack during
+        combat" for 1 turn, and also, if at least one ally
+        has been defeated, grants【Vantage】,【Union】,
+        and "foe cannot make a follow-up attack" for 1
+        turn.
+
+        (If support partner is on player team, targets
+        any support partner; otherwise, targets ally
+        with the highest Def at start of battle,
+        excluding unit.)
+
+        Grants Atk/Spd/Def/Res+5 to unit, reduces
+        damage from foe's attacks by 15 (excluding
+        area-of-effect Specials), and grants Special
+        cooldown count-1 to unit before unit's first
+        attack during combat.
+
+        【Rally Spectrum】
+        Grants Atk/Spd/Def/Res+5 to unit during
+        combat and if unit's attack can trigger unit's
+        Special, grants Special cooldown count-X to
+        unit before unit's first attack during combat
+        (X = 1 if unit can trigger the "unit attacks twice"
+        effect or if unit's maximum Special cooldown
+        count is reduced (Special trigger is accelerated);
+        otherwise, X = 2).
+
+        【Vantage】
+        If foe initiates combat, unit can counterattack
+        before foe's first attack.
+
+        【Union】
+        Grants Atk/Spd/Def/Res+X to unit during
+        combat (X = number of allies on the map
+        with Union active, including unit, × 2; max 8).
+
+        If a Rally or movement Assist skill is used by
+        unit or targets unit, grants Union to target ally
+        or targeting ally for 1 turn.
+
+        If unit initiates combat, grants Union to allies
+        within 3 spaces of unit after combat for 1 turn.
+
+        If ally within 3 spaces of unit initiates combat,
+        grants Union to that ally after their combat for
+        1 turn.
   軍師の雷書:
     .:
       - 軍師の雷書
@@ -300926,6 +303151,257 @@ MSID - Skill:
       - 封閉新娘捧花
       - 封闭新娘捧花
       - Closing Florets
+  閉ざせし救世の書:
+    .:
+      - 閉ざせし救世の書
+      - 封閉救世之書
+      - 封闭救世之书
+      - Chosen Tome
+    H:
+      - |-
+        $a【再移動（マス間の距離、最大３、最低１）】を発動可能
+        奥義が発動しやすい（発動カウント－１）
+
+        自軍ターン開始時、および、敵軍ターン開始時、
+        自分と周囲２マス以内の味方に
+        【双界効果・刃】、【赤の呪い】、【初撃の鼓動】を付与
+        （１ターン）
+
+        戦闘中、攻撃、速さ、守備、魔防＋１５、
+        与えるダメージ＋２５（範囲奥義を除く）、
+        受けるダメージ－１５（範囲奥義を除く）
+
+        下記の【スタイル・射程＋】を使用可能
+        ――【スタイル・射程＋】：閉ざせし救世の書――
+        ３マス離れた敵を攻撃可能（２マス離れた敵は攻撃不可）
+
+        戦闘中、自分の追撃の速さ条件－１０
+        このスタイルは１ターン１回のみ使用可能
+        ―――――――――――――――――――――――
+
+        【再移動（マス間の距離、最大３、最低１）】
+        自分から攻撃、補助、地形破壊の行動をした後、
+        直後に移動できる
+
+        移動できる距離は、
+        上記の行動前の移動前と移動後のマスの距離
+        （最大３、最低１（ワープ移動時も最低１））
+
+        【双界効果・刃】
+        戦闘中、攻撃、速さ＋４
+
+        【赤の呪い】
+        周囲３マス以内の敵は、戦闘中、速さ、守備、魔防－４
+
+        【初撃の鼓動】
+        戦闘中、自分の最初の攻撃前に奥義発動カウント－１
+
+        【スタイル・射程＋】
+        画面下の「スタイルボタン」で、スタイルを使用可能
+
+        スタイルの状態は、スキル所有者の行動時にのみ有効
+        自分がダブル状態の時、または
+        スタイルを持つスキルを複数装備している時、
+        スタイルは無効となる
+
+        【防壁】の効果を発動している敵の周囲○マス以内を
+        通過できない（すり抜けを持つ場合は無効）
+        （○は、スタイル使用時に攻撃可能となる距離）
+        下記のいずれかの条件を満たしている時、反撃を受ける
+        （条件Ａ：敵が重装、かつ、敵の射程が
+        　　　　　「スタイル使用前の自分の射程」と同じ時
+        　条件Ｂ：敵が「距離に関係なく反撃」を持つ時
+        　条件Ｃ：敵の射程が自分と敵の距離と同じ時）
+        戦闘後移動スキルは無効
+        スキル効果の射程の判定は、
+        「スタイル使用前の自分の射程」で行う
+      - |-
+        $a可發動【再移動（格子間的距離，最大３、最少１）】
+        容易發動奧義（發動計量－１）
+
+        我軍回合及敵軍回合開始時，
+        賦予自己和周圍２格內的我方
+        【雙界效果・刃】、【赤紅詛咒】、【初擊之躍動】的效果
+        （１回合）
+
+        戰鬥中的攻擊、速度、防守、魔防＋１５，
+        給予的傷害＋２５（範圍奧義除外），
+        所受傷害－１５（範圍奧義除外）
+
+        可使用下述的【戰法・射程＋】
+        ―――【戰法・射程＋】：封閉救世之書―――
+        可攻擊與自己相距３格的敵人
+        （無法攻擊與自己相距２格的敵人）
+
+        戰鬥中，自己的追擊的速度條件－１０
+        此戰法１回合僅可使用１次
+        ―――――――――――――――――――――
+
+        【再移動（格子間的距離，最大３、最少１）】
+        由自己發動攻擊、輔助及破壞地形的行動後，
+        可馬上移動
+
+        可移動的範圍為
+        上述行動前的移動前與移動後的格子距離
+        （最大３、最少１（傳送時也為最少１））
+
+        【雙界效果・刃】
+        戰鬥中的攻擊及速度＋４
+
+        【赤紅詛咒】
+        周圍３格內的敵人戰鬥中的速度、防守、魔防－４
+
+        【初擊之躍動】
+        戰鬥中，自己在初次攻擊前奧義發動計量－１
+
+        【戰法・射程＋】
+        點觸畫面下方的「戰法按鈕」，即可使用戰法
+
+        戰法狀態僅在技能持有者行動時有效
+        若自身處於雙人組合狀態，
+        或裝備多個持有戰法的技能，
+        戰法將無效
+
+        敵人發動【防護屏障】效果時，無法穿越
+        其周圍○格以內的格子（若持有穿越則無效）
+        （○的數值為：使用戰法時可攻擊的距離）
+        滿足下列任一條件時，將受到反擊
+        （條件Ａ：敵人為重裝，且敵人射程
+        　　　　　和「使用戰法前的自己射程」相同時
+        　條件Ｂ：敵人擁有「可無視距離進行反擊」時
+        　條件Ｃ：敵人射程和自己與敵人的距離相同時）
+        戰鬥後移動技能會無效
+        技能效果的射程判定視為
+        「使用戰法前的自己射程」
+      - |-
+        $a可发动【再移动（格子间的距离，最大３、最少１）】
+        容易发动奥义（发动计量－１）
+
+        我军回合及敌军回合开始时，
+        赋予自己和周围２格内的我方
+        【双界效果・刃】、【赤红诅咒】、【初击之跃动】的效果
+        （１回合）
+
+        战斗中的攻击、速度、防守、魔防＋１５，
+        给予的伤害＋２５（范围奥义除外），
+        所受伤害－１５（范围奥义除外）
+
+        可使用下述的【战法・射程＋】
+        ―――【战法・射程＋】：封闭救世之书―――
+        可攻击与自己相距３格的敌人
+        （无法攻击与自己相距２格的敌人）
+
+        战斗中，自己的追击的速度条件－１０
+        此战法１回合仅可使用１次
+        ―――――――――――――――――――――
+
+        【再移动（格子间的距离，最大３、最少１）】
+        由自己发动攻击、辅助及破坏地形的行动后，
+        可马上移动
+
+        可移动的范围为
+        上述行动前的移动前与移动后的格子距离
+        （最大３、最少１（传送时也为最少１））
+
+        【双界效果・刃】
+        战斗中的攻击及速度＋４
+
+        【赤红诅咒】
+        周围３格内的敌人战斗中的速度、防守、魔防－４
+
+        【初击之跃动】
+        战斗中，自己在初次攻击前奥义发动计量－１
+
+        【战法・射程＋】
+        点触画面下方的「战法按钮」，即可使用战法
+
+        战法状态仅在技能持有者行动时有效
+        若自身处于双人组合状态，
+        或装备多个持有战法的技能，
+        战法将无效
+
+        敌人发动【防护屏障】效果时，无法穿越
+        其周围○格以内的格子（若持有穿越则无效）
+        （○的数值为：使用战法时可攻击的距离）
+        满足下列任一条件时，将受到反击
+        （条件Ａ：敌人为重装，且敌人射程
+        　　　　　和「使用战法前的自己射程」相同时
+        　条件Ｂ：敌人拥有「可无视距离进行反击」时
+        　条件Ｃ：敌人射程和自己与敌人的距离相同时）
+        战斗后移动技能会无效
+        技能效果的射程判定视为
+        「使用战法前的自己射程」
+      - |-
+        $aEnables【Canto (Dist.; Max ３, Min １)】.
+        Accelerates Special trigger (cooldown count-1).
+
+        At start of player phase or enemy phase,
+        grants【Resonance: Blades】,【Anathema】,
+        and【Preempt Pulse】to unit and allies
+        within 2 spaces of unit for 1 turn.
+
+        Grants Atk/Spd/Def/Res+15 to unit, unit deals
+        +25 damage (excluding area-of-effect
+        Specials), and reduces damage from foe's
+        attacks by 15 during combat (excluding
+        area-of-effect Specials).
+
+        Unit can use the following【Range+ Style】:
+        ――――――― Chosen Tome Style ―――――――
+        Unit can attack foes 3 spaces away (unit
+        cannot attack foes 2 spaces away).
+
+        Decreases Spd difference necessary for unit to
+        make a follow-up attack by 10 during combat.
+        This Style can be used only once per turn.
+        ―――――――――――――――――――――――――
+
+        【Canto (Dist.; Max ３, Min １)】
+        After an attack, Assist skill, or structure
+        destruction, unit can move spaces = number
+        of spaces from start position to end position
+        unit moved prior to taking action (max ３;
+        min １; if unit used a movement skill
+        that warped them, unit can move １ space(s).)
+
+        【Resonance: Blades】
+        Grants Atk/Spd+4 during combat.
+
+        【Anathema】
+        Inflicts Spd/Def/Res-4 on foes within 3 spaces
+        of unit during combat.
+
+        【Preempt Pulse】
+        Grants Special cooldown count-1 to unit
+        before unit's first attack during combat.
+
+        【Range+ Style】
+        Change Style using the Style button at the
+        bottom of the screen.
+
+        A unit's Style is only active when that unit
+        is taking an action. Style use is disabled when
+        unit is deployed using Pair Up or when unit is
+        equipped with multiple skills that have a Style.
+
+        Cannot move through spaces within X spaces
+        of foe that has triggered the Bulwark effect
+        (does not apply if unit has a Pass skill;
+        X = unit's Range when using this Style).
+        Unit suffers a counterattack if any of the
+        following conditions are met: foe is armored
+        with Range = unit's Range prior to using this
+        Style, foe can counterattack regardless of
+        unit's range, or foe's Range is the same as the
+        distance between unit and foe. After-combat
+        movement effects do not occur. Skill effect's
+        Range is treated as the unit's Range prior to
+        using this Style.
+    SEARCH:
+      - 閉ざせし救世の書
+      - 封閉救世之書
+      - 封闭救世之书
+      - Chosen Tome
   閉界:
     .:
       - 閉界
@@ -305841,6 +308317,83 @@ MSID - Skill:
       - 神明的雷神之槌
       - 神明的雷神之槌
       - Thunder's Mjolnir
+  雷神トールハンマーR:
+    H:
+      - |-
+        自分と、自身を中心とした縦３列と横３列の味方は、
+        戦闘中、攻撃、速さ、守備、魔防＋○
+        （○は、自分は１０、味方は５）、
+        自分の追撃の速さ条件－１０、かつ
+        自分から攻撃した時、
+        追撃可能なら自分の攻撃の直後に追撃を行う
+
+        戦闘中、受けるダメージ－１５（範囲奥義を除く）
+      - |-
+        自己和位於自身縱向３列及橫向３列內的我方，
+        戰鬥中的攻擊、速度、防守、魔防＋○
+        （○的數值為：自己為１０，我方為５），
+        自己的追擊的速度條件－１０，
+        且由自己發動攻擊時，
+        若可進行追擊，則會在自己攻擊後立刻進行追擊
+
+        戰鬥中，所受傷害－１５（範圍奧義除外）
+      - |-
+        自己和位于自身纵向３列及横向３列内的我方，
+        战斗中的攻击、速度、防守、魔防＋○
+        （○的数值为：自己为１０，我方为５），
+        自己的追击的速度条件－１０，
+        且由自己发动攻击时，
+        若可进行追击，则会在自己攻击后立刻进行追击
+
+        战斗中，所受伤害－１５（范围奥义除外）
+      - |-
+        For unit and allies within 3 rows or 3 columns
+        centered on unit, grants Atk/Spd/Def/Res+X
+        (for unit, X = 10; for allies, X = 5) and decreases
+        Spd difference necessary to make a follow-up
+        attack by 10 during combat, and also, if unit or
+        ally initiates combat, unit or ally can make a
+        follow-up attack before foe's next attack.
+
+        Reduces damage from foe's attacks by 15
+        during combat (excluding area-of-effect
+        Specials).
+  雷神トールハンマー改:
+    H:
+      - |-
+        奥義が発動しやすい（発動カウント－１）
+
+        戦闘中、攻撃、速さ＋６、守備、魔防＋５、
+        与えるダメージ＋２５（範囲奥義を除く）、
+        敵の奥義発動カウント変動量＋を無効、かつ
+        自身の奥義発動カウント変動量－を無効、
+        速さが「敵の速さ－７」以上の時、２回攻撃
+      - |-
+        容易發動奧義（發動計量－１）
+
+        戰鬥中的攻擊及速度＋６、防守及魔防＋５，
+        給予的傷害＋２５（範圍奧義除外），
+        抵銷敵人的奧義發動計量變化量＋，
+        並抵銷自己的奧義發動計量變化量－，
+        速度為（敵人的速度－７）以上時，攻擊２次
+      - |-
+        容易发动奥义（发动计量－１）
+
+        战斗中的攻击及速度＋６、防守及魔防＋５，
+        给予的伤害＋２５（范围奥义除外），
+        抵消敌人的奥义发动计量变化量＋，
+        并抵消自己的奥义发动计量变化量－，
+        速度为（敌人的速度－７）以上时，攻击２次
+      - |-
+        Accelerates Special trigger (cooldown count-1).
+
+        Grants Atk/Spd+6 and Def/Res+5 to unit, unit
+        deals +25 damage (excluding area-of-effect
+        Specials), and neutralizes effects that grant
+        "Special cooldown charge +X" to foe or inflict
+        "Special cooldown charge -X" on unit during
+        combat. If unit's Spd ≥ foe's Spd-7, unit
+        attacks twice during combat.
   雷神刀:
     .:
       - 雷神刀
@@ -307209,6 +309762,62 @@ MSID - Skill:
       - 霹靂閃電･初擊躍動
       - 霹雳闪电･初击跃动
       - Burst of Thunder
+  霹靂閃電・追撃鼓動:
+    .:
+      - 霹靂閃電・追撃鼓動
+      - 霹靂閃電・追擊躍動
+      - 霹雳闪电・追击跃动
+      - Thunder Pulse F
+    H:
+      - |-
+        ターン開始時、移動＋１（１ターン、重複しない）
+
+        戦闘中、攻撃、速さ、守備、魔防が
+        攻撃した側（自分からなら自分、敵からなら敵）の
+        移動前と移動後のマスの距離×２だけ増加（最大６）、
+        ダメージ＋５（範囲奥義を除く）、
+        最初に受けた攻撃と２回攻撃のダメージ－５、
+        自分の最初の追撃前に奥義発動カウント－２
+      - |-
+        回合開始時，移動＋１（１回合，不可累計）
+
+        戰鬥中的攻擊、速度、防守、魔防提升
+        （提升數值為：攻擊方（由自己發動攻擊時為自己，
+        　由敵人發動攻擊時為敵人）
+        　移動前與移動後的格子距離×２（最大６）），
+        造成的傷害＋５（範圍奧義除外），
+        將戰鬥中一開始受到的攻擊和攻擊２次的傷害－５，
+        自己在初次追擊前奧義發動計量－２
+      - |-
+        回合开始时，移动＋１（１回合，不可累计）
+
+        战斗中的攻击、速度、防守、魔防提升
+        （提升数值为：攻击方（由自己发动攻击时为自己，
+        　由敌人发动攻击时为敌人）
+        　移动前与移动后的格子距离×２（最大６）），
+        造成的伤害＋５（范围奥义除外），
+        将战斗中一开始受到的攻击和攻击２次的伤害－５，
+        自己在初次追击前奥义发动计量－２
+      - |-
+        At start of turn, unit can move 1 extra space
+        (that turn only; does not stack).
+
+        Grants Atk/Spd/Def/Res+X to unit (X = 2 ×
+        number of spaces from start position to end
+        position of whoever initiated combat; max 6),
+        unit deals +5 damage (excluding area-of-effect
+        Specials), reduces damage from foe's first
+        attack by 5 ("first attack" normally means only
+        the first strike; for effects that grant "unit
+        attacks twice," it means the first and second
+        strikes), and grants Special cooldown count-2
+        to unit before unit's first follow-up attack
+        during combat.
+    SEARCH:
+      - 霹靂閃電･追撃鼓動
+      - 霹靂閃電･追擊躍動
+      - 霹雳闪电･追击跃动
+      - Thunder Pulse F
   霹靂閃電・鬼没:
     .:
       - 霹靂閃電・鬼没
@@ -310216,6 +312825,83 @@ MSID - Skill:
       - 響･鬼神一擊
       - 响･鬼神一击
       - Death Blow Echo
+  響・魔の神髄・枷:
+    .:
+      - 響・魔の神髄・枷
+      - 響・魔之精髓・枷鎖
+      - 响・魔之精髓・枷锁
+      - Demonic Echo
+    H:
+      - |-
+        $aターン開始時、および、
+        行動後（再移動が発動した時は再移動後）、
+        最も近い敵とその周囲２マス以内の敵に
+        【魔防の枷】を付与（敵の次回行動終了まで）
+
+        戦闘中、与えるダメージ＋奥義発動カウント最大値×２
+        （範囲奥義を除く）、
+        受けるダメージ－奥義発動カウント最大値
+        （範囲奥義を除く）、
+        自分の最初の攻撃前に奥義発動カウント－１
+
+        【魔防の枷】
+        戦闘中、魔防が自分の弱化を除く
+        【不利な状態異常】の数＋４だけ減少（最大８）
+      - |-
+        $a回合開始時及
+        行動後（發動再移動時則於再移動結束後），
+        為離自己最近的敵人與其周圍２格內的敵人
+        附加【魔防枷鎖】的異常狀態（直到敵人下次行動結束）
+
+        戰鬥中，給予的傷害＋（奧義發動計量最大值×２）
+        （範圍奧義除外），
+        所受傷害－奧義發動計量最大值
+        （範圍奧義除外），
+        自己在初次攻擊前奧義發動計量－１
+
+        【魔防枷鎖】
+        戰鬥中的魔防下降
+        （下降數值為：自己受到的弱化以外
+        　【不利的異常狀態】數量＋４）（最大８）
+      - |-
+        $a回合开始时及
+        行动后（发动再移动时则于再移动结束后），
+        为离自己最近的敌人与其周围２格内的敌人
+        附加【魔防枷锁】的异常状态（直到敌人下次行动结束）
+
+        战斗中，给予的伤害＋（奥义发动计量最大值×２）
+        （范围奥义除外），
+        所受伤害－奥义发动计量最大值
+        （范围奥义除外），
+        自己在初次攻击前奥义发动计量－１
+
+        【魔防枷锁】
+        战斗中的魔防下降
+        （下降数值为：自己受到的弱化以外
+        　【不利的异常状态】数量＋４）（最大８）
+      - |-
+        $aAt start of turn and after unit acts (if Canto
+        triggers, after Canto), inflicts【Res Shackle】
+        on closest foes and foes within 2 spaces of
+        those foes through their next actions.
+
+        Unit deals damage = unit's max Special
+        cooldown count value × 2 (excluding
+        area-of-effect Specials), reduces damage from
+        foe's attacks by unit's max Special cooldown
+        count value (excluding area-of-effect Specials),
+        and grants Special cooldown count-1 to unit
+        before unit's first attack during combat.
+
+        【Res Shackle】
+        Inflicts penalty on unit's Res during combat =
+        number of Penalty effects active on unit + 4,
+        excluding stat penalties (max 8).
+    SEARCH:
+      - 響･魔の神髄･枷
+      - 響･魔之精髓･枷鎖
+      - 响･魔之精髓･枷锁
+      - Demonic Echo
   響・魔防の竜眼:
     .:
       - 響・魔防の竜眼
@@ -310702,6 +313388,277 @@ MSID - Skill:
       - 風之部落的金棒+
       - 风之部落的金棒+
       - Wind Tribe Club+
+  風任せ:
+    .:
+      - 風任せ
+      - 隨風
+      - 随风
+      - Wind's Caprice
+    H:
+      - |-
+        $a【再移動（マス間の距離、最大３、最低１）】を発動可能
+
+        応援、移動系補助を使用した時、または、
+        自分に使用された時、移動後の自分と相手それぞれの
+        周囲２マス以内の味方（自分、相手を含む）に
+        【状態奪取無効】、「敵の強化の＋を無効」を付与
+        （１ターン）
+
+        現在のターン中に自分が補助を行っていて、
+        再移動後（再移動制限により行動を終了する場合も含む）、
+        自分を行動可能な状態にし、再移動を再発動可能にする
+        （１ターンに１回のみ、
+        　再移動で飛空城の罠の効果を受けた時は発動しない）
+
+        戦闘中、攻撃、速さ、守備、魔防＋１０、
+        与えるダメージ＋７（範囲奥義を除く）、
+        受けるダメージ－７（範囲奥義を除く）、
+        敵の絶対追撃を無効、かつ、自分の追撃不可を無効、かつ
+        追撃の速さ条件を－１０した状態で
+        追撃の速さ条件を満たしている時
+        （絶対追撃、追撃不可は含まない）、
+        戦闘中、【神速追撃：ダメージ１００％】を発動
+
+        戦闘開始時、自分のＨＰと敵のＨＰが
+        両方とも奇数、または、両方とも偶数であれば、
+        戦闘中、自分が受けるダメージを最大１に軽減する
+        （この効果は、以下のいずれかの場合のみ発動
+        　条件Ａ：自分から攻撃した時
+        　条件Ｂ：各ターンについて、このスキル所持者が
+        　　　　　ＨＰ条件を満たした状態で敵から攻撃された
+        　　　　　最初と２回目の戦闘）
+        （範囲奥義を除く）
+
+        【再移動（マス間の距離、最大３、最低１）】
+        自分から攻撃、補助、地形破壊の行動をした後、
+        直後に移動できる
+
+        移動できる距離は、
+        上記の行動前の移動前と移動後のマスの距離
+        （最大３、最低１（ワープ移動時も最低１））
+
+        【状態奪取無効】
+        戦闘中、攻撃、速さ、守備、魔防＋４
+
+        この状態を受けている者に対して、
+        【エーギル奪取】などによる
+        　「敵が受けている【有利な状態】を付与」かつ
+        　「敵の【有利な状態】を解除」の効果が発動された時、
+        自分および他の対象への、その効果を無効化し、
+        敵の【有利な状態】を解除
+        （同時に付与される敵の【有利な状態】は解除されない）
+
+        【神速追撃：ダメージ１００％】
+        自分の通常の追撃の直後、さらに追撃が発動する
+        神速追撃で与えるダメージは通常の攻撃時の１００％
+        （自分が追撃できない時は、通常の追撃のタイミングで発動）
+        （神速追撃は追撃として扱い、
+        　「ダメージを◯◯％軽減」等の対象となる、ただし、
+        　追撃不可、２回攻撃の効果は受けない）
+        （同系統効果複数時、最大値適用）
+      - |-
+        $a可發動【再移動（格子間的距離，最大３、最少１）】
+
+        使用或被施放支援、移動系輔助技能時，
+        移動後，為自己和對方各自周圍２格內的
+        我方單位（包含自己及對方）
+        賦予【狀態奪取無效】、「抵銷敵人的＋強化狀態」的效果
+        （１回合）
+
+        若現在的回合內自己有進行輔助，
+        再移動結束後（包含因再移動限制而結束行動的情況），
+        讓自己進入可再次行動的狀態，並可再次發動再移動
+        （１回合僅能發動１次，
+        　在再移動中受到飛空城陷阱的效果時不會發動）
+
+        戰鬥中的攻擊、速度、防守、魔防＋１０，
+        給予的傷害＋７（範圍奧義除外），
+        所受傷害－７（範圍奧義除外），
+        抵銷敵人擁有的絕對追擊狀態，
+        以及自己受到的無法追擊狀態，
+        且在追擊的速度條件－１０的狀態下
+        滿足追擊的速度條件時
+        （不包含絕對追擊、無法追擊），
+        戰鬥中發動【神速追擊：傷害１００％】
+
+        戰鬥開始時，若自己的ＨＰ和敵人的ＨＰ
+        兩者皆為奇數或兩者皆為偶數，
+        將自己在戰鬥中受到的傷害降低至最大１
+        （此效果只會在下列任一情況下發動
+        　條件Ａ：由自己發動攻擊時
+        　條件Ｂ：在各回合中，持有此技能者
+        　　　　　在滿足ＨＰ條件的狀態下受到敵人攻擊的
+        　　　　　初次及第２次戰鬥）
+        （範圍奧義除外）
+
+        【再移動（格子間的距離，最大３、最少１）】
+        由自己發動攻擊、輔助及破壞地形的行動後，
+        可馬上移動
+
+        可移動的範圍為
+        上述行動前的移動前與移動後的格子距離
+        （最大３、最少１（傳送時也為最少１））
+
+        【狀態奪取無效】
+        戰鬥中的攻擊、速度、防守、魔防＋４
+
+        對受到此狀態者，
+        發動【奪取埃基璐】等技能的
+        「賦予敵人受到的【有利的狀態】」以及
+        「解除敵人的【有利的狀態】」的效果時，
+        抵銷自己和其他目標的該效果，
+        並解除敵人的【有利的狀態】
+        （無法解除敵人於同一時間賦予的【有利的狀態】）
+
+        【神速追擊：傷害１００％】
+        於自己的一般追擊後，立刻發動額外追擊
+        透過神速追擊給予的傷害為一般攻擊時的１００％
+        （自己無法追擊時，將於一般追擊的時間點發動）
+        （神速追擊將被視為追擊，
+        　會受「傷害降低◯◯％」等效果影響，
+        　但不受無法追擊、攻擊２次的效果影響）
+        （若有多個相同系統效果，僅取最大值）
+      - |-
+        $a可发动【再移动（格子间的距离，最大３、最少１）】
+
+        使用或被施放支援、移动系辅助技能时，
+        移动后，为自己和对方各自周围２格内的
+        我方单位（包含自己及对方）
+        赋予【状态夺取无效】、「抵消敌人的＋强化状态」的效果
+        （１回合）
+
+        若现在的回合内自己有进行辅助，
+        再移动结束后（包含因再移动限制而结束行动的情况），
+        让自己进入可再次行动的状态，并可再次发动再移动
+        （１回合仅能发动１次，
+        　在再移动中受到飞空城陷阱的效果时不会发动）
+
+        战斗中的攻击、速度、防守、魔防＋１０，
+        给予的伤害＋７（范围奥义除外），
+        所受伤害－７（范围奥义除外），
+        抵消敌人拥有的绝对追击状态，
+        以及自己受到的无法追击状态，
+        且在追击的速度条件－１０的状态下
+        满足追击的速度条件时
+        （不包含绝对追击、无法追击），
+        战斗中发动【神速追击：伤害１００％】
+
+        战斗开始时，若自己的ＨＰ和敌人的ＨＰ
+        两者皆为奇数或两者皆为偶数，
+        将自己在战斗中受到的伤害降低至最大１
+        （此效果只会在下列任一情况下发动
+        　条件Ａ：由自己发动攻击时
+        　条件Ｂ：在各回合中，持有此技能者
+        　　　　　在满足ＨＰ条件的状态下受到敌人攻击的
+        　　　　　初次及第２次战斗）
+        （范围奥义除外）
+
+        【再移动（格子间的距离，最大３、最少１）】
+        由自己发动攻击、辅助及破坏地形的行动后，
+        可马上移动
+
+        可移动的范围为
+        上述行动前的移动前与移动后的格子距离
+        （最大３、最少１（传送时也为最少１））
+
+        【状态夺取无效】
+        战斗中的攻击、速度、防守、魔防＋４
+
+        对受到此状态者，
+        发动【夺取埃基璐】等技能的
+        「赋予敌人受到的【有利的状态】」以及
+        「解除敌人的【有利的状态】」的效果时，
+        抵消自己和其他目标的该效果，
+        并解除敌人的【有利的状态】
+        （无法解除敌人于同一时间赋予的【有利的状态】）
+
+        【神速追击：伤害１００％】
+        于自己的一般追击后，立刻发动额外追击
+        透过神速追击给予的伤害为一般攻击时的１００％
+        （自己无法追击时，将于一般追击的时间点发动）
+        （神速追击将被视为追击，
+        　会受「伤害降低◯◯％」等效果影响，
+        　但不受无法追击、攻击２次的效果影响）
+        （若有多个相同系统效果，仅取最大值）
+      - |-
+        $aEnables【Canto (Dist.; Max ３, Min １)】.
+
+        If a Rally or movement Assist skill is used by
+        unit or targets unit, grants【Drain Cancel】and
+        "neutralizes foe's bonuses during combat" to
+        unit, target or targeting ally, and allies within 2
+        spaces of unit and target or targeting ally after
+        movement for 1 turn.
+
+        After Canto (including cases where action is
+        ended due to Canto Control), if unit has used
+        an Assist skill on the current turn, grants
+        another action to unit and re-enables Canto
+        (once per turn; does not trigger when affected
+        by effects of traps in Aether Raids during
+        Canto).
+
+        Grants Atk/Spd/Def/Res+10 to unit, unit deals
+        +7 damage (excluding area-of-effect Specials),
+        reduces damage from foe's attacks by 7
+        (excluding area-of-effect Specials), and
+        neutralizes effects that guarantee foe's
+        follow-up attacks and effects that prevent
+        unit's follow-up attacks during combat. If
+        decreasing the Spd difference necessary to
+        make a follow-up attack by 10 would allow
+        unit to trigger a follow-up attack (excluding
+        guaranteed or prevented follow-ups), triggers
+        【Potent Follow 100%】during combat.
+
+        At start of combat, if unit's and foe's HP are
+        both odd or both even numbers, reduces
+        damage from foe's attacks to a maximum of 1
+        during combat (this effect triggers if unit
+        initiates combat or it is unit's first or second
+        combat this turn initiated by foe where the HP
+        conditional is met; excluding area-of-effect
+        Specials).
+
+        【Canto (Dist.; Max ３, Min １)】
+        After an attack, Assist skill, or structure
+        destruction, unit can move spaces = number
+        of spaces from start position to end position
+        unit moved prior to taking action (max ３;
+        min １; if unit used a movement skill
+        that warped them, unit can move １ space(s).)
+
+        【Drain Cancel】
+        Grants Atk/Spd/Def/Res+4 to unit during
+        combat.
+
+        When a foe triggers both "grants the Bonus
+        effects active on foe" and "neutralizes any
+        Bonus active on foe" effects from skills such
+        as Essence Drain on unit with this status active,
+        prevents those effects on unit and other targets
+        and neutralizes any Bonus effects active on
+        that foe (does not neutralize Bonus effects
+        applied at the same time).
+
+        【Potent Follow 100%】
+        Triggers an additional follow-up attack
+        immediately after unit's standard follow-up
+        attack and deals damage = 100% of
+        unit's normal attack damage (if unit cannot
+        make a follow-up attack, this effect triggers
+        when the standard follow-up attack would
+        occur; this effect is treated like a follow-up
+        attack, so effects like "reduce damage by
+        X%" still apply, but this effect is not affected
+        by effects that prevent follow-ups or
+        "attacks twice" effects; only highest
+        value applied; does not stack).
+    SEARCH:
+      - 風任せ
+      - 隨風
+      - 随风
+      - Wind's Caprice
   風呼びの根源:
     .:
       - 風呼びの根源
@@ -312887,6 +315844,280 @@ MSID - Skill:
       - 飛走前導
       - 飞走前导
       - Soaring Guidance
+  食の連鎖の顎:
+    .:
+      - 食の連鎖の顎
+      - 進食的連鎖之顎
+      - 进食的连锁之腭
+      - Apex Maw
+    H:
+      - |-
+        $a【化身・重装】効果
+        奥義が発動しやすい（発動カウント－１）
+
+        ターン開始時、
+        自分と、自身を中心とした縦３列と横３列の味方の
+        攻撃、守備、魔防の【大器】＋２
+
+        戦闘中に攻撃していれば、戦闘後、
+        自分と、自身を中心とした縦３列と横３列の味方の
+        攻撃、守備、魔防の【大器】＋４
+
+        自軍ターン開始時、および、敵軍ターン開始時、
+        自分と周囲２マス以内の味方の守備、魔防＋６、
+        【真強化増幅】、【状態奪取無効】を付与（１ターン）
+
+        戦闘中、攻撃、速さ、守備、魔防＋１５、
+        与えるダメージ＋２５（範囲奥義を除く）、
+        受けるダメージ－１５（範囲奥義を除く）、
+        さらに、敵の奥義による攻撃で
+        受けるダメージ－１５（範囲奥義を除く）
+
+        戦闘中、敵の追撃のダメージを最大１に軽減する
+        （この効果は、下記のいずれかの場合のみ発動
+        　Ａ：自分から攻撃した時
+        　Ｂ：自分と敵のマスの距離が４以上で
+        　　　敵から攻撃された戦闘
+        　Ｃ：各ターンについて、このスキル所持者が
+        　　　「自分と敵のマスの距離が３以下で
+        　　　敵から攻撃された」最初と２回目の戦闘）
+
+        （このスキルによる【大器】の上限は、
+        　自分は２０、味方は１０）
+
+        【化身・重装】
+        ターン開始時、竜、獣以外の味方と隣接していない場合
+        化身状態になる（そうでない場合、化身状態を解除）
+        化身状態なら、攻撃＋２、かつ
+        敵から攻撃された時、距離に関係なく反撃する
+
+        【大器】
+        マップ終了時まで、【大器】＋○の値を
+        指定の能力に加算する
+
+        （【大器】は、
+        　各スキルの上限を超えて加算されない、
+        　加算後の能力値の上限は９９、
+        　有利な状態としては扱わない）
+
+        【真強化増幅】
+        戦闘中、攻撃、速さ、守備、魔防が
+        自分と周囲２マス以内にいる味方のうち
+        強化が最も高い値だけ上昇（能力値ごとに計算、１ターン）
+
+        【状態奪取無効】
+        戦闘中、攻撃、速さ、守備、魔防＋４
+
+        この状態を受けている者に対して、
+        【エーギル奪取】などによる
+        　「敵が受けている【有利な状態】を付与」かつ
+        　「敵の【有利な状態】を解除」の効果が発動された時、
+        自分および他の対象への、その効果を無効化し、
+        敵の【有利な状態】を解除
+        （同時に付与される敵の【有利な状態】は解除されない）
+      - |-
+        $a【化身・重裝】效果
+        容易發動奧義（發動計量－１）
+
+        回合開始時，
+        自己和位於自身縱向３列及橫向３列內的我方
+        攻擊、防守、魔防的【大器】＋２
+
+        若在戰鬥時進行攻擊，戰鬥後，
+        自己和位於自身縱向３列及橫向３列內的我方
+        攻擊、防守、魔防的【大器】＋４
+
+        我軍回合及敵軍回合開始時，
+        自己和周圍２格內的我方單位防守及魔防＋６，
+        並賦予【真強化增幅】、【狀態奪取無效】的效果
+        （１回合）
+
+        戰鬥中的攻擊、速度、防守、魔防＋１５，
+        給予的傷害＋２５（範圍奧義除外），
+        所受傷害－１５（範圍奧義除外），
+        受到敵人奧義攻擊的傷害再－１５（範圍奧義除外）
+
+        戰鬥中，將敵人的追擊傷害降低至最大１
+        （此效果只會在下列任一情況下發動
+        　Ａ：由自己發動攻擊時
+        　Ｂ：自己和敵人的格子距離為４以上
+        　　　受到敵人攻擊的戰鬥
+        　Ｃ：在各回合中，持有此技能者
+        　　　「自己和敵人的格子距離為３以下
+        　　　受到敵人攻擊」的初次及第２次戰鬥）
+
+        （受此技能影響的【大器】上限：
+        　自己為２０，我方為１０）
+
+        【化身・重裝】
+        回合開始時，若未與龍、獸以外的我方相鄰則為化身狀態
+        （若非上述情形，將解除化身狀態）
+        處於化身狀態時，攻擊＋２，
+        且受到敵人攻擊時，可無視距離進行反擊
+
+        【大器】
+        依【大器】＋○的數值提升指定能力，
+        直到地圖結束
+
+        （【大器】的提升值
+        　不會超越各技能的上限，
+        　提升後的能力值上限為９９。
+        　不會被視為有利的狀態）
+
+        【真強化增幅】
+        戰鬥中的攻擊、速度、防守、魔防提升
+        （提升數值為：自己和周圍２格內的我方單位當中
+        　最高的強化值）（依能力值不同分開計算，１回合）
+
+        【狀態奪取無效】
+        戰鬥中的攻擊、速度、防守、魔防＋４
+
+        對受到此狀態者，
+        發動【奪取埃基璐】等技能的
+        「賦予敵人受到的【有利的狀態】」以及
+        「解除敵人的【有利的狀態】」的效果時，
+        抵銷自己和其他目標的該效果，
+        並解除敵人的【有利的狀態】
+        （無法解除敵人於同一時間賦予的【有利的狀態】）
+      - |-
+        $a【化身・重装】效果
+        容易发动奥义（发动计量－１）
+
+        回合开始时，
+        自己和位于自身纵向３列及横向３列内的我方
+        攻击、防守、魔防的【大器】＋２
+
+        若在战斗时进行攻击，战斗后，
+        自己和位于自身纵向３列及横向３列内的我方
+        攻击、防守、魔防的【大器】＋４
+
+        我军回合及敌军回合开始时，
+        自己和周围２格内的我方单位防守及魔防＋６，
+        并赋予【真强化增幅】、【状态夺取无效】的效果
+        （１回合）
+
+        战斗中的攻击、速度、防守、魔防＋１５，
+        给予的伤害＋２５（范围奥义除外），
+        所受伤害－１５（范围奥义除外），
+        受到敌人奥义攻击的伤害再－１５（范围奥义除外）
+
+        战斗中，将敌人的追击伤害降低至最大１
+        （此效果只会在下列任一情况下发动
+        　Ａ：由自己发动攻击时
+        　Ｂ：自己和敌人的格子距离为４以上
+        　　　受到敌人攻击的战斗
+        　Ｃ：在各回合中，持有此技能者
+        　　　「自己和敌人的格子距离为３以下
+        　　　受到敌人攻击」的初次及第２次战斗）
+
+        （受此技能影响的【大器】上限：
+        　自己为２０，我方为１０）
+
+        【化身・重装】
+        回合开始时，若未与龙、兽以外的我方相邻则为化身状态
+        （若非上述情形，将解除化身状态）
+        处于化身状态时，攻击＋２，
+        且受到敌人攻击时，可无视距离进行反击
+
+        【大器】
+        依【大器】＋○的数值提升指定能力，
+        直到地图结束
+
+        （【大器】的提升值
+        　不会超越各技能的上限，
+        　提升后的能力值上限为９９。
+        　不会被视为有利的状态）
+
+        【真强化增幅】
+        战斗中的攻击、速度、防守、魔防提升
+        （提升数值为：自己和周围２格内的我方单位当中
+        　最高的强化值）（依能力值不同分开计算，１回合）
+
+        【状态夺取无效】
+        战斗中的攻击、速度、防守、魔防＋４
+
+        对受到此状态者，
+        发动【夺取埃基璐】等技能的
+        「赋予敌人受到的【有利的状态】」以及
+        「解除敌人的【有利的状态】」的效果时，
+        抵消自己和其他目标的该效果，
+        并解除敌人的【有利的状态】
+        （无法解除敌人于同一时间赋予的【有利的状态】）
+      - |-
+        $aEffect:【Beast (Armored)】
+        Accelerates Special trigger (cooldown count-1).
+
+        At start of turn, grants Atk/Def/Res
+        【Great Talent】+2 to unit and allies within 3 rows
+        or 3 columns centered on unit.
+
+        After combat, if unit attacked, grants
+        Atk/Def/Res【Great Talent】+4 to unit and allies
+        within 3 rows or 3 columns centered on unit.
+
+        At start of player phase or enemy phase,
+        grants Def/Res+6,【Fringe Bonus】, and【Drain Cancel】
+        to unit and allies within 2 spaces of unit for
+        1 turn.
+
+        Grants Atk/Spd/Def/Res+15 to unit, unit deals
+        +25 damage (excluding area-of-effect
+        Specials), reduces damage from foe's attacks
+        by 15 (excluding area-of-effect Specials), and
+        reduces damage from foe's Specials by an
+        additional 15 during combat (excluding
+        area-of-effect Specials).
+
+        If unit initiates combat, if foe initiates combat
+        and the number of spaces from unit's space
+        to foe's space ≥ 4, or if it is unit's first or
+        second combat this turn initiated by foe where
+        the number of spaces from unit's space to
+        foe's space ≤ 3, reduces damage from foe's
+        follow-up attack to a maximum of 1 during
+        combat.
+
+        (This skill grants max of【Great Talent】+20
+        for unit and【Great Talent】+10 for allies.)
+
+        【Beast (Armored)】
+        At start of turn, if unit is adjacent to only beast
+        or dragon allies or if unit is not adjacent to any
+        ally, unit transforms (otherwise, unit reverts).
+        If unit transforms, grants Atk+2, and unit can
+        counterattack regardless of foe's range.
+
+        【Great Talent】
+        Adds value of Great Talent (+X) to specified
+        stats (until end of battle; max value of X is
+        determined by the stat reaching the limit of 99,
+        each stat calculated separately and cannot
+        exceed max value for each skill; stat increases
+        are not treated as Bonus effects).
+
+        【Fringe Bonus】
+        Grants bonus to Atk/Spd/Def/Res during
+        combat = highest bonus on each stat between
+        unit and allies within 2 spaces of unit for 1 turn.
+        Calculates each stat bonus independently.
+
+        【Drain Cancel】
+        Grants Atk/Spd/Def/Res+4 to unit during
+        combat.
+
+        When a foe triggers both "grants the Bonus
+        effects active on foe" and "neutralizes any
+        Bonus active on foe" effects from skills such
+        as Essence Drain on unit with this status active,
+        prevents those effects on unit and other targets
+        and neutralizes any Bonus effects active on
+        that foe (does not neutralize Bonus effects
+        applied at the same time).
+    SEARCH:
+      - 食の連鎖の顎
+      - 進食的連鎖之顎
+      - 进食的连锁之腭
+      - Apex Maw
   騎乗突撃:
     .:
       - 騎乗突撃
@@ -317350,6 +320581,98 @@ MSID - Skill:
       - 魔刃之槍+
       - 魔刃之枪+
       - Hexblade Lance+
+  魔刃使い・追撃鼓動:
+    .:
+      - 魔刃使い・追撃鼓動
+      - 魔刃使・追擊躍動
+      - 魔刃使・追击跃动
+      - Hexblade Pulse F
+    H:
+      - |-
+        $a自軍ターン開始時、および、敵軍ターン開始時、
+        自分と周囲２マス以内の
+        剣、槍、斧、弓、暗器、獣の味方に
+        【魔刃】、【攻撃の解放】を付与（１ターン）
+
+        戦闘中、攻撃、速さ、守備、魔防＋４、
+        与えるダメージ＋５（範囲奥義を除く）、
+        最初に受けた攻撃と２回攻撃のダメージ－５、
+        自分の最初の追撃前に奥義発動カウント－２
+
+        【魔刃】
+        戦闘中、敵の守備か魔防の低い方でダメージ計算
+        （１ターン、この効果は戦闘前奥義にも有効）
+
+        【攻撃の解放】
+        戦闘中、攻撃が自分の強化を除く
+        【有利な状態】の数＋４だけ増加（最大８）
+      - |-
+        $a我軍回合及敵軍回合開始時，
+        賦予自己和周圍２格內的
+        我方劍、槍、斧、弓、暗器、獸單位
+        【魔刃】、【攻擊解放】的效果（１回合）
+
+        戰鬥中的攻擊、速度、防守、魔防＋４，
+        給予的傷害＋５（範圍奧義除外），
+        將戰鬥中一開始受到的攻擊和攻擊２次的傷害－５，
+        自己在初次追擊前奧義發動計量－２
+
+        【魔刃】
+        戰鬥中，以敵人的防守及魔防中較低方計算傷害
+        （１回合，此效果也適用於戰鬥前發動的奧義）
+
+        【攻擊解放】
+        戰鬥中的攻擊提升
+        （提升數值為：自己受到的強化以外
+        　【有利的狀態】數量＋４）（最大８）
+      - |-
+        $a我军回合及敌军回合开始时，
+        赋予自己和周围２格内的
+        我方剑、枪、斧、弓、暗器、兽单位
+        【魔刃】、【攻击解放】的效果（１回合）
+
+        战斗中的攻击、速度、防守、魔防＋４，
+        给予的伤害＋５（范围奥义除外），
+        将战斗中一开始受到的攻击和攻击２次的伤害－５，
+        自己在初次追击前奥义发动计量－２
+
+        【魔刃】
+        战斗中，以敌人的防守及魔防中较低方计算伤害
+        （１回合，此效果也适用于战斗前发动的奥义）
+
+        【攻击解放】
+        战斗中的攻击提升
+        （提升数值为：自己受到的强化以外
+        　【有利的状态】数量＋４）（最大８）
+      - |-
+        $aAt start of player phase or enemy phase, grants
+        【Hexblade】and【Atk Liberate】to unit and
+        sword, lance, axe, bow, dagger, or beast allies
+        within 2 spaces of unit for 1 turn.
+
+        Grants Atk/Spd/Def/Res+4 to unit, unit deals
+        +5 damage (excluding area-of-effect Specials),
+        reduces damage from foe's first attack by 5
+        ("first attack" normally means only the first
+        strike; for effects that grant "unit attacks twice,"
+        it means the first and second strikes), and
+        grants Special cooldown count-2 to unit before
+        unit's first follow-up attack during combat.
+
+        【Hexblade】
+        Calculates damage using the lower of foe's
+        Def or Res during combat for 1 turn (including
+        damage dealt by Specials before combat).
+
+        【Atk Liberate】
+        Grants bonus to Atk during combat = number
+        of Bonus effects active on unit, excluding
+        stat bonuses, + 4 (max 8).
+    SEARCH:
+      - 魔刃使い･追撃鼓動
+      - 魔刃使･追擊躍動
+      - 魔刃使･追击跃动
+      - Hexblade Pulse F
   魔剣アンスウェラー:
     .:
       - 魔剣アンスウェラー
@@ -321196,6 +324519,236 @@ MSID - Skill:
       - 魔器･邪龍石
       - 魔器･邪龙石
       - Arcane Fell Arts
+  魔器・銀雹の書:
+    .:
+      - 魔器・銀雹の書
+      - 魔器・銀雹之書
+      - 魔器・银雹之书
+      - Arcane Silverhail
+    H:
+      - |-
+        $a奥義が発動しやすい（発動カウント－１）
+        敵から攻撃された時、距離に関係なく反撃する
+
+        ターン開始時、および、
+        行動後（再移動が発動した時は再移動後）、
+        最も近い敵とその周囲２マス以内の敵の速さ、魔防－７、
+        【弱点露呈】、【混乱】を付与（敵の次回行動終了まで）
+
+        戦闘中、攻撃、速さ、守備、魔防＋１６、
+        与えるダメージ＋２５（範囲奥義を除く）、
+        受けるダメージ－１５（範囲奥義を除く）、
+        戦闘後、１０回復
+
+        下記の【スタイル・魔器・射程＋】を使用可能
+        ―――【スタイル・魔器・射程＋】：銀雹の書―――
+        ３マス離れた敵を攻撃可能（２マス離れた敵は攻撃不可）
+
+        戦闘中、ダメージ＋１０（範囲奥義を除く）
+        このスタイルは１ターン１回のみ使用可能
+        ――――――――――――――――――――――――
+
+        【弱点露呈】
+        敵から受けた攻撃のダメージ＋１０
+
+        【混乱】
+        戦闘中、攻撃、速さ、守備、魔防が
+        自分と周囲２マス以内にいる味方のうち
+        弱化が最も高い値だけ減少（能力値ごとに計算）
+
+        【スタイル・魔器・射程＋】
+        画面下の「スタイルボタン」で、スタイルを使用可能
+
+        スタイルの状態は、スキル所有者の行動時にのみ有効
+        自分がダブル状態の時、または
+        他のスタイルを使用可能なスキル（状態は除く）を
+        持つ場合、この魔器のスタイルは無効となる
+        （他のスキルのスタイルは使用可能）
+
+        【防壁】の効果を発動している敵の周囲○マス以内を
+        通過できない（すり抜けを持つ場合は無効）
+        （○は、スタイル使用時に攻撃可能となる距離）
+        下記のいずれかの条件を満たしている時、反撃を受ける
+        （条件Ａ：敵が重装、かつ、敵の射程が
+        　　　　　「スタイル使用前の自分の射程」と同じ時
+        　条件Ｂ：敵が「距離に関係なく反撃」を持つ時
+        　条件Ｃ：敵の射程が自分と敵の距離と同じ時）
+        戦闘後移動スキルは無効
+        スキル効果の射程の判定は、
+        「スタイル使用前の自分の射程」で行う
+      - |-
+        $a容易發動奧義（發動計量－１）
+        受到敵人攻擊時，可無視距離進行反擊
+
+        回合開始時及
+        行動後（發動再移動時則於再移動結束後），
+        離自己最近的敵人與其周圍２格內的敵人速度及魔防－７，
+        並附加【弱點暴露】、【混亂】的異常狀態
+        （直到敵人下次行動結束）
+
+        戰鬥中的攻擊、速度、防守、魔防＋１６，
+        給予的傷害＋２５（範圍奧義除外），
+        所受傷害－１５（範圍奧義除外），
+        戰鬥後回復ＨＰ１０
+
+        可使用下述的【戰法・魔器・射程＋】
+        ――【戰法・魔器・射程＋】：銀雹之書――
+        可攻擊與自己相距３格的敵人
+        （無法攻擊與自己相距２格的敵人）
+
+        戰鬥中造成的傷害＋１０（範圍奧義除外）
+        此戰法１回合僅可使用１次
+        ――――――――――――――――――――
+
+        【弱點暴露】
+        受到敵人攻擊時的傷害＋１０
+
+        【混亂】
+        戰鬥中的攻擊、速度、防守、魔防下降
+        （下降數值為：
+        　自己和周圍２格內的我方單位當中最高的弱化值）
+        （依能力值不同分開計算）
+
+        【戰法・魔器・射程＋】
+        點觸畫面下方的「戰法按鈕」，即可使用戰法
+
+        戰法狀態僅在技能持有者行動時有效
+        若自身處於雙人組合狀態，
+        或若持有其他可使用戰法的技能（狀態除外），
+        則此魔器的戰法無效
+        （可使用其他技能的戰法）
+
+        敵人發動【防護屏障】效果時，無法穿越
+        其周圍○格以內的格子（若持有穿越則無效）
+        （○的數值為：使用戰法時可攻擊的距離）
+        滿足下列任一條件時，將受到反擊
+        （條件Ａ：敵人為重裝，且敵人射程
+        　　　　　和「使用戰法前的自己射程」相同時
+        　條件Ｂ：敵人擁有「可無視距離進行反擊」時
+        　條件Ｃ：敵人射程和自己與敵人的距離相同時）
+        戰鬥後移動技能會無效
+        技能效果的射程判定視為
+        「使用戰法前的自己射程」
+      - |-
+        $a容易发动奥义（发动计量－１）
+        受到敌人攻击时，可无视距离进行反击
+
+        回合开始时及
+        行动后（发动再移动时则于再移动结束后），
+        离自己最近的敌人与其周围２格内的敌人速度及魔防－７，
+        并附加【弱点暴露】、【混乱】的异常状态
+        （直到敌人下次行动结束）
+
+        战斗中的攻击、速度、防守、魔防＋１６，
+        给予的伤害＋２５（范围奥义除外），
+        所受伤害－１５（范围奥义除外），
+        战斗后回复ＨＰ１０
+
+        可使用下述的【战法・魔器・射程＋】
+        ――【战法・魔器・射程＋】：银雹之书――
+        可攻击与自己相距３格的敌人
+        （无法攻击与自己相距２格的敌人）
+
+        战斗中造成的伤害＋１０（范围奥义除外）
+        此战法１回合仅可使用１次
+        ――――――――――――――――――――
+
+        【弱点暴露】
+        受到敌人攻击时的伤害＋１０
+
+        【混乱】
+        战斗中的攻击、速度、防守、魔防下降
+        （下降数值为：
+        　自己和周围２格内的我方单位当中最高的弱化值）
+        （依能力值不同分开计算）
+
+        【战法・魔器・射程＋】
+        点触画面下方的「战法按钮」，即可使用战法
+
+        战法状态仅在技能持有者行动时有效
+        若自身处于双人组合状态，
+        或若持有其他可使用战法的技能（状态除外），
+        则此魔器的战法无效
+        （可使用其他技能的战法）
+
+        敌人发动【防护屏障】效果时，无法穿越
+        其周围○格以内的格子（若持有穿越则无效）
+        （○的数值为：使用战法时可攻击的距离）
+        满足下列任一条件时，将受到反击
+        （条件Ａ：敌人为重装，且敌人射程
+        　　　　　和「使用战法前的自己射程」相同时
+        　条件Ｂ：敌人拥有「可无视距离进行反击」时
+        　条件Ｃ：敌人射程和自己与敌人的距离相同时）
+        战斗后移动技能会无效
+        技能效果的射程判定视为
+        「使用战法前的自己射程」
+      - |-
+        $aAccelerates Special trigger (cooldown count-1).
+        Unit can counterattack regardless of foe's range.
+
+        At start of turn, and after unit acts (if Canto
+        triggers, after Canto), inflicts Spd/Res-7,
+        【Exposure】, and【Sabotage】on closest foes
+        and any foes within 2 spaces of those foes
+        through their next actions.
+
+        Grants Atk/Spd/Def/Res+16 to unit, unit deals
+        +25 damage (excluding area-of-effect
+        Specials), and reduces damage from foe's
+        attacks by 15 during combat (excluding
+        area-of-effect Specials), and restores 10 HP to
+        unit after combat.
+
+        Unit can use the following【Range+ Arcane Style】:
+        ―――――― Arcane Silverhail Style ―――――――
+        Unit can attack foes 3 spaces away
+        (unit cannot attack foes 2 spaces away).
+
+        Unit deals +10 damage during combat
+        (excluding area-of-effect Specials). This Style
+        can be used only once per turn.
+        ―――――――――――――――――――――――――
+
+        【Exposure】
+        Foe's attacks deal +10 damage.
+
+        【Sabotage】
+        Inflicts penalty on unit's Atk/Spd/Def/Res
+        during combat = highest penalty on each
+        stat between unit and allies within 2 spaces
+        of unit. Calculates each stat penalty
+        independently.
+
+        【Range+ Arcane Style】
+        Change Style using the Style button at the
+        bottom of the screen.
+
+        A unit's Style is only active when that unit is
+        taking an action. If unit is deployed using
+        Pair Up or is equipped with skills (excluding
+        status effects) that can trigger other Styles,
+        this arcane weapon's Style does not take
+        effect (the Styles of the other skills can
+        still be triggered).
+
+        Cannot move through spaces within X spaces
+        of foe that has triggered the Bulwark effect
+        (does not apply if unit has a Pass skill;
+        X = unit's Range when using this Style).
+        Unit suffers a counterattack if any of the
+        following conditions are met: foe is armored
+        with Range = unit's Range prior to using this
+        Style, foe can counterattack regardless of
+        unit's range, or foe's Range is the same as the
+        distance between unit and foe. After-combat
+        movement effects do not occur. Skill effect's
+        Range is treated as the unit's Range prior to
+        using this Style.
+    SEARCH:
+      - 魔器･銀雹の書
+      - 魔器･銀雹之書
+      - 魔器･银雹之书
+      - Arcane Silverhail
   魔器・鍛錬の花槍:
     .:
       - 魔器・鍛錬の花槍
@@ -349791,6 +353344,51 @@ MPID - Person:
       - てらそままさき(Masaki Terasoma)
       - てらそままさき(Masaki Terasoma)
       - Patrick Seitz
+  バッカニア:
+    .:
+      - バッカニア
+      - 巴卡尼亞
+      - 巴卡尼亚
+      - Buccar
+    H:
+      - |-
+        レダを護衛する歴戦の武人。
+        寡黙だが、情に厚く涙もろい一面も。
+        （登場：『ファイアーエムブレム　万紫千紅』）
+      - |-
+        護衛著蕾達的身經百戰的武人。
+        沉默寡言，但也有重情義且容易流淚的一面。
+        （登場作品：
+        　『Fire Emblem: Fortune's Weave』）
+      - |-
+        护卫着蕾达的身经百战的武人。
+        沉默寡言，但也有重情义且容易流泪的一面。
+        （登场作品：
+        　『Fire Emblem: Fortune's Weave』）
+      - |-
+        An experienced warrior and bodyguard to Leda.
+        Though he is taciturn, he is compassionate.
+        Appears in Fire Emblem: Fortune's Weave.
+    HONOR:
+      - バフォスの鬼熊
+      - 巴弗斯的鬼熊
+      - 巴弗斯的鬼熊
+      - Demon Bear
+    ILLUST:
+      - 創-taro
+      - 創-taro(so-taro)
+      - 创-taro(so-taro)
+      - so-taro (創-taro)
+    SEARCH:
+      - ばっかにあ
+      - 巴卡尼亞
+      - 巴卡尼亚
+      - Buccar
+    VOICE:
+      - 石井隆之
+      - 石井隆之(Takayuki Ishii)
+      - 石井隆之(Takayuki Ishii)
+      - Chris Okawa
   バヌトゥ:
     .:
       - バヌトゥ
@@ -356541,6 +360139,52 @@ MPID - Person:
       - 七瀬彩夏(Ayaka Nanase)
       - 七瀬彩夏(Ayaka Nanase)
       - Morgan Berry
+  ムウ:
+    .:
+      - ムウ
+      - 穆
+      - 穆
+      - Mu
+    H:
+      - |-
+        便りの途絶えた母を探し、旅をしている。
+        薬効のある料理を考案することが得意。
+        （登場：『ファイアーエムブレム　万紫千紅』）
+      - |-
+        為了尋找失去音信的母親而四處旅行。
+        擅長創作含有藥效的料理。
+        （登場作品：
+        　『Fire Emblem: Fortune's Weave』）
+      - |-
+        为了寻找失去音信的母亲而四处旅行。
+        擅长创作含有药效的料理。
+        （登场作品：
+        　『Fire Emblem: Fortune's Weave』）
+      - |-
+        Traveling in search of her mother, whose letters
+        have stopped coming. Has a knack for creating
+        recipes for meals with medicinal qualities.
+        Appears in Fire Emblem: Fortune's Weave.
+    HONOR:
+      - 母を探して
+      - 為了尋找母親
+      - 为了寻找母亲
+      - Young Seeker
+    ILLUST:
+      - ∀ir
+      - ∀ir
+      - ∀ir
+      - ∀ir
+    SEARCH:
+      - むう
+      - 穆
+      - 穆
+      - Mu
+    VOICE:
+      - 山口茜
+      - 山口茜(Akane Yamaguchi)
+      - 山口茜(Akane Yamaguchi)
+      - Asante Mango
   ムスタファー:
     .:
       - ムスタファー
@@ -380823,6 +384467,45 @@ MPID - Person:
       - 田村ゆかり(Yukari Tamura)
       - 田村ゆかり(Yukari Tamura)
       - Abby Trott
+  救世ヴェロニカ:
+    .:
+      - ヴェロニカ
+      - 維洛妮卡
+      - 维洛妮卡
+      - Veronica
+    H:
+      - |-
+        エンブラ帝国の皇女。
+        憑神エンブラに託された力で、世界を救うため戦う。
+      - |-
+        恩布拉帝國的皇女。
+        以憑神恩布拉賜予的力量為拯救世界而戰。
+      - |-
+        恩布拉帝国的皇女。
+        以凭神恩布拉赐予的力量为拯救世界而战。
+      - |-
+        Imperial princess of the Emblian Empire. Fights
+        for the world with power granted by Embla.
+    HONOR:
+      - 閉ざせし力の皇女
+      - 封閉之力的皇女
+      - 封闭之力的皇女
+      - Closing Miracle
+    ILLUST:
+      - コザキユースケ
+      - コザキユースケ(Yusuke Kozaki)
+      - コザキユースケ(Yusuke Kozaki)
+      - Kozaki Yusuke (コザキユースケ)
+    SEARCH:
+      - ゔぇろにか
+      - 維洛妮卡
+      - 维洛妮卡
+      - Veronica
+    VOICE:
+      - 日高里菜
+      - 日高里菜(Rina Hidaka)
+      - 日高里菜(Rina Hidaka)
+      - Wendee Lee
   春祭アイト:
     .:
       - アイト
@@ -393448,6 +397131,17 @@ MPID - Person:
       - 王
       - 王
       - The King
+  町娘:
+    .:
+      - 町娘
+      - 女性
+      - 女性
+      - Town Girl
+    SEARCH:
+      - 町娘
+      - 女性
+      - 女性
+      - Town Girl
   盗賊:
     .:
       - 盗賊
@@ -398857,6 +402551,17 @@ MPID - Person:
       - 瑪莉安奴
       - 玛莉安奴
       - Marianne
+    VOICE:
+      - 秦佐和子
+      - 秦佐和子(Sawako Hata)
+      - 秦佐和子(Sawako Hata)
+      - Xanthe Huynh
+  総選挙マリアンヌEX01:
+    ILLUST:
+      - たくぼん
+      - たくぼん(TAKUBON)
+      - たくぼん(TAKUBON)
+      - TAKUBON (たくぼん)
     VOICE:
       - 秦佐和子
       - 秦佐和子(Sawako Hata)
@@ -404479,6 +408184,51 @@ MPID - Person:
       - 櫻井孝宏(Takahiro Sakurai)
       - 樱井孝宏(Takahiro Sakurai)
       - Yuri Lowenthal
+  響心オリンピア:
+    .:
+      - オリンピア
+      - 奧琳琵婭
+      - 奥琳琵娅
+      - Olympia
+    H:
+      - |-
+        カーラ神殿の美人神官。レダに対抗心を
+        燃やし、事あるごとに勝負を仕掛ける。
+        （登場：『ファイアーエムブレム　万紫千紅』）
+      - |-
+        卡拉神殿的美麗神官。對蕾達產生了競爭心，
+        凡事都要與她分出高下。
+        （登場作品：
+        　『Fire Emblem: Fortune's Weave』）
+      - |-
+        卡拉神殿的美丽神官。对蕾达产生了竞争心，
+        凡事都要与她分出高下。
+        （登场作品：
+        　『Fire Emblem: Fortune's Weave』）
+      - |-
+        A beautiful priest of Kalla's temple. Feels a fiery
+        sense of rivalry with Leda. Appears in Fire
+        Emblem: Fortune's Weave.
+    HONOR:
+      - 碧き大輪の薔薇
+      - 碩大的藍薔薇
+      - 硕大的蓝蔷薇
+      - Bluest of Roses
+    ILLUST:
+      - 岡田学彌
+      - 岡田学彌(Manabi Okada)
+      - 冈田学弥(Manabi Okada)
+      - Manabi Okada (岡田学彌)
+    SEARCH:
+      - おりんぴあ
+      - 奧琳琵婭
+      - 奥琳琵娅
+      - Olympia
+    VOICE:
+      - 巽悠衣子
+      - 巽悠衣子(Yuiko Tatsumi)
+      - 巽悠衣子(Yuiko Tatsumi)
+      - Madeline Dorroh
   響心サーリャ:
     .:
       - サーリャ
@@ -405738,6 +409488,52 @@ MPID - Person:
       - 松嵜麗(Rei Matsuzaki)
       - 松嵜丽(Rei Matsuzaki)
       - Stephanie Kerbis
+  魔器シロッコ:
+    .:
+      - シロッコ
+      - 西洛可
+      - 西洛可
+      - Sirocco
+    H:
+      - |-
+        カーラ神殿のバルカン。無類の女好き。
+        飄々としているが、カーラへの忠誠心は本物。
+        （登場：『ファイアーエムブレム　万紫千紅』）
+      - |-
+        卡拉神殿的瓦爾坎。非常愛好女色。
+        個性輕浮，但對卡拉的忠誠無庸置疑。
+        （登場作品：
+        　『Fire Emblem: Fortune's Weave』）
+      - |-
+        卡拉神殿的瓦尔坎。非常爱好女色。
+        个性轻浮，但对卡拉的忠诚无庸置疑。
+        （登场作品：
+        　『Fire Emblem: Fortune's Weave』）
+      - |-
+        A vulkan of Kalla's temple. A philanderer like no
+        other. Easygoing though he is, his reverence for
+        Kalla is real. Appears in Fire Emblem: Fortune's
+        Weave.
+    HONOR:
+      - 熱風の吟遊詩人
+      - 熱風的吟遊詩人
+      - 热风的吟游诗人
+      - The Fiery Wind
+    ILLUST:
+      - オットン
+      - オットン(otton)
+      - オットン(otton)
+      - otton (オットン)
+    SEARCH:
+      - しろっこ
+      - 西洛可
+      - 西洛可
+      - Sirocco
+    VOICE:
+      - 三浦勝之
+      - 三浦勝之(Katsuyuki Miura)
+      - 三浦胜之(Katsuyuki Miura)
+      - Daman Mills
   魔器スタルーク:
     .:
       - スタルーク
@@ -408087,6 +411883,44 @@ MEID - Enemy:
       - 井口裕香(Yuka Iguchi)
       - 井口裕香(Yuka Iguchi)
       - Lexi Klein
+  スコール:
+    .:
+      - スコール
+      - 斯克爾
+      - 斯克尔
+      - Sköll
+    H:
+      - |-
+        三つの滅びの二つめ、【滅びの狼】の片割れ。
+        世界を呑み込む災厄。感謝と敬意をもって食す。
+      - |-
+        三大浩劫中的第二個災難——
+        【滅世之狼】的其中一半。
+        吞噬世界的災厄。懷著感謝與敬意進食。
+      - |-
+        三大浩劫中的第二个灾难——
+        【灭世之狼】的其中一半。
+        吞噬世界的灾厄。怀着感谢与敬意进食。
+      - |-
+        One of a pair who are together the second of
+        three stages of Ragnarök, the wolf of
+        annihilation, the disaster that consumes
+        the realms. Partakes with gratitude and respect.
+    HONOR:
+      - 滅びの狼
+      - 滅世之狼
+      - 灭世之狼
+      - Ruinous Hunger
+    ILLUST:
+      - 前嶋重機
+      - 前嶋重機(Shigeki Maeshima)
+      - 前嶋重机(Shigeki Maeshima)
+      - Maeshima Shigeki (前嶋重機)
+    VOICE:
+      - 鈴木崚汰
+      - 鈴木崚汰(Ryota Suzuki)
+      - 铃木崚汰(Ryota Suzuki)
+      - Tyler Yamabe
   スラシル:
     .:
       - スラシル
@@ -417341,6 +421175,52 @@ MDAID - Dress Accessory:
       - |-
         Proof of victory over
         Mythic Jörmungandr.
+  吟遊詩人の帽子:
+    .:
+      - 吟遊詩人の帽子
+      - 吟遊詩人的帽子
+      - 吟游诗人的帽子
+      - Bard's Hat
+    H:
+      - |-
+        シロッコがくれた、洒落た帽子。
+        大きな羽根と華やかな色柄模様が
+        どこか風を感じさせる。
+      - |-
+        從西洛可那裡得到的時髦帽子。
+        巨大的羽毛與華麗的色彩花紋，
+        讓人宛如感受到了風。
+      - |-
+        从西洛可那里得到的时髦帽子。
+        巨大的羽毛与华丽的色彩花纹，
+        让人宛如感受到了风。
+      - |-
+        A stylish hat from Sirocco. The large
+        feather and offbeat design somehow
+        evoke the feeling of the wind.
+  吟遊詩人の帽子・極:
+    .:
+      - 吟遊詩人の帽子・極
+      - 吟遊詩人的帽子・極
+      - 吟游诗人的帽子・极
+      - Bard's Hat EX
+    H:
+      - |-
+        シロッコがくれた、洒落た帽子。
+        被ると詩歌を歌い語りたくなるような
+        不思議な魅力がある。
+      - |-
+        從西洛可那裡得到的時髦帽子。
+        擁有不可思議的魅力，
+        戴上後會變得想要吟唱詩歌。
+      - |-
+        从西洛可那里得到的时髦帽子。
+        拥有不可思议的魅力，
+        戴上后会变得想要吟唱诗歌。
+      - |-
+        A stylish hat from Sirocco. Its
+        mysterious charm makes its wearer
+        want to break into song.
   吟遊詩人の装身具:
     .:
       - 吟遊詩人の装身具
@@ -425588,6 +429468,49 @@ MDAID - Dress Accessory:
         This brush from Bors is a necessity to
         tame your hair, and it is uniquely
         crafted from a white horse's mane.
+  男装少女のバンダナ:
+    .:
+      - 男装少女のバンダナ
+      - 男裝少女的頭巾
+      - 男装少女的头巾
+      - Spunky Bandana
+    H:
+      - |-
+        ムウがくれた、シンプルなバンダナ。
+        男装の為に用意した物のようだが
+        結び方次第では可愛らしい印象にも。
+      - |-
+        從穆那裡得到的簡約頭巾。
+        雖然似乎是為了男裝而準備的物品，
+        但根據綁法也能予人可愛的印象。
+      - |-
+        从穆那里得到的简约头巾。
+        虽然似乎是为了男装而准备的物品，
+        但根据绑法也能予人可爱的印象。
+      - |-
+        A simple bandana from Mu. Used as
+        part of her disguise, it can be quite
+        cute depending on how you tie it.
+  男装少女のバンダナ・極:
+    .:
+      - 男装少女のバンダナ・極
+      - 男裝少女的頭巾・極
+      - 男装少女的头巾・极
+      - Spunky Bandana EX
+    H:
+      - |-
+        ムウがくれた、シンプルなバンダナ。
+        貝殻を加工して作られた飾りがついている。
+      - |-
+        從穆那裡得到的簡約頭巾。
+        點綴著由貝殼加工而成的裝飾。
+      - |-
+        从穆那里得到的简约头巾。
+        点缀着由贝壳加工而成的装饰。
+      - |-
+        A simple bandana from Mu. The
+        attached ornament is made from
+        processed seashell.
   異形の翼:
     .:
       - 異形の翼
@@ -425951,6 +429874,26 @@ MDAID - Dress Accessory:
         A round hat from Midori. Even when
         adorned with such expensive-looking
         tassles, it still works great in the rain!
+  白夜の饅頭笠・金:
+    .:
+      - 白夜の饅頭笠・金
+      - 白夜的圓斗笠・金
+      - 白夜的圆斗笠・金
+      - Gold Hoshidan Hat
+    H:
+      - |-
+        新英雄オリンピア、シロッコ、ムウと
+        救世英雄ヴェロニカに勝利した証。
+      - |-
+        戰勝新英雄奧琳琵婭、西洛可、穆，
+        以及救世英雄維洛妮卡的證明。
+      - |-
+        战胜新英雄奥琳琵娅、西洛可、穆，
+        以及救世英雄维洛妮卡的证明。
+      - |-
+        Proof of victory over Chosen Hero
+        Veronica and New Heroes Olympia,
+        Sirocco, and Mu.
   白夜王妃の頭飾り:
     .:
       - 白夜王妃の頭飾り
@@ -426351,6 +430294,49 @@ MDAID - Dress Accessory:
         Proof that two Heroes bested a boss
         on their journey together. A souvenir
         of their travels.
+  碧き薔薇の髪飾り:
+    .:
+      - 碧き薔薇の髪飾り
+      - 藍薔薇髮飾
+      - 蓝蔷薇发饰
+      - Blue Rose Bow
+    H:
+      - |-
+        オリンピアがくれた、上質な布地のリボン。
+        落ち着いた碧が気品を感じさせる。
+      - |-
+        從奧琳琵婭那裡得到的高級布製蝴蝶結。
+        沉穩的碧藍色散發著高雅的氣質。
+      - |-
+        从奥琳琵娅那里得到的高级布制蝴蝶结。
+        沉稳的碧蓝色散发着高雅的气质。
+      - |-
+        A bow from Olympia made of
+        high-quality fabric. Its subdued blue
+        color lends an air of elegance.
+  碧き薔薇の髪飾り・極:
+    .:
+      - 碧き薔薇の髪飾り・極
+      - 藍薔薇髮飾・極
+      - 蓝蔷薇发饰・极
+      - Blue Rose Bow EX
+    H:
+      - |-
+        オリンピアがくれた、上質な布地のリボン。
+        華やかな羽根飾りが、着けたものを
+        主役級に引き立ててくれる。
+      - |-
+        從奧琳琵婭那裡得到的高級布製蝴蝶結。
+        華麗的羽毛裝飾能將配戴者
+        襯托得如主角般奪目。
+      - |-
+        从奥琳琵娅那里得到的高级布制蝴蝶结。
+        华丽的羽毛装饰能将配戴者
+        衬托得如主角般夺目。
+      - |-
+        A bow from Olympia made of
+        high-quality fabric. The feathers lend
+        a glamorous aura fitting a performer.
   祝祭巡りの帽子:
     .:
       - 祝祭巡りの帽子
@@ -432185,6 +436171,50 @@ MDAID - Dress Accessory:
       - 戰勝紋章士英雄海克托爾的證明。
       - 战胜纹章士英雄海克托尔的证明。
       - Proof of victory over Emblem Hector.
+  鬼熊の料理頭巾:
+    .:
+      - 鬼熊の料理頭巾
+      - 鬼熊的料理頭巾
+      - 鬼熊的料理头巾
+      - Chef's Wrap
+    H:
+      - |-
+        バッカニアがくれた、大きめの頭巾。
+        調理の際、髪をまとめる為のもの。
+      - |-
+        從巴卡尼亞那裡得到的大頭巾。
+        用途是為了在製作料理時
+        將頭髮束起。
+      - |-
+        从巴卡尼亚那里得到的大头巾。
+        用途是为了在制作料理时
+        将头发束起。
+      - |-
+        A large head wrap from Buccar. Used
+        to cover one's hair while cooking.
+  鬼熊の料理頭巾・極:
+    .:
+      - 鬼熊の料理頭巾・極
+      - 鬼熊的料理頭巾・極
+      - 鬼熊的料理头巾・极
+      - Chef's Wrap EX
+    H:
+      - |-
+        バッカニアがくれた、大きめの頭巾。
+        着けると料理が上手くできるかのような
+        自信が不思議と湧いてくる。
+      - |-
+        從巴卡尼亞那裡得到的大頭巾。
+        戴上後會對自己的廚藝
+        神奇地湧現自信。
+      - |-
+        从巴卡尼亚那里得到的大头巾。
+        戴上后会对自己的厨艺
+        神奇地涌现自信。
+      - |-
+        A large head wrap from Buccar. It
+        grants its wearer a mysterious
+        confidence in their cooking ability.
   魔女の仮面:
     .:
       - 魔女の仮面
@@ -437626,36 +441656,73 @@ MID:
             blessing conferred on them can
             enter these hallowed grounds.
         02:
-          - |-
-            ◆四天の庭園の制限１◆
-            ・水の庭園は、
-            　水の祝福を付与された英雄か、
-            　水の伝承英雄のみが出撃可能です。
+          .:
+            - |-
+              ◆四天の庭園の制限１◆
+              ・水の庭園は、
+              　水の祝福を付与された英雄か、
+              　水の伝承英雄のみが出撃可能です。
 
-            ・風、地、火も同様になります。
-          - |-
-            ◆四天庭園之限制１◆
-            ・在水之庭園中，
-            　只有被賦予水之祝福的英雄
-            　或水的傳承英雄才可出擊。
+              ・風、地、火も同様になります。
+            - |-
+              ◆四天庭園之限制１◆
+              ・在水之庭園中，
+              　只有被賦予水之祝福的英雄
+              　或水的傳承英雄才可出擊。
 
-            ・風、地、火之庭園亦有相同限制。
-          - |-
-            ◆四天庭园之限制１◆
-            ・在水之庭园中，
-            　只有被赋予水之祝福的英雄
-            　或水的传承英雄才可出击。
+              ・風、地、火之庭園亦有相同限制。
+            - |-
+              ◆四天庭园之限制１◆
+              ・在水之庭园中，
+              　只有被赋予水之祝福的英雄
+              　或水的传承英雄才可出击。
 
-            ・风、地、火之庭园亦有相同限制。
-          - |-
-            Rules for Blessed Gardens:
-            The only Heroes that can set foot
-            in the Garden of Water are
-            Water-type Legendary Heroes
-            and Heroes with the Water
-            Blessing conferred on them.
-            The gardens of Wind, Earth,
-            and Fire work the same way.
+              ・风、地、火之庭园亦有相同限制。
+            - |-
+              Rules for Blessed Gardens:
+              The only Heroes that can set foot
+              in the Garden of Water are
+              Water-type Legendary Heroes
+              and Heroes with the Water
+              Blessing conferred on them.
+              The gardens of Wind, Earth,
+              and Fire work the same way.
+          v1100a:
+            - |-
+              ◆四天の庭園の制限１◆
+              ・水の庭園は、
+              　水の祝福を付与された英雄か、
+              　水の伝承英雄、
+              　水の救世英雄のみが出撃可能です。
+
+              ・風、地、火も同様になります。
+            - |-
+              ◆四天庭園之限制１◆
+              ・在水之庭園中，
+              　只有被賦予水之祝福的英雄、
+              　水的傳承英雄，
+              　或水的救世英雄才可出擊。
+
+              ・風、地、火之庭園亦有相同限制。
+            - |-
+              ◆四天庭园之限制１◆
+              ・在水之庭园中，
+              　只有被赋予水之祝福的英雄、
+              　水的传承英雄，
+              　或水的救世英雄才可出击。
+
+              ・风、地、火之庭园亦有相同限制。
+            - |-
+              Rules for Blessed Gardens:
+              The only Heroes that can do
+              battle in the Garden of Water are
+              Water-type Legendary Heroes,
+              Water-type Chosen Heroes, and
+              Heroes who have been blessed
+              with a Water blessing.
+
+              The same system applies to the
+              Gardens of Wind, Earth, and Fire.
         03:
           - |-
             ◆四天の庭園の制限２◆
@@ -440756,10 +444823,17 @@ MID:
       - 签署和平盟约之日
       - Ceremony Day
     C0808:
-      - 世界樹の中へ
-      - 進入世界樹
-      - 进入世界树
-      - The World-Tree
+      .:
+        - 世界樹の中へ
+        - 進入世界樹
+        - 进入世界树
+        - The World-Tree
+      BEFORE:
+        URL:
+          - 第８部後半
+          - 第８部後半段
+          - 第８部后半段
+          - Book VIII Midpoint
     C0809:
       - 蜜の【癒し手】
       - 蜜露的【治癒者】
@@ -440929,6 +445003,16 @@ MID:
       - 滅世之冬
       - 灭世之冬
       - The Bitter End
+    C1101:
+      - 滅びの二つめ、狼
+      - 浩劫中的第二個・狼
+      - 浩劫中的第二个・狼
+      - "Ragnarök: Stage 2"
+    C1102:
+      - 滅びは、今ここに
+      - 浩劫已至
+      - 浩劫已至
+      - Annihilation
     CX000:
       - 兄妹の愛
       - 兄妹之情
@@ -441955,6 +446039,11 @@ MID:
         - 第１３章
         - 第１３章
         - Chapter 13
+      C0B01:
+        - １～２章
+        - 第１～２章
+        - 第１～２章
+        - Chapters 1 & 2
       CX001:
         - 外伝１～２
         - 外傳１～２
@@ -442946,6 +447035,16 @@ MID:
         - 第１０部　第１３章
         - 第１０部　第１３章
         - Book X, Chapter 13
+      C1101:
+        - 第１１部　１章
+        - 第１１部　第１章
+        - 第１１部　第１章
+        - Book XI, Chapter 1
+      C1102:
+        - 第１１部　２章
+        - 第１１部　第２章
+        - 第１１部　第２章
+        - Book XI, Chapter 2
       CX000:
         - 外伝１
         - 外傳１
@@ -444510,6 +448609,13 @@ MID:
           - 顯示攜伴飾品
           - 显示携伴饰品
           - Display Aide
+    SKILL:
+      KEYWORD:
+        TAP:
+          - タップ
+          - 點觸
+          - 点触
+          - Tap
     TALK:
       WAIT:
         AUTO:
@@ -445098,6 +449204,43 @@ MID:
                   You can only recruit Heroes that
                   were released between Ver. 1.0
                   and Ver. 7.11.
+
+                  You cannot recruit Heroes you
+                  dispatch, or the Alfonse, Sharena,
+                  Anna, or Ash you begin with.
+              v1100:
+                - |-
+                  ◆仲間にできる英雄◆
+                  バージョンが「１」～「８」の英雄のみ、
+                  仲間にできます。
+
+                  自分が派遣した英雄や、
+                  イベント開始時の最初の４人
+                  （アルフォンス、シャロン、アンナ、
+                  　アシュ）は、仲間にできません。
+                - |-
+                  ◆可成為夥伴的英雄◆
+                  僅可讓版本「１」～「８」的英雄
+                  成為夥伴。
+
+                  自己派遣的英雄，
+                  以及活動開始時最初的４人
+                  （阿爾馮斯、夏蓉、安娜、艾緒）
+                  無法成為夥伴。
+                - |-
+                  ◆可成为伙伴的英雄◆
+                  仅可让版本「１」～「８」的英雄
+                  成为伙伴。
+
+                  自己派遣的英雄，
+                  以及活动开始时最初的４人
+                  （阿尔冯斯、夏蓉、安娜、艾绪）
+                  无法成为伙伴。
+                - |-
+                  Recruitable Heroes:
+                  You can only recruit Heroes that
+                  were released between Ver. 1.0
+                  and Ver. 8.11.
 
                   You cannot recruit Heroes you
                   dispatch, or the Alfonse, Sharena,
@@ -454383,6 +458526,11 @@ MID:
           - 第１０部後半段開頭影片
           - 第１０部后半段开头影片
           - Mid-Book X movie
+      OPENING11:
+        - 第１１部オープニング
+        - 第１１部開頭影片
+        - 第１１部开头影片
+        - Book XI Opening
       OPENING2:
         - 第２部オープニング
         - 第２部開頭影片
@@ -462558,6 +466706,70 @@ MID:
                   If you change your mind, tap
                   Upgrade Castle, then Change
                   Design, then Rite of Frost Temple.
+          V1100A:
+            .:
+              - |-
+                第１１部がスタートした記念として
+                特別なホーム画面のテーマ
+                「滅びの狼の城」を
+                プレゼントします！
+
+                プレゼントされたテーマの見た目を
+                確認してください。
+              - |-
+                為紀念第１１部開始，
+                已贈送城堡畫面特殊主題
+                「滅世之狼之城」
+                給各位玩家作為紀念！
+
+                請確認本次贈送的新主題外觀。
+              - |-
+                为纪念第１１部开始，
+                已赠送城堡画面特殊主题
+                「灭世之狼之城」
+                给各位玩家作为纪念！
+
+                请确认本次赠送的新主题外观。
+              - |-
+                To celebrate the arrival of
+                Book XI, a new castle design
+                is ready for you to use!
+
+                Take a look!
+            DIALOG:
+              - |-
+                確認されたテーマ
+                「滅びの狼の城」に
+                変更しますか？
+              - |-
+                要將城堡畫面變更為確認中的主題
+                「滅世之狼之城」嗎？
+              - |-
+                要将城堡画面变更为确认中的主题
+                「灭世之狼之城」吗？
+              - |-
+                Having checked out the
+                Devourer's Castle design,
+                do you want to use it?
+            REVERT:
+              AFTER:
+                - |-
+                  後から変更したい場合は
+                  「エリートの城」＞「模様替え」から
+                  「滅びの狼の城」を
+                  選択して下さい。
+                - |-
+                  於之後想變更時，
+                  請從「菁英之城」＞「變更主題」中，
+                  選擇「滅世之狼之城」進行變更。
+                - |-
+                  于之后想变更时，
+                  请从「菁英之城」＞「变更主题」中，
+                  选择「灭世之狼之城」进行变更。
+                - |-
+                  If you change your mind, tap
+                  Upgrade Castle, then Change
+                  Design, then Devourer's Castle.
     SKY:
       CASTLE:
         DEGRADATION:
@@ -462931,6 +467143,23 @@ MID:
             $WmMPID_救世アルフォンス,ch00_01_Alfons_M_SAVIOR01,Face|The future has been entrusted to me
             by Divine Dragon Askr. I shall cut a
             path to it... Now let's save the world.$k$p
+        0011:
+          - |-
+            $WmMPID_救世ヴェロニカ,ch00_04_Veronica_F_SAVIOR01,Face|アスク王国とエンブラ帝国が滅ぶ…
+            ロキはそう言ったわ。
+            あたしたちが滅びを止めないと。$k$p
+          - |-
+            $WmMPID_救世ヴェロニカ,ch00_04_Veronica_F_SAVIOR01,Face|亞斯克王國與恩布拉帝國將會毀滅……
+            洛基那樣說過了。
+            我們必須阻止浩劫。$k$p
+          - |-
+            $WmMPID_救世ヴェロニカ,ch00_04_Veronica_F_SAVIOR01,Face|亚斯克王国与恩布拉帝国将会毁灭……
+            洛基那样说过了。
+            我们必须阻止浩劫。$k$p
+          - |-
+            $WmMPID_救世ヴェロニカ,ch00_04_Veronica_F_SAVIOR01,Face|Loki said the Kingdom of Askr and the
+            Emblian Empire are to be destroyed.
+            We cannot let that happen.$k$p
         DIALOG:
           0001:
             - |-
@@ -463072,6 +467301,20 @@ MID:
               Gain Alfonse as an ally by clearing
               Book X, Chapter 1: Part 5 on
               Normal difficulty.
+          0011:
+            - |-
+              第１１部１章５節をクリアして、
+              ヴェロニカを仲間にしましょう。
+            - |-
+              過關第11部第1章-第5節，
+              讓維洛妮卡成為夥伴吧！
+            - |-
+              过关第11部第1章-第5节，
+              让维洛妮卡成为伙伴吧！
+            - |-
+              Gain Veronica as an ally by
+              clearing Book XI, Chapter 1:
+              Part 5 on Normal difficulty.
         JUMP:
           - 挑戦しに行く
           - 前往挑戰
@@ -466329,6 +470572,23 @@ MID:
             Used in Aether Raids to build structures that
             are available for a limited time. If that period
             has elapsed, these stones will be lost.
+        202612:
+          - |-
+            「飛空城」で使用する
+            期間限定の設備を生成する
+            期間を過ぎると、すべて消滅する。
+          - |-
+            用於「飛空城」
+            可以製造期間限定的設備
+            期間一過，將會全數消失。
+          - |-
+            用于「飞空城」
+            可以制造期间限定的设备
+            期间一过，将会全数消失。
+          - |-
+            Used in Aether Raids to build structures that
+            are available for a limited time. If that period
+            has elapsed, these stones will be lost.
         DROP:
           - |-
             「飛空城」で使用する
@@ -467084,6 +471344,11 @@ MID:
         - 秋之飛空石
         - 秋之飞空石
         - Fall Aether Stones
+      202612:
+        - 冬の飛空石
+        - 冬之飛空石
+        - 冬之飞空石
+        - Frosty Aether Stones
       DROP:
         - 天空の雫
         - 天空水滴
@@ -537481,6 +541746,168 @@ MID:
             Clear the Bound Hero Battle against Fiora &
             Farina on Lunatic or higher difficulty using
             only armored allies.
+    S202612KINEN01:
+      A1:
+        .:
+          - ＜第１１部＞１章－１節突破
+          - 突破<第11部>第1章-第1節
+          - 突破<第11部>第1章-第1节
+          - Clear Book XI, 1-1
+        H:
+          - ＜第１１部＞１章－１節をクリア。
+          - 過關<第11部>第1章-第1節。
+          - 过关<第11部>第1章-第1节。
+          - "Clear Book XI, Chapter 1: Part 1."
+      A10:
+        H:
+          - |-
+            救世ヴェロニカを自軍に入れて、
+            ＜第１１部＞２章－５節をクリア。
+            （出撃時、ダブルの後衛キャラはカウントされない）
+          - |-
+            將救世維洛妮卡編入我軍，
+            過關<第11部>第2章-第5節。
+            (出擊時，雙人組合的後衛角色不列入計算)
+          - |-
+            将救世维洛妮卡编入我军，
+            过关<第11部>第2章-第5节。
+            (出击时，双人组合的后卫角色不列入计算)
+          - |-
+            Clear Book XI, Chapter 2: Part 5 with Chosen
+            Hero Veronica on your team. (Allies deployed
+            as cohorts using Pair Up do not count.)
+      A11:
+        .:
+          - 救世ヴェロニカで敵を撃破
+          - 以救世維洛妮卡擊敗敵人
+          - 以救世维洛妮卡击败敌人
+          - KO w/Chosen Veronica
+        H:
+          - 救世ヴェロニカで、敵を撃破。
+          - 以救世維洛妮卡擊敗敵人。
+          - 以救世维洛妮卡击败敌人。
+          - Defeat a foe with Chosen Hero Veronica.
+      A2:
+        .:
+          - ＜第１１部＞１章－２節突破
+          - 突破<第11部>第1章-第2節
+          - 突破<第11部>第1章-第2节
+          - Clear Book XI, 1-2
+        H:
+          - ＜第１１部＞１章－２節をクリア。
+          - 過關<第11部>第1章-第2節。
+          - 过关<第11部>第1章-第2节。
+          - "Clear Book XI, Chapter 1: Part 2."
+      A3:
+        .:
+          - ＜第１１部＞１章－３節突破
+          - 突破<第11部>第1章-第3節
+          - 突破<第11部>第1章-第3节
+          - Clear Book XI, 1-3
+        H:
+          - ＜第１１部＞１章－３節をクリア。
+          - 過關<第11部>第1章-第3節。
+          - 过关<第11部>第1章-第3节。
+          - "Clear Book XI, Chapter 1: Part 3."
+      A4:
+        .:
+          - ＜第１１部＞１章－４節突破
+          - 突破<第11部>第1章-第4節
+          - 突破<第11部>第1章-第4节
+          - Clear Book XI, 1-4
+        H:
+          - ＜第１１部＞１章－４節をクリア。
+          - 過關<第11部>第1章-第4節。
+          - 过关<第11部>第1章-第4节。
+          - "Clear Book XI, Chapter 1: Part 4."
+      A5:
+        .:
+          - ＜第１１部＞１章－５節突破
+          - 突破<第11部>第1章-第5節
+          - 突破<第11部>第1章-第5节
+          - Clear Book XI, 1-5
+        H:
+          - ＜第１１部＞１章－５節をクリア。
+          - 過關<第11部>第1章-第5節。
+          - 过关<第11部>第1章-第5节。
+          - "Clear Book XI, Chapter 1: Part 5."
+      A6:
+        H:
+          - |-
+            救世ヴェロニカを自軍に入れて、
+            ＜第１１部＞２章－１節をクリア。
+            （出撃時、ダブルの後衛キャラはカウントされない）
+          - |-
+            將救世維洛妮卡編入我軍，
+            過關<第11部>第2章-第1節。
+            (出擊時，雙人組合的後衛角色不列入計算)
+          - |-
+            将救世维洛妮卡编入我军，
+            过关<第11部>第2章-第1节。
+            (出击时，双人组合的后卫角色不列入计算)
+          - |-
+            Clear Book XI, Chapter 2: Part 1 with Chosen
+            Hero Veronica on your team. (Allies deployed
+            as cohorts using Pair Up do not count.)
+      A7:
+        H:
+          - |-
+            救世ヴェロニカを自軍に入れて、
+            ＜第１１部＞２章－２節をクリア。
+            （出撃時、ダブルの後衛キャラはカウントされない）
+          - |-
+            將救世維洛妮卡編入我軍，
+            過關<第11部>第2章-第2節。
+            (出擊時，雙人組合的後衛角色不列入計算)
+          - |-
+            将救世维洛妮卡编入我军，
+            过关<第11部>第2章-第2节。
+            (出击时，双人组合的后卫角色不列入计算)
+          - |-
+            Clear Book XI, Chapter 2: Part 2 with Chosen
+            Hero Veronica on your team. (Allies deployed
+            as cohorts using Pair Up do not count.)
+      A8:
+        H:
+          - |-
+            救世ヴェロニカを自軍に入れて、
+            ＜第１１部＞２章－３節をクリア。
+            （出撃時、ダブルの後衛キャラはカウントされない）
+          - |-
+            將救世維洛妮卡編入我軍，
+            過關<第11部>第2章-第3節。
+            (出擊時，雙人組合的後衛角色不列入計算)
+          - |-
+            将救世维洛妮卡编入我军，
+            过关<第11部>第2章-第3节。
+            (出击时，双人组合的后卫角色不列入计算)
+          - |-
+            Clear Book XI, Chapter 2: Part 3 with Chosen
+            Hero Veronica on your team. (Allies deployed
+            as cohorts using Pair Up do not count.)
+      A9:
+        H:
+          - |-
+            救世ヴェロニカを自軍に入れて、
+            ＜第１１部＞２章－４節をクリア。
+            （出撃時、ダブルの後衛キャラはカウントされない）
+          - |-
+            將救世維洛妮卡編入我軍，
+            過關<第11部>第2章-第4節。
+            (出擊時，雙人組合的後衛角色不列入計算)
+          - |-
+            将救世维洛妮卡编入我军，
+            过关<第11部>第2章-第4节。
+            (出击时，双人组合的后卫角色不列入计算)
+          - |-
+            Clear Book XI, Chapter 2: Part 4 with Chosen
+            Hero Veronica on your team. (Allies deployed
+            as cohorts using Pair Up do not count.)
+      TITLE:
+        - 第１１部記念
+        - 第１１部紀念
+        - 第１１部纪念
+        - Book XI Begins
     STRATUM:
       .:
         - 難易度
@@ -561017,6 +565444,239 @@ MID:
             - 忍者培育計畫
             - 忍者培育计划
             - Ninja Boot Camp
+      S202612STORY:
+        C01:
+          A1:
+            H:
+              - |-
+                ＜第１１部＞１章－１節ルナティックを
+                剣の仲間が自軍にいる、かつ
+                ４人全員生存でクリア。
+                （出撃時、ダブルの後衛キャラはカウントされない）
+              - |-
+                我軍內有成員武器為劍，
+                且在4人皆生存的狀態下
+                過關<第11部>第1章-第1節(超難)。
+                (出擊時，雙人組合的後衛角色不列入計算)
+              - |-
+                我军内有成员武器为剑，
+                且在4人皆生存的状态下
+                过关<第11部>第1章-第1节(超难)。
+                (出击时，双人组合的后卫角色不列入计算)
+              - |-
+                Clear Book XI, Chapter 1: Part 1 on Lunatic
+                difficulty with a sword ally on your team. (Allies
+                deployed as cohorts using Pair Up do not
+                count.) All four allies must survive.
+          A2:
+            H:
+              - |-
+                ＜第１１部＞１章－２節ルナティックを
+                槍の仲間が自軍にいる、かつ
+                ４人全員生存でクリア。
+                （出撃時、ダブルの後衛キャラはカウントされない）
+              - |-
+                我軍內有成員武器為槍，
+                且在4人皆生存的狀態下
+                過關<第11部>第1章-第2節(超難)。
+                (出擊時，雙人組合的後衛角色不列入計算)
+              - |-
+                我军内有成员武器为枪，
+                且在4人皆生存的状态下
+                过关<第11部>第1章-第2节(超难)。
+                (出击时，双人组合的后卫角色不列入计算)
+              - |-
+                Clear Book XI, Chapter 1: Part 2 on Lunatic
+                difficulty with a lance ally on your team. (Allies
+                deployed as cohorts using Pair Up do not
+                count.) All four allies must survive.
+          A3:
+            H:
+              - |-
+                ＜第１１部＞１章－３節ルナティックを
+                斧の仲間が自軍にいる、かつ
+                ４人全員生存でクリア。
+                （出撃時、ダブルの後衛キャラはカウントされない）
+              - |-
+                我軍內有成員武器為斧，
+                且在4人皆生存的狀態下
+                過關<第11部>第1章-第3節(超難)。
+                (出擊時，雙人組合的後衛角色不列入計算)
+              - |-
+                我军内有成员武器为斧，
+                且在4人皆生存的状态下
+                过关<第11部>第1章-第3节(超难)。
+                (出击时，双人组合的后卫角色不列入计算)
+              - |-
+                Clear Book XI, Chapter 1: Part 3 on Lunatic
+                difficulty with an axe ally on your team. (Allies
+                deployed as cohorts using Pair Up do not
+                count.) All four allies must survive.
+          A4:
+            H:
+              - |-
+                ＜第１１部＞１章－４節ルナティックを
+                剣の仲間が自軍にいる、かつ
+                ４人全員生存でクリア。
+                （出撃時、ダブルの後衛キャラはカウントされない）
+              - |-
+                我軍內有成員武器為劍，
+                且在4人皆生存的狀態下
+                過關<第11部>第1章-第4節(超難)。
+                (出擊時，雙人組合的後衛角色不列入計算)
+              - |-
+                我军内有成员武器为剑，
+                且在4人皆生存的状态下
+                过关<第11部>第1章-第4节(超难)。
+                (出击时，双人组合的后卫角色不列入计算)
+              - |-
+                Clear Book XI, Chapter 1: Part 4 on Lunatic
+                difficulty with a sword ally on your team. (Allies
+                deployed as cohorts using Pair Up do not
+                count.) All four allies must survive.
+          A5:
+            H:
+              - |-
+                ＜第１１部＞１章－５節ルナティックを
+                槍の仲間が自軍にいる、かつ
+                ４人全員生存でクリア。
+                （出撃時、ダブルの後衛キャラはカウントされない）
+              - |-
+                我軍內有成員武器為槍，
+                且在4人皆生存的狀態下
+                過關<第11部>第1章-第5節(超難)。
+                (出擊時，雙人組合的後衛角色不列入計算)
+              - |-
+                我军内有成员武器为枪，
+                且在4人皆生存的状态下
+                过关<第11部>第1章-第5节(超难)。
+                (出击时，双人组合的后卫角色不列入计算)
+              - |-
+                Clear Book XI, Chapter 1: Part 5 on Lunatic
+                difficulty with a lance ally on your team. (Allies
+                deployed as cohorts using Pair Up do not
+                count.) All four allies must survive.
+          TITLE:
+            - 滅びの二つめ、狼
+            - 浩劫中的第二個・狼
+            - 浩劫中的第二个・狼
+            - "Ragnarök: Stage 2"
+        C02:
+          A1:
+            H:
+              - |-
+                ＜第１１部＞２章－１節ルナティックを
+                槍の仲間が自軍にいる、かつ
+                ４人全員生存でクリア。
+                （出撃時、ダブルの後衛キャラはカウントされない）
+              - |-
+                我軍內有成員武器為槍，
+                且在4人皆生存的狀態下
+                過關<第11部>第2章-第1節(超難)。
+                (出擊時，雙人組合的後衛角色不列入計算)
+              - |-
+                我军内有成员武器为枪，
+                且在4人皆生存的状态下
+                过关<第11部>第2章-第1节(超难)。
+                (出击时，双人组合的后卫角色不列入计算)
+              - |-
+                Clear Book XI, Chapter 2: Part 1 on Lunatic
+                difficulty with a lance ally on your team. (Allies
+                deployed as cohorts using Pair Up do not
+                count.) All four allies must survive.
+          A2:
+            H:
+              - |-
+                ＜第１１部＞２章－２節ルナティックを
+                斧の仲間が自軍にいる、かつ
+                ４人全員生存でクリア。
+                （出撃時、ダブルの後衛キャラはカウントされない）
+              - |-
+                我軍內有成員武器為斧，
+                且在4人皆生存的狀態下
+                過關<第11部>第2章-第2節(超難)。
+                (出擊時，雙人組合的後衛角色不列入計算)
+              - |-
+                我军内有成员武器为斧，
+                且在4人皆生存的状态下
+                过关<第11部>第2章-第2节(超难)。
+                (出击时，双人组合的后卫角色不列入计算)
+              - |-
+                Clear Book XI, Chapter 2: Part 2 on Lunatic
+                difficulty with an axe ally on your team. (Allies
+                deployed as cohorts using Pair Up do not
+                count.) All four allies must survive.
+          A3:
+            H:
+              - |-
+                ＜第１１部＞２章－３節ルナティックを
+                剣の仲間が自軍にいる、かつ
+                ４人全員生存でクリア。
+                （出撃時、ダブルの後衛キャラはカウントされない）
+              - |-
+                我軍內有成員武器為劍，
+                且在4人皆生存的狀態下
+                過關<第11部>第2章-第3節(超難)。
+                (出擊時，雙人組合的後衛角色不列入計算)
+              - |-
+                我军内有成员武器为剑，
+                且在4人皆生存的状态下
+                过关<第11部>第2章-第3节(超难)。
+                (出击时，双人组合的后卫角色不列入计算)
+              - |-
+                Clear Book XI, Chapter 2: Part 3 on Lunatic
+                difficulty with a sword ally on your team. (Allies
+                deployed as cohorts using Pair Up do not
+                count.) All four allies must survive.
+          A4:
+            H:
+              - |-
+                ＜第１１部＞２章－４節ルナティックを
+                槍の仲間が自軍にいる、かつ
+                ４人全員生存でクリア。
+                （出撃時、ダブルの後衛キャラはカウントされない）
+              - |-
+                我軍內有成員武器為槍，
+                且在4人皆生存的狀態下
+                過關<第11部>第2章-第4節(超難)。
+                (出擊時，雙人組合的後衛角色不列入計算)
+              - |-
+                我军内有成员武器为枪，
+                且在4人皆生存的状态下
+                过关<第11部>第2章-第4节(超难)。
+                (出击时，双人组合的后卫角色不列入计算)
+              - |-
+                Clear Book XI, Chapter 2: Part 4 on Lunatic
+                difficulty with a lance ally on your team. (Allies
+                deployed as cohorts using Pair Up do not
+                count.) All four allies must survive.
+          A5:
+            H:
+              - |-
+                ＜第１１部＞２章－５節ルナティックを
+                斧の仲間が自軍にいる、かつ
+                ４人全員生存でクリア。
+                （出撃時、ダブルの後衛キャラはカウントされない）
+              - |-
+                我軍內有成員武器為斧，
+                且在4人皆生存的狀態下
+                過關<第11部>第2章-第5節(超難)。
+                (出擊時，雙人組合的後衛角色不列入計算)
+              - |-
+                我军内有成员武器为斧，
+                且在4人皆生存的状态下
+                过关<第11部>第2章-第5节(超难)。
+                (出击时，双人组合的后卫角色不列入计算)
+              - |-
+                Clear Book XI, Chapter 2: Part 5 on Lunatic
+                difficulty with an axe ally on your team. (Allies
+                deployed as cohorts using Pair Up do not
+                count.) All four allies must survive.
+          TITLE:
+            - 滅びは、今ここに
+            - 浩劫已至
+            - 浩劫已至
+            - Annihilation
   MJOLNIR:
     AGGREGATING:
       - 現在集計中です。
@@ -564576,6 +569236,11 @@ MID:
               - |-
                 "Oh, it's not so bad, Lissa.
                 Just a healthy little walk!"
+            15:
+              - 未来は…　変わらないの？
+              - 未來……不會改變嗎？
+              - 未来……不会改变吗？
+              - "\"Grima. It's all over...\""
             16:
               - ここで再び我は蘇る…
               - 我在此再度復甦……
@@ -565135,6 +569800,11 @@ MID:
               - 直到心願實現的那天
               - 直到心愿实现的那天
               - By Any Means
+            12:
+              - 喧騒の向こう側
+              - 喧囂的另一端
+              - 喧嚣的另一端
+              - Past the Tumult
           FEA:
             01:
               - |-
@@ -568802,6 +573472,11 @@ MID:
         - 復刻・邁向金色的明天
         - 复刻・迈向金色的明天
         - "Revival: For Tomorrow"
+      202612:
+        - 薔薇の嵐の到来
+        - 薔薇風暴的到來
+        - 蔷薇风暴的到来
+        - Rose Tempest
   PRESENT:
     ACTIVE:
       EMPTY:
@@ -576378,6 +581053,29 @@ MID:
           of the world upon her shoulders. Looking at it
           kindles serenity within one's heart to take on
           the winter of annihilation. It's an event item.
+    救世の魔導書の像:
+      .:
+        - 救世の魔道書の像
+        - 救世之魔道書像
+        - 救世之魔道书像
+        - Chosen-Tome Icon
+      HELP:
+        - |-
+          飛空城キャンペーンのオブジェ
+          世界の意志を受けたヴェロニカの魔道書を模したもの
+          見ていると、静寂の中に凛とした雰囲気が感じられる…
+        - |-
+          飛空城特別活動的物品
+          以繼承了世界意志的維洛妮卡的魔道書為原型設計
+          看著就能從一片寂靜之中，感受到凜然的氣息……
+        - |-
+          飞空城特别活动的物品
+          以继承了世界意志的维洛妮卡的魔道书为原型设计
+          看着就能从一片寂静之中，感受到凛然的气息……
+        - |-
+          A model of Veronica's tome after she took the
+          will of the world upon her shoulders. It gives off
+          a tranquil, dignified aura. It's an event item.
     暖炉:
       .:
         - あったか暖炉
@@ -576694,6 +581392,52 @@ MID:
         - 建構飛空城不可或缺的堅固堡壘
         - 建构飞空城不可或缺的坚固堡垒
         - A sturdy fortress, a must-have for any keep.
+    終末の白狼の像:
+      .:
+        - 妖艶な滅びの狼の像
+        - 妖豔的滅世之狼像
+        - 妖艳的灭世之狼像
+        - Sultry Wolf Statue
+      HELP:
+        - |-
+          飛空城キャンペーンのオブジェ
+          妖艶な「滅びの狼」の化身化した姿を模したもの
+          特徴的な妖艶な尻尾に、惑わされる何かを感じる…
+        - |-
+          飛空城特別活動的物品
+          以妖豔的「滅世之狼」的化身為原型設計
+          可從獨特的妖豔尾巴上，感受到莫名的誘惑……
+        - |-
+          飞空城特别活动的物品
+          以妖艳的「灭世之狼」的化身为原型设计
+          可从独特的妖艳尾巴上，感受到莫名的诱惑……
+        - |-
+          A model of the sultry wolf of annihilation
+          incarnated. Its distinctive tail gives forth a
+          beguiling presence. It's an event item.
+    終末の赤狼の像:
+      .:
+        - 剛腕の滅びの狼の像
+        - 剛腕的滅世之狼像
+        - 刚腕的灭世之狼像
+        - Mighty Wolf Statue
+      HELP:
+        - |-
+          飛空城キャンペーンのオブジェ
+          剛腕の「滅びの狼」が化身化した姿を模したもの
+          特徴的な剛腕に、気圧される何かを感じる…
+        - |-
+          飛空城特別活動的物品
+          以剛腕的「滅世之狼」的化身為原型設計
+          可從獨特的剛腕上，感受到莫名的壓迫……
+        - |-
+          飞空城特别活动的物品
+          以刚腕的「灭世之狼」的化身为原型设计
+          可从独特的刚腕上，感受到莫名的压迫……
+        - |-
+          A model of the mighty wolf of annihilation
+          incarnated. Its distinctive arms give forth an
+          overwhelming presence. It's an event item.
     絆卓:
       .:
         - 絆の語らい
@@ -581648,6 +586392,11 @@ MID:
           - 帝都韃古席翁上參道
           - 帝都鞑古席翁上参道
           - Dagsion Temples
+        LV65554:
+          - 滅びの狼の城
+          - 滅世之狼之城
+          - 灭世之狼之城
+          - Devourer's Castle
         SP:
           0:
             - アスク城・書庫
@@ -597829,6 +602578,11 @@ MID:
       - 震裂黑暗的咆哮邁向霸道的銳爪
       - 震裂黑暗的咆哮迈向霸道的锐爪
       - Echoing Roar, Sharpest Claws
+    PB336:
+      - 碧き薔薇と銀雹
+      - 藍薔薇與銀雹
+      - 蓝蔷薇与银雹
+      - Blue Rose and Silver Hail
     PC001:
       - 一石二鳥
       - 一石二鳥
@@ -602200,6 +606954,56 @@ MID:
       - 我的　心
       - 我的　心
       - If I...
+    SB011:
+      - 創造主は続ける
+      - 創造者接續
+      - 创造者接续
+      - Creator of All Speaks On
+    SB012:
+      - 次なるは、狼
+      - 餓狼接至
+      - 饿狼接至
+      - Next, the Wolf Comes
+    SB013:
+      - 狼は三界を滅ぼす
+      - 餓狼將毀滅三界
+      - 饿狼将毁灭三界
+      - Devouring of Three Realms
+    SB014:
+      - 人の世界もまた
+      - 人的世界亦是
+      - 人的世界亦是
+      - The Realm of Man Again
+    SB015:
+      - 憑竜エンブラの意志
+      - 憑龍恩布拉的意志
+      - 凭龙恩布拉的意志
+      - Embla's Will
+    SB021:
+      - 敗北の予感
+      - 敗北的預感
+      - 败北的预感
+      - Premonition of Defeat
+    SB022:
+      - 母を探して
+      - 為了尋找母親
+      - 为了寻找母亲
+      - Young Seeker
+    SB023:
+      - 熱風の吟遊詩人
+      - 熱風的吟遊詩人
+      - 热风的吟游诗人
+      - The Fiery Wind
+    SB024:
+      - 碧き大輪の薔薇
+      - 碩大的藍薔薇
+      - 硕大的蓝蔷薇
+      - Bluest of Roses
+    SB025:
+      - 世界を喰らうもの
+      - 吞噬世界之物
+      - 吞噬世界之物
+      - Devourer of Realms
     SELECT:
       ARENA:
         - 闘技場
@@ -603162,6 +607966,11 @@ MID:
               - 第10部
               - 第10部
               - Book X
+            11:
+              - 第11部
+              - 第11部
+              - 第11部
+              - Book XI
             2:
               - 第２部
               - 第２部
@@ -605822,6 +610631,28 @@ MID:
         - W傳承英雄
         - W传承英雄
         - Double Legends!
+    T0231:
+      .:
+        - 新英雄記念
+        - 新英雄紀念
+        - 新英雄纪念
+        - Celebration
+      HONOR:
+        - 薔薇の嵐の到来
+        - 薔薇風暴的到來
+        - 蔷薇风暴的到来
+        - Rose Tempest
+    T0232:
+      .:
+        - バッカニア
+        - 巴卡尼亞
+        - 巴卡尼亚
+        - Buccar
+      HONOR:
+        - バフォスの鬼熊
+        - 巴弗斯的鬼熊
+        - 巴弗斯的鬼熊
+        - Demon Bear
     TITLE:
       BG:
         EARTH:
@@ -608079,6 +612910,11 @@ MID:
         - 技能篇３３５
         - 技能篇３３５
         - Skill Studies 335
+      PB336:
+        - スキル編３３６
+        - 技能篇３３６
+        - 技能篇３３６
+        - Skill Studies 336
       PC001:
         - 超難問１
         - 超難題１
@@ -612164,6 +617000,56 @@ MID:
         - 第１３章—第５節
         - 第１３章—第５节
         - Chapter 13-5
+      SB011:
+        - １章－１節
+        - 第１章—第１節
+        - 第１章—第１节
+        - "Chapter 1: Part 1"
+      SB012:
+        - １章－２節
+        - 第１章—第２節
+        - 第１章—第２节
+        - "Chapter 1: Part 2"
+      SB013:
+        - １章－３節
+        - 第１章—第３節
+        - 第１章—第３节
+        - "Chapter 1: Part 3"
+      SB014:
+        - １章－４節
+        - 第１章—第４節
+        - 第１章—第４节
+        - "Chapter 1: Part 4"
+      SB015:
+        - １章－５節
+        - 第１章—第５節
+        - 第１章—第５节
+        - "Chapter 1: Part 5"
+      SB021:
+        - ２章－１節
+        - 第２章—第１節
+        - 第２章—第１节
+        - "Chapter 2: Part 1"
+      SB022:
+        - ２章－２節
+        - 第２章—第２節
+        - 第２章—第２节
+        - "Chapter 2: Part 2"
+      SB023:
+        - ２章－３節
+        - 第２章—第３節
+        - 第２章—第３节
+        - "Chapter 2: Part 3"
+      SB024:
+        - ２章－４節
+        - 第２章—第４節
+        - 第２章—第４节
+        - "Chapter 2: Part 4"
+      SB025:
+        - ２章－５節
+        - 第２章—第５節
+        - 第２章—第５节
+        - "Chapter 2: Part 5"
       SB:
         0001:
           - 第１迷宮
@@ -612725,6 +617611,11 @@ MID:
           - 第１１２迷宮
           - 第１１２迷宫
           - 112th Assault
+        0113:
+          - 第１１３迷宮
+          - 第１１３迷宮
+          - 第１１３迷宫
+          - 113th Assault
       ST:
         S0002:
           - １章
@@ -613376,6 +618267,16 @@ MID:
           - 第１３章
           - 第１３章
           - Chapter 13
+        S0B01:
+          - １章
+          - 第１章
+          - 第１章
+          - Chapter 1
+        S0B02:
+          - ２章
+          - 第２章
+          - 第２章
+          - Chapter 2
         S1003:
           - １～２章
           - 第１～２章
@@ -613676,6 +618577,11 @@ MID:
           - 第１１～１２章
           - 第１１～１２章
           - Chapters 11 & 12
+        S1B02:
+          - １～２章
+          - 第１～２章
+          - 第１～２章
+          - Chapters 1 & 2
         X0000:
           - 外伝１
           - 外傳１
@@ -644145,6 +649051,77 @@ MID:
                 His lion form paralyzes foes with fear!
                 Slays them one after another and
                 neutralizes their Bonus effects!
+      v1100a:
+        color:
+          01:
+            ムウ:
+              - |-
+                音信不通の母を探し、旅をする少女。
+                自軍全員の攻撃と速さの大器がグングン増加！
+                大器の成長に応じ、与えるダメージ＋７７に！
+              - |-
+                為尋找音信全無的母親而踏上旅途的少女。
+                可使我軍全員的攻擊及速度的大器迅速增加！
+                隨著大器的成長，給予的傷害＋７７！
+              - |-
+                为寻找音信全无的母亲而踏上旅途的少女。
+                可使我军全员的攻击及速度的大器迅速增加！
+                随着大器的成长，给予的伤害＋７７！
+              - |-
+                Quickly builds up her own and allies'
+                Atk/Spd Great Talent! Able to deal up
+                to +77 damage!
+            救世ヴェロニカ:
+              - |-
+                守りたいの。みんなと一緒に…。閉ざす力で
+                敵を孤立無援に、回復も徹底的に妨害。味方
+                の再攻撃も可能にし、共に未来を切り開く。
+              - |-
+                我想守護一切。跟大家一起……以封閉之力
+                讓敵軍孤立無援，並徹底妨礙其回復。
+                還能讓我方再次攻擊，一同開創未來。
+              - |-
+                我想守护一切。跟大家一起……以封闭之力
+                让敌军孤立无援，并彻底妨碍其回复。
+                还能让我方再次攻击，一同开创未来。
+              - |-
+                Isolates foes and prevents them from
+                healing. Grants Cadenza to allies to
+                help forge the future!
+            響心オリンピア:
+              - |-
+                レダにライバル心を燃やすカーラ神殿の神官。
+                破壊力抜群の奥義を連発！止まりませんわ！
+                碧き薔薇の熱い気持ちに、自軍の火力もＵＰ！
+              - |-
+                對蕾達產生競爭意識的卡拉神殿神官。
+                連續施展破壞力超群的奧義！絕不止步！
+                藍薔薇的熱情還能提升我軍火力！
+              - |-
+                对蕾达产生竞争意识的卡拉神殿神官。
+                连续施展破坏力超群的奥义！绝不止步！
+                蓝蔷薇的热情还能提升我军火力！
+              - |-
+                Frequently triggers her powerful
+                Special! The Blue Rose's zeal boosts
+                allies' attack power!
+            魔器シロッコ:
+              - |-
+                自らを気まぐれな風と呼ぶ、謎の吟遊詩人。
+                自分と敵のHPが、偶数同士or奇数同士なら、
+                自分が受けるダメージが1に!追撃で強烈奥義!
+              - |-
+                神祕的吟遊詩人，自稱為隨心所欲的風。
+                當自己與敵人的HP同為偶數或同為奇數時，
+                自己所受傷害降至1！以追擊發動猛烈奧義！
+              - |-
+                神秘的吟游诗人，自称为随心所欲的风。
+                当自己与敌人的HP同为偶数或同为奇数时，
+                自己所受伤害降至1！以追击发动猛烈奥义！
+              - |-
+                If unit's and foe's HP are both odd or
+                even, reduces damage from foe to 1.
+                Follow-up attacks trigger Specials!
   TITLE:
     ASK:
       NAME:

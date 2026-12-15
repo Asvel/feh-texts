@@ -62,6 +62,7 @@ for (const locale of locales) {
       for (let [key, value] of data) {
         if (value === null) continue;
         if (key.endsWith('_NOSKW')) continue;  // skip skill help without keywords descriptive text
+        if (key.endsWith('_SKWINFO') || key.startsWith('MSKW_')) continue;  // skip toggleable skill keywords descriptive text
         key = key.replace(/^(.+)_(H|HONOR|ILLUST|LEGEND|SEARCH|VOICE)_(.+)$/, '$1_$3_$2');
         messages[key] ??= [];
         messages[key].push(value);
