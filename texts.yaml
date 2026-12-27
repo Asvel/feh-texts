@@ -115719,6 +115719,642 @@ MSID - Skill:
       - 後發先至
       - 后发先至
       - Patience
+  後始末1:
+    .:
+      - 後始末１
+      - 乘勝追擊１
+      - 乘胜追击１
+      - Decisive Strike 1
+    H:
+      - |-
+        $a戦闘中、与えるダメージ＋４
+        （範囲奥義を含む（巨影の範囲奥義は除く））、
+        受けるダメージ－４（範囲奥義を除く）、かつ
+        自分から攻撃した時、
+        下記のいずれかの条件を満たしていれば、
+        戦闘中、さらに、
+        与えるダメージ＋１（範囲奥義を除く）、
+        受けるダメージ－１（範囲奥義を除く）、
+        【神速追撃：ダメージ○％】を発動
+        （○は、自分が２回攻撃でない、かつ
+        　追撃ができない時は４０、それ以外は２０）
+        （条件Ａ：戦闘相手が、現在のマップ中に
+        　　　　　この戦闘以外の戦闘を行っている時
+        　条件Ｂ：戦闘相手が、現在のターン中に
+        　　　　　範囲奥義を受けている時（スキル所持者が
+        　　　　　範囲奥義を発動した直後の戦闘を含む、
+        　　　　　巨影の範囲奥義は除く））
+
+        【神速追撃：ダメージ○％】
+        自分の通常の追撃の直後、さらに追撃が発動する
+        神速追撃で与えるダメージは通常の攻撃時の○％
+        （自分が追撃できない時は、通常の追撃のタイミングで発動）
+        （神速追撃は追撃として扱い、
+        　「ダメージを◯◯％軽減」等の対象となる、ただし、
+        　追撃不可、２回攻撃の効果は受けない）
+        （同系統効果複数時、最大値適用）
+      - |-
+        $a戰鬥中，給予的傷害＋４
+        （包括範圍奧義（巨影的範圍奧義除外）），
+        所受傷害－４（範圍奧義除外），
+        且由自己發動攻擊時，
+        若滿足下列任一條件，
+        戰鬥中，
+        給予的傷害再＋１（範圍奧義除外），
+        所受傷害再－１（範圍奧義除外），
+        發動【神速追擊：傷害○％】
+        （○的數值為：自己無攻擊２次
+        　且無法追擊時為４０，若非上述情形時則為２０）
+        （條件Ａ：戰鬥對手在現在的地圖上
+        　　　　　有進行此戰鬥外的戰鬥時
+        　條件Ｂ：戰鬥對手在現在的回合內
+        　　　　　有受到範圍奧義時（包括持有此技能者
+        　　　　　發動範圍奧義後的戰鬥，
+        　　　　　巨影的範圍奧義除外））
+
+        【神速追擊：傷害○％】
+        於自己的一般追擊後，立刻發動額外追擊
+        透過神速追擊給予的傷害為一般攻擊時的○％
+        （自己無法追擊時，將於一般追擊的時間點發動）
+        （神速追擊將被視為追擊，
+        　會受「傷害降低◯◯％」等效果影響，
+        　但不受無法追擊、攻擊２次的效果影響）
+        （若有多個相同系統效果，僅取最大值）
+      - |-
+        $a战斗中，给予的伤害＋４
+        （包括范围奥义（巨影的范围奥义除外）），
+        所受伤害－４（范围奥义除外），
+        且由自己发动攻击时，
+        若满足下列任一条件，
+        战斗中，
+        给予的伤害再＋１（范围奥义除外），
+        所受伤害再－１（范围奥义除外），
+        发动【神速追击：伤害○％】
+        （○的数值为：自己无攻击２次
+        　且无法追击时为４０，若非上述情形时则为２０）
+        （条件Ａ：战斗对手在现在的地图上
+        　　　　　有进行此战斗外的战斗时
+        　条件Ｂ：战斗对手在现在的回合内
+        　　　　　有受到范围奥义时（包括持有此技能者
+        　　　　　发动范围奥义后的战斗，
+        　　　　　巨影的范围奥义除外））
+
+        【神速追击：伤害○％】
+        于自己的一般追击后，立刻发动额外追击
+        透过神速追击给予的伤害为一般攻击时的○％
+        （自己无法追击时，将于一般追击的时间点发动）
+        （神速追击将被视为追击，
+        　会受「伤害降低◯◯％」等效果影响，
+        　但不受无法追击、攻击２次的效果影响）
+        （若有多个相同系统效果，仅取最大值）
+      - |-
+        $aUnit deals +4 damage (including area-of-effect
+        Specials; excluding Røkkr area-of-effect
+        Specials) and reduces damage from foe's
+        attacks by 4 during combat (excluding
+        area-of-effect Specials). If unit initiates combat
+        and foe has entered combat aside from this
+        combat on the current map or has been hit by
+        an area-of-effect Special on the current turn
+        (including an area-of-effect Special triggered
+        by unit; excluding Røkkr area-of-effect
+        Specials), unit deals +1 damage (excluding
+        area-of-effect Specials), reduces damage from
+        foe's attacks by 1 (excluding area-of-effect
+        Specials), and triggers【Potent Follow X%】
+        during combat (if unit cannot perform
+        follow-up and attack twice, X = 40; otherwise,
+        X = 20).
+
+        【Potent Follow X%】
+        Triggers an additional follow-up attack
+        immediately after unit's standard follow-up
+        attack and deals damage = X% of unit's normal
+        attack damage (if unit cannot make a follow-up
+        attack, this effect triggers when the standard
+        follow-up attack would occur; this effect is
+        treated like a follow-up attack, so effects like
+        "reduce damage by X%" still apply, but this
+        effect is not affected by effects that prevent
+        follow-ups or "attacks twice" effects; only
+        highest value applied; does not stack).
+    SEARCH:
+      - 後始末1
+      - 乘勝追擊1
+      - 乘胜追击1
+      - Decisive Strike 1
+  後始末2:
+    .:
+      - 後始末２
+      - 乘勝追擊２
+      - 乘胜追击２
+      - Decisive Strike 2
+    H:
+      - |-
+        $a戦闘中、与えるダメージ＋７
+        （範囲奥義を含む（巨影の範囲奥義は除く））、
+        受けるダメージ－７（範囲奥義を除く）、かつ
+        自分から攻撃した時、
+        下記のいずれかの条件を満たしていれば、
+        戦闘中、さらに、
+        与えるダメージ＋４（範囲奥義を除く）、
+        受けるダメージ－４（範囲奥義を除く）、
+        【神速追撃：ダメージ○％】を発動
+        （○は、自分が２回攻撃でない、かつ
+        　追撃ができない時は６０、それ以外は３０）
+        （条件Ａ：戦闘相手が、現在のマップ中に
+        　　　　　この戦闘以外の戦闘を行っている時
+        　条件Ｂ：戦闘相手が、現在のターン中に
+        　　　　　範囲奥義を受けている時（スキル所持者が
+        　　　　　範囲奥義を発動した直後の戦闘を含む、
+        　　　　　巨影の範囲奥義は除く））
+
+        【神速追撃：ダメージ○％】
+        自分の通常の追撃の直後、さらに追撃が発動する
+        神速追撃で与えるダメージは通常の攻撃時の○％
+        （自分が追撃できない時は、通常の追撃のタイミングで発動）
+        （神速追撃は追撃として扱い、
+        　「ダメージを◯◯％軽減」等の対象となる、ただし、
+        　追撃不可、２回攻撃の効果は受けない）
+        （同系統効果複数時、最大値適用）
+      - |-
+        $a戰鬥中，給予的傷害＋７
+        （包括範圍奧義（巨影的範圍奧義除外）），
+        所受傷害－７（範圍奧義除外），
+        且由自己發動攻擊時，
+        若滿足下列任一條件，
+        戰鬥中，
+        給予的傷害再＋４（範圍奧義除外），
+        所受傷害再－４（範圍奧義除外），
+        發動【神速追擊：傷害○％】
+        （○的數值為：自己無攻擊２次
+        　且無法追擊時為６０，若非上述情形時則為３０）
+        （條件Ａ：戰鬥對手在現在的地圖上
+        　　　　　有進行此戰鬥外的戰鬥時
+        　條件Ｂ：戰鬥對手在現在的回合內
+        　　　　　有受到範圍奧義時（包括持有此技能者
+        　　　　　發動範圍奧義後的戰鬥，
+        　　　　　巨影的範圍奧義除外））
+
+        【神速追擊：傷害○％】
+        於自己的一般追擊後，立刻發動額外追擊
+        透過神速追擊給予的傷害為一般攻擊時的○％
+        （自己無法追擊時，將於一般追擊的時間點發動）
+        （神速追擊將被視為追擊，
+        　會受「傷害降低◯◯％」等效果影響，
+        　但不受無法追擊、攻擊２次的效果影響）
+        （若有多個相同系統效果，僅取最大值）
+      - |-
+        $a战斗中，给予的伤害＋７
+        （包括范围奥义（巨影的范围奥义除外）），
+        所受伤害－７（范围奥义除外），
+        且由自己发动攻击时，
+        若满足下列任一条件，
+        战斗中，
+        给予的伤害再＋４（范围奥义除外），
+        所受伤害再－４（范围奥义除外），
+        发动【神速追击：伤害○％】
+        （○的数值为：自己无攻击２次
+        　且无法追击时为６０，若非上述情形时则为３０）
+        （条件Ａ：战斗对手在现在的地图上
+        　　　　　有进行此战斗外的战斗时
+        　条件Ｂ：战斗对手在现在的回合内
+        　　　　　有受到范围奥义时（包括持有此技能者
+        　　　　　发动范围奥义后的战斗，
+        　　　　　巨影的范围奥义除外））
+
+        【神速追击：伤害○％】
+        于自己的一般追击后，立刻发动额外追击
+        透过神速追击给予的伤害为一般攻击时的○％
+        （自己无法追击时，将于一般追击的时间点发动）
+        （神速追击将被视为追击，
+        　会受「伤害降低◯◯％」等效果影响，
+        　但不受无法追击、攻击２次的效果影响）
+        （若有多个相同系统效果，仅取最大值）
+      - |-
+        $aUnit deals +7 damage (including area-of-effect
+        Specials; excluding Røkkr area-of-effect
+        Specials) and reduces damage from foe's
+        attacks by 7 during combat (excluding
+        area-of-effect Specials). If unit initiates combat
+        and foe has entered combat aside from this
+        combat on the current map or has been hit by
+        an area-of-effect Special on the current turn
+        (including an area-of-effect Special triggered
+        by unit; excluding Røkkr area-of-effect
+        Specials), unit deals +4 damage (excluding
+        area-of-effect Specials), reduces damage from
+        foe's attacks by 4 (excluding area-of-effect
+        Specials), and triggers【Potent Follow X%】
+        during combat (if unit cannot perform
+        follow-up and attack twice, X = 60; otherwise,
+        X = 30).
+
+        【Potent Follow X%】
+        Triggers an additional follow-up attack
+        immediately after unit's standard follow-up
+        attack and deals damage = X% of unit's normal
+        attack damage (if unit cannot make a follow-up
+        attack, this effect triggers when the standard
+        follow-up attack would occur; this effect is
+        treated like a follow-up attack, so effects like
+        "reduce damage by X%" still apply, but this
+        effect is not affected by effects that prevent
+        follow-ups or "attacks twice" effects; only
+        highest value applied; does not stack).
+    SEARCH:
+      - 後始末2
+      - 乘勝追擊2
+      - 乘胜追击2
+      - Decisive Strike 2
+  後始末3:
+    .:
+      - 後始末３
+      - 乘勝追擊３
+      - 乘胜追击３
+      - Decisive Strike 3
+    H:
+      - |-
+        $a戦闘中、与えるダメージ＋１０
+        （範囲奥義を含む（巨影の範囲奥義は除く））、
+        受けるダメージ－１０（範囲奥義を除く）、かつ
+        自分から攻撃した時、
+        下記のいずれかの条件を満たしていれば、
+        戦闘中、さらに、
+        与えるダメージ＋７（範囲奥義を除く）、
+        受けるダメージ－７（範囲奥義を除く）、
+        【神速追撃：ダメージ○％】を発動
+        （○は、自分が２回攻撃でない、かつ
+        　追撃ができない時は８０、それ以外は４０）
+        （条件Ａ：戦闘相手が、現在のマップ中に
+        　　　　　この戦闘以外の戦闘を行っている時
+        　条件Ｂ：戦闘相手が、現在のターン中に
+        　　　　　範囲奥義を受けている時（スキル所持者が
+        　　　　　範囲奥義を発動した直後の戦闘を含む、
+        　　　　　巨影の範囲奥義は除く））
+
+        【神速追撃：ダメージ○％】
+        自分の通常の追撃の直後、さらに追撃が発動する
+        神速追撃で与えるダメージは通常の攻撃時の○％
+        （自分が追撃できない時は、通常の追撃のタイミングで発動）
+        （神速追撃は追撃として扱い、
+        　「ダメージを◯◯％軽減」等の対象となる、ただし、
+        　追撃不可、２回攻撃の効果は受けない）
+        （同系統効果複数時、最大値適用）
+      - |-
+        $a戰鬥中，給予的傷害＋１０
+        （包括範圍奧義（巨影的範圍奧義除外）），
+        所受傷害－１０（範圍奧義除外），
+        且由自己發動攻擊時，
+        若滿足下列任一條件，
+        戰鬥中，
+        給予的傷害再＋７（範圍奧義除外），
+        所受傷害再－７（範圍奧義除外），
+        發動【神速追擊：傷害○％】
+        （○的數值為：自己無攻擊２次
+        　且無法追擊時為８０，若非上述情形時則為４０）
+        （條件Ａ：戰鬥對手在現在的地圖上
+        　　　　　有進行此戰鬥外的戰鬥時
+        　條件Ｂ：戰鬥對手在現在的回合內
+        　　　　　有受到範圍奧義時（包括持有此技能者
+        　　　　　發動範圍奧義後的戰鬥，
+        　　　　　巨影的範圍奧義除外））
+
+        【神速追擊：傷害○％】
+        於自己的一般追擊後，立刻發動額外追擊
+        透過神速追擊給予的傷害為一般攻擊時的○％
+        （自己無法追擊時，將於一般追擊的時間點發動）
+        （神速追擊將被視為追擊，
+        　會受「傷害降低◯◯％」等效果影響，
+        　但不受無法追擊、攻擊２次的效果影響）
+        （若有多個相同系統效果，僅取最大值）
+      - |-
+        $a战斗中，给予的伤害＋１０
+        （包括范围奥义（巨影的范围奥义除外）），
+        所受伤害－１０（范围奥义除外），
+        且由自己发动攻击时，
+        若满足下列任一条件，
+        战斗中，
+        给予的伤害再＋７（范围奥义除外），
+        所受伤害再－７（范围奥义除外），
+        发动【神速追击：伤害○％】
+        （○的数值为：自己无攻击２次
+        　且无法追击时为８０，若非上述情形时则为４０）
+        （条件Ａ：战斗对手在现在的地图上
+        　　　　　有进行此战斗外的战斗时
+        　条件Ｂ：战斗对手在现在的回合内
+        　　　　　有受到范围奥义时（包括持有此技能者
+        　　　　　发动范围奥义后的战斗，
+        　　　　　巨影的范围奥义除外））
+
+        【神速追击：伤害○％】
+        于自己的一般追击后，立刻发动额外追击
+        透过神速追击给予的伤害为一般攻击时的○％
+        （自己无法追击时，将于一般追击的时间点发动）
+        （神速追击将被视为追击，
+        　会受「伤害降低◯◯％」等效果影响，
+        　但不受无法追击、攻击２次的效果影响）
+        （若有多个相同系统效果，仅取最大值）
+      - |-
+        $aUnit deals +10 damage (including area-of-effect
+        Specials; excluding Røkkr area-of-effect
+        Specials) and reduces damage from foe's
+        attacks by 10 during combat (excluding
+        area-of-effect Specials). If unit initiates combat
+        and foe has entered combat aside from this
+        combat on the current map or has been hit by
+        an area-of-effect Special on the current turn
+        (including an area-of-effect Special triggered
+        by unit; excluding Røkkr area-of-effect
+        Specials), unit deals +7 damage (excluding
+        area-of-effect Specials), reduces damage from
+        foe's attacks by 7 (excluding area-of-effect
+        Specials), and triggers【Potent Follow X%】
+        during combat (if unit cannot perform
+        follow-up and attack twice, X = 80; otherwise,
+        X = 40).
+
+        【Potent Follow X%】
+        Triggers an additional follow-up attack
+        immediately after unit's standard follow-up
+        attack and deals damage = X% of unit's normal
+        attack damage (if unit cannot make a follow-up
+        attack, this effect triggers when the standard
+        follow-up attack would occur; this effect is
+        treated like a follow-up attack, so effects like
+        "reduce damage by X%" still apply, but this
+        effect is not affected by effects that prevent
+        follow-ups or "attacks twice" effects; only
+        highest value applied; does not stack).
+    SEARCH:
+      - 後始末3
+      - 乘勝追擊3
+      - 乘胜追击3
+      - Decisive Strike 3
+  後始末4:
+    .:
+      - 後始末４
+      - 乘勝追擊４
+      - 乘胜追击４
+      - Decisive Strike 4
+    H:
+      - |-
+        $a戦闘中、敵の速さ、守備、魔防－４、
+        与えるダメージ＋１５
+        （範囲奥義を含む（巨影の範囲奥義は除く））、
+        受けるダメージ－１５（範囲奥義を除く）、かつ
+        自分から攻撃した時、
+        下記のいずれかの条件を満たしていれば、
+        戦闘中、さらに、
+        与えるダメージ＋１０（範囲奥義を除く）、
+        受けるダメージ－１０（範囲奥義を除く）、
+        【神速追撃：ダメージ○％】を発動
+        （○は、自分が２回攻撃でない、かつ
+        　追撃ができない時は１００、それ以外は５０）
+        （条件Ａ：戦闘相手が、現在のマップ中に
+        　　　　　この戦闘以外の戦闘を行っている時
+        　条件Ｂ：戦闘相手が、現在のターン中に
+        　　　　　範囲奥義を受けている時（スキル所持者が
+        　　　　　範囲奥義を発動した直後の戦闘を含む、
+        　　　　　巨影の範囲奥義は除く））
+
+        自分から攻撃した戦闘後、最大ＨＰの５０％回復
+
+        自分から攻撃した戦闘後（【再攻撃】後を除く）、
+        周囲○マス以内の下記の敵に【再攻撃】が可能
+        （・現在のマップ中に戦闘を行っている敵
+        　・現在のターン中に範囲奥義を受けている敵）
+        （○は、スキル所持者の射程＋１）
+        （１ターンに１回のみ）
+
+        【神速追撃：ダメージ○％】
+        自分の通常の追撃の直後、さらに追撃が発動する
+        神速追撃で与えるダメージは通常の攻撃時の○％
+        （自分が追撃できない時は、通常の追撃のタイミングで発動）
+        （神速追撃は追撃として扱い、
+        　「ダメージを◯◯％軽減」等の対象となる、ただし、
+        　追撃不可、２回攻撃の効果は受けない）
+        （同系統効果複数時、最大値適用）
+
+        【再攻撃】
+        自分から攻撃した戦闘後
+        （戦闘後スキル発動後、行動後スキルや再移動発動前、
+        　行動終了時までの【不利な状態異常】は解除される）、
+        再度、指定範囲内の敵を距離に関係なく攻撃できる
+
+        下記のいずれかの条件を満たしている時、反撃を受ける
+        （条件Ａ：敵が「距離に関係なく反撃」を持つ時
+        　条件Ｂ：自分と敵の射程が同じ時
+        　条件Ｃ：敵の射程が自分と敵の距離と同じ時）
+        スキル効果の射程の判定は、自分の武器の射程で判定、
+        スキルで参照する自分の移動前のマスや残り移動力は、
+        再攻撃前の状態を維持
+        移動不可、スタイル使用不可、地形破壊不可、
+        範囲奥義発動不可、戦闘後移動スキルは無効、
+        他の再攻撃効果の範囲と重複する敵に再攻撃を行った場合、
+        他の効果も含めて再攻撃を行ったものとする、
+        同系統効果重複時、最大値適用
+        飛空城の罠や予知の罠の効果を受けた時は発動しない、
+        英雄決闘では再攻撃の使用は自軍で１ターン１回のみ、
+        ロキの盤上遊戯では発動しない
+      - |-
+        $a戰鬥中，敵人的速度、防守、魔防－４，
+        給予的傷害＋１５
+        （包括範圍奧義（巨影的範圍奧義除外）），
+        所受傷害－１５（範圍奧義除外），
+        且由自己發動攻擊時，
+        若滿足下列任一條件，
+        戰鬥中，
+        給予的傷害再＋１０（範圍奧義除外），
+        所受傷害再－１０（範圍奧義除外），
+        發動【神速追擊：傷害○％】
+        （○的數值為：自己無攻擊２次
+        　且無法追擊時為１００，若非上述情形時則為５０）
+        （條件Ａ：戰鬥對手在現在的地圖上
+        　　　　　有進行此戰鬥外的戰鬥時
+        　條件Ｂ：戰鬥對手在現在的回合內
+        　　　　　有受到範圍奧義時（包括持有此技能者
+        　　　　　發動範圍奧義後的戰鬥，
+        　　　　　巨影的範圍奧義除外））
+
+        由自己發動攻擊的戰鬥後，回復最高ＨＰ的５０％
+
+        由自己發動攻擊的戰鬥後（【再次攻擊】後除外），
+        可對周圍○格內的下述敵人發動【再次攻擊】
+        （・現在的地圖上有進行戰鬥的敵人
+        　・現在的回合內有受到範圍奧義的敵人）
+        （○的數值為：持有此技能者的射程＋１）
+        （１回合僅能發動１次）
+
+        【神速追擊：傷害○％】
+        於自己的一般追擊後，立刻發動額外追擊
+        透過神速追擊給予的傷害為一般攻擊時的○％
+        （自己無法追擊時，將於一般追擊的時間點發動）
+        （神速追擊將被視為追擊，
+        　會受「傷害降低◯◯％」等效果影響，
+        　但不受無法追擊、攻擊２次的效果影響）
+        （若有多個相同系統效果，僅取最大值）
+
+        【再次攻擊】
+        由自己發動攻擊的戰鬥後
+        （戰鬥後技能發動後，行動後技能及再移動發動前，
+        　解除直到行動結束為止的【不利的異常狀態】），
+        可無視距離再次攻擊指定範圍內的敵人
+
+        滿足下列任一條件時，將受到反擊
+        （條件Ａ：敵人擁有「可無視距離進行反擊」時
+        　條件Ｂ：自己與敵人的射程相同時
+        　條件Ｃ：敵人射程和自己與敵人的距離相同時）
+        技能效果的射程判定以自己的武器射程判定，
+        技能參照的自己移動前的格子及剩餘移動力
+        維持再次攻擊前的狀態
+        無法移動，無法使用戰法，無法破壞地形，
+        無法發動範圍奧義，戰鬥後移動技能會無效，
+        再次攻擊與其他再次攻擊效果的範圍重疊的敵人時，
+        其他效果也會視為已進行再次攻擊，
+        若有多個相同系統效果，僅取最大值
+        受到飛空城陷阱及預知陷阱的效果時不會發動，
+        在英雄決鬥中，我軍１回合僅可使用１次再次攻擊，
+        在洛基的棋盤遊戲中則不會發動
+      - |-
+        $a战斗中，敌人的速度、防守、魔防－４，
+        给予的伤害＋１５
+        （包括范围奥义（巨影的范围奥义除外）），
+        所受伤害－１５（范围奥义除外），
+        且由自己发动攻击时，
+        若满足下列任一条件，
+        战斗中，
+        给予的伤害再＋１０（范围奥义除外），
+        所受伤害再－１０（范围奥义除外），
+        发动【神速追击：伤害○％】
+        （○的数值为：自己无攻击２次
+        　且无法追击时为１００，若非上述情形时则为５０）
+        （条件Ａ：战斗对手在现在的地图上
+        　　　　　有进行此战斗外的战斗时
+        　条件Ｂ：战斗对手在现在的回合内
+        　　　　　有受到范围奥义时（包括持有此技能者
+        　　　　　发动范围奥义后的战斗，
+        　　　　　巨影的范围奥义除外））
+
+        由自己发动攻击的战斗后，回复最高ＨＰ的５０％
+
+        由自己发动攻击的战斗后（【再次攻击】后除外），
+        可对周围○格内的下述敌人发动【再次攻击】
+        （・现在的地图上有进行战斗的敌人
+        　・现在的回合内有受到范围奥义的敌人）
+        （○的数值为：持有此技能者的射程＋１）
+        （１回合仅能发动１次）
+
+        【神速追击：伤害○％】
+        于自己的一般追击后，立刻发动额外追击
+        透过神速追击给予的伤害为一般攻击时的○％
+        （自己无法追击时，将于一般追击的时间点发动）
+        （神速追击将被视为追击，
+        　会受「伤害降低◯◯％」等效果影响，
+        　但不受无法追击、攻击２次的效果影响）
+        （若有多个相同系统效果，仅取最大值）
+
+        【再次攻击】
+        由自己发动攻击的战斗后
+        （战斗后技能发动后，行动后技能及再移动发动前，
+        　解除直到行动结束为止的【不利的异常状态】），
+        可无视距离再次攻击指定范围内的敌人
+
+        满足下列任一条件时，将受到反击
+        （条件Ａ：敌人拥有「可无视距离进行反击」时
+        　条件Ｂ：自己与敌人的射程相同时
+        　条件Ｃ：敌人射程和自己与敌人的距离相同时）
+        技能效果的射程判定以自己的武器射程判定，
+        技能参照的自己移动前的格子及剩余移动力
+        维持再次攻击前的状态
+        无法移动，无法使用战法，无法破坏地形，
+        无法发动范围奥义，战斗后移动技能会无效，
+        再次攻击与其他再次攻击效果的范围重叠的敌人时，
+        其他效果也会视为已进行再次攻击，
+        若有多个相同系统效果，仅取最大值
+        受到飞空城陷阱及预知陷阱的效果时不会发动，
+        在英雄决斗中，我军１回合仅可使用１次再次攻击，
+        在洛基的棋盘游戏中则不会发动
+      - |-
+        $aInflicts Spd/Def/Res-4 on foe, unit deals +15
+        damage (including area-of-effect Specials;
+        excluding Røkkr area-of-effect Specials), and
+        reduces damage from foe's attacks by 15
+        during combat (excluding area-of-effect
+        Specials). If unit initiates combat and foe has
+        entered combat aside from this combat on the
+        current map or has been hit by an
+        area-of-effect Special on the current turn
+        (including an area-of-effect Special triggered
+        by unit; excluding Røkkr area-of-effect
+        Specials), unit deals +10 damage (excluding
+        area-of-effect Specials), reduces damage from
+        foe's attacks by 10 (excluding area-of-effect
+        Specials), and triggers【Potent Follow X%】
+        during combat (if unit cannot perform
+        follow-up and attack twice, X = 100; otherwise,
+        X = 50).
+
+        After combat initiated by unit, restores 50% of
+        unit's maximum HP.
+
+        If unit initiates combat, enables【Cadenza】
+        against foes within Y spaces of unit who have
+        entered combat on the current map or have
+        been hit by an area-of-effect Special on the
+        current turn after combat (excluding after
+        【Cadenza】; Y = unit's range +1; once per
+        turn).
+
+        【Potent Follow X%】
+        Triggers an additional follow-up attack
+        immediately after unit's standard follow-up
+        attack and deals damage = X% of unit's normal
+        attack damage (if unit cannot make a follow-up
+        attack, this effect triggers when the standard
+        follow-up attack would occur; this effect is
+        treated like a follow-up attack, so effects like
+        "reduce damage by X%" still apply, but this
+        effect is not affected by effects that prevent
+        follow-ups or "attacks twice" effects; only
+        highest value applied; does not stack).
+
+        【Cadenza】
+        After combat initiated by unit (after
+        post-combat skills are triggered; before
+        post-action skills and Canto are triggered;
+        Penalty effects that last through unit's action
+        are neutralized), unit can attack foe again
+        once, within a specified distance, regardless
+        of unit's Range.
+
+        Unit suffers a counterattack if any of the
+        following conditions are met: foe can
+        counterattack regardless of unit's Range,
+        unit's Range = foe's Range, or foe's Range is
+        the same as the distance between unit and
+        foe. Skill effect's Range is determined by
+        unit's weapon's Range. Unit's space before
+        movement and unit's remaining movement
+        referenced by the skill remain the same as
+        before Cadenza. Unit cannot move, use Style,
+        or attack structures; unit's area-of-effect
+        Specials cannot be triggered, and after-combat
+        movement effects do not occur. If unit uses
+        Cadenza on foe that is within range of another
+        Cadenza effect, Cadenza is treated as if having
+        been triggered, including the other effect.
+        Only highest value applied; does not stack.
+        Does not trigger when affected by effects of
+        Foresight Snare or traps in Aether Raids.
+        Cadenza can be used only once per turn for
+        player team in Summoner Duels. Does not
+        trigger in Pawns of Loki.
+    SEARCH:
+      - 後始末4
+      - 乘勝追擊4
+      - 乘胜追击4
+      - Decisive Strike 4
   復讐:
     .:
       - 復讐
@@ -158194,6 +158830,289 @@ MSID - Skill:
         【Deep Wounds】
         Unit's HP cannot be healed through its
         next action.
+  暗き妖艶の斧:
+    .:
+      - 暗き妖艶の斧
+      - 黑暗妖豔之斧
+      - 黑暗妖艳之斧
+      - Doting Axe
+    H:
+      - |-
+        $a【再移動（マス間の距離＋１、最大４）】を発動可能
+        奥義が発動しやすい（発動カウント－１）
+
+        ターン開始時、自分と周囲２マス以内の味方の
+        奥義発動カウント－１
+
+        自軍ターン開始時、および、敵軍ターン開始時、
+        自分と周囲２マス以内の味方に【真奮激】、
+        「戦闘中、敵の奥義以外のスキルによる
+        　「ダメージを◯◯％軽減」を半分無効
+        　（無効にする数値は端数切捨て）
+        　（範囲奥義を除く）」を付与（１ターン）
+
+        範囲奥義が発動した時、与えるダメージ＋２５
+
+        戦闘中、攻撃、速さ、守備、魔防＋１５、
+        与えるダメージ＋○（最低２５、範囲奥義を除く）
+        （○は、敵とその周囲２マス以内の敵の
+        　強化を除く【有利な状態】と
+        　弱化を除く【不利な状態異常】の数×３）、
+        受けるダメージ－１５（範囲奥義を除く）、
+        さらに、敵の奥義による攻撃で
+        受けるダメージ－１５（範囲奥義を除く）
+
+        下記の【スタイル・射程＋】を使用可能
+        ―――【スタイル・射程＋】：ボルトアクス―――
+        ２マス離れた敵を攻撃可能（隣の敵は攻撃不可）
+
+        戦闘中、ダメージ＋１０（範囲奥義を除く）、
+        敵の守備か魔防の低い方でダメージ計算（範囲奥義を除く）
+        このスタイルは１ターン１回のみ使用可能
+        ―――――――――――――――――――――――
+
+        【再移動（マス間の距離＋１、最大４）】
+        自分から攻撃、補助、地形破壊の行動をした後、
+        直後に移動できる
+
+        移動できる距離は、
+        上記の行動前の移動前と移動後のマスの距離＋１
+        （最大４）
+
+        【真奮激】
+        戦闘中、攻撃、速さ、守備、魔防が、攻撃した側の
+        移動前と移動後のマスの距離×２だけ増加（最大８）
+
+        【スタイル・射程＋】
+        画面下の「スタイルボタン」で、スタイルを使用可能
+
+        スタイルの状態は、スキル所有者の行動時にのみ有効
+        自分がダブル状態の時、または
+        スタイルを持つスキルを複数装備している時、
+        スタイルは無効となる
+
+        【防壁】の効果を発動している敵の周囲○マス以内を
+        通過できない（すり抜けを持つ場合は無効）
+        （○は、スタイル使用時に攻撃可能となる距離）
+        下記のいずれかの条件を満たしている時、反撃を受ける
+        （条件Ａ：敵が重装、かつ、敵の射程が
+        　　　　　「スタイル使用前の自分の射程」と同じ時
+        　条件Ｂ：敵が「距離に関係なく反撃」を持つ時
+        　条件Ｃ：敵の射程が自分と敵の距離と同じ時）
+        戦闘後移動スキルは無効
+        スキル効果の射程の判定は、
+        「スタイル使用前の自分の射程」で行う
+      - |-
+        $a可發動【再移動（格子間的距離＋１，最大４）】
+        容易發動奧義（發動計量－１）
+
+        回合開始時，自己和周圍２格內的我方單位
+        奧義發動計量－１
+
+        我軍回合及敵軍回合開始時，
+        賦予自己和周圍２格內的我方【真奮激】、
+        「戰鬥中使敵人奧義相關技能以外的
+        　『傷害降低◯◯％』效果減少一半
+        　（計算效果時，小數點後無條件捨去）
+        　（範圍奧義除外）」的效果（１回合）
+
+        發動範圍奧義時，給予的傷害＋２５
+
+        戰鬥中的攻擊、速度、防守、魔防＋１５，
+        給予的傷害＋○（最少２５，範圍奧義除外）
+        （○的數值為：敵人與其周圍２格內的敵人受到的
+        　強化以外【有利的狀態】及
+        　弱化以外【不利的異常狀態】數量×３），
+        所受傷害－１５（範圍奧義除外），
+        受到敵人奧義攻擊的傷害再－１５（範圍奧義除外）
+
+        可使用下述的【戰法・射程＋】
+        ――――【戰法・射程＋】：閃雷斧――――
+        可攻擊與自己相距２格的敵人（無法攻擊相鄰的敵人）
+
+        戰鬥中造成的傷害＋１０（範圍奧義除外），
+        以敵人的防守及魔防中較低方計算傷害（範圍奧義除外）
+        此戰法１回合僅可使用１次
+        ――――――――――――――――――――
+
+        【再移動（格子間的距離＋１，最大４）】
+        由自己發動攻擊、輔助及破壞地形的行動後，
+        可馬上移動
+
+        可移動的範圍為
+        上述行動前的移動前與移動後的格子距離＋１
+        （最大４）
+
+        【真奮激】
+        戰鬥中的攻擊、速度、防守、魔防提升
+        （提升數值為：
+        　攻擊方移動前與移動後的格子距離×２（最大８））
+
+        【戰法・射程＋】
+        點觸畫面下方的「戰法按鈕」，即可使用戰法
+
+        戰法狀態僅在技能持有者行動時有效
+        若自身處於雙人組合狀態，
+        或裝備多個持有戰法的技能，
+        戰法將無效
+
+        敵人發動【防護屏障】效果時，無法穿越
+        其周圍○格以內的格子（若持有穿越則無效）
+        （○的數值為：使用戰法時可攻擊的距離）
+        滿足下列任一條件時，將受到反擊
+        （條件Ａ：敵人為重裝，且敵人射程
+        　　　　　和「使用戰法前的自己射程」相同時
+        　條件Ｂ：敵人擁有「可無視距離進行反擊」時
+        　條件Ｃ：敵人射程和自己與敵人的距離相同時）
+        戰鬥後移動技能會無效
+        技能效果的射程判定視為
+        「使用戰法前的自己射程」
+      - |-
+        $a可发动【再移动（格子间的距离＋１，最大４）】
+        容易发动奥义（发动计量－１）
+
+        回合开始时，自己和周围２格内的我方单位
+        奥义发动计量－１
+
+        我军回合及敌军回合开始时，
+        赋予自己和周围２格内的我方【真奋激】、
+        「战斗中使敌人奥义相关技能以外的
+        　『伤害降低◯◯％』效果减少一半
+        　（计算效果时，小数点后无条件舍去）
+        　（范围奥义除外）」的效果（１回合）
+
+        发动范围奥义时，给予的伤害＋２５
+
+        战斗中的攻击、速度、防守、魔防＋１５，
+        给予的伤害＋○（最少２５，范围奥义除外）
+        （○的数值为：敌人与其周围２格内的敌人受到的
+        　强化以外【有利的状态】及
+        　弱化以外【不利的异常状态】数量×３），
+        所受伤害－１５（范围奥义除外），
+        受到敌人奥义攻击的伤害再－１５（范围奥义除外）
+
+        可使用下述的【战法・射程＋】
+        ――――【战法・射程＋】：闪雷斧――――
+        可攻击与自己相距２格的敌人（无法攻击相邻的敌人）
+
+        战斗中造成的伤害＋１０（范围奥义除外），
+        以敌人的防守及魔防中较低方计算伤害（范围奥义除外）
+        此战法１回合仅可使用１次
+        ――――――――――――――――――――
+
+        【再移动（格子间的距离＋１，最大４）】
+        由自己发动攻击、辅助及破坏地形的行动后，
+        可马上移动
+
+        可移动的范围为
+        上述行动前的移动前与移动后的格子距离＋１
+        （最大４）
+
+        【真奋激】
+        战斗中的攻击、速度、防守、魔防提升
+        （提升数值为：
+        　攻击方移动前与移动后的格子距离×２（最大８））
+
+        【战法・射程＋】
+        点触画面下方的「战法按钮」，即可使用战法
+
+        战法状态仅在技能持有者行动时有效
+        若自身处于双人组合状态，
+        或装备多个持有战法的技能，
+        战法将无效
+
+        敌人发动【防护屏障】效果时，无法穿越
+        其周围○格以内的格子（若持有穿越则无效）
+        （○的数值为：使用战法时可攻击的距离）
+        满足下列任一条件时，将受到反击
+        （条件Ａ：敌人为重装，且敌人射程
+        　　　　　和「使用战法前的自己射程」相同时
+        　条件Ｂ：敌人拥有「可无视距离进行反击」时
+        　条件Ｃ：敌人射程和自己与敌人的距离相同时）
+        战斗后移动技能会无效
+        技能效果的射程判定视为
+        「使用战法前的自己射程」
+      - |-
+        $aEnables【Canto (Dist. +1; Max ４)】.
+        Accelerates Special trigger (cooldown count-1).
+
+        At start of turn, grants Special cooldown
+        count-1 to unit and allies within 2 spaces
+        of unit.
+
+        At start of player phase or enemy phase,
+        grants【Truly Incited】and "reduces the
+        percentage of foe's non-Special 'reduce
+        damage by X%' skills by 50% during combat
+        (excluding area-of-effect Specials)" to unit
+        and allies within 2 spaces of unit for 1 turn.
+
+        Unit deals +25 damage when area-of-effect
+        Special triggers.
+
+        Grants Atk/Spd/Def/Res+15 to unit, unit deals
+        +X damage (X = number of Bonus effects and
+        Penalty effects active on target and any foe
+        within 2 spaces of target, excluding stat
+        bonuses and stat penalties, × 3; excluding
+        area-of-effect Specials; min 25), reduces
+        damage from foe's attacks by 15 (excluding
+        area-of-effect Specials), and reduces damage
+        from foe's Specials by an additional 15 during
+        combat (excluding area-of-effect Specials).
+
+        Unit can use the following【Range+ Style】:
+        ――――――――― Bolt Axe Style ――――――――
+        Unit can attack foes 2 spaces away (unit
+        cannot attack adjacent foes).
+
+        Unit deals +10 damage (excluding
+        area-of-effect Specials) and calculates
+        damage using the lower of foe's Def or Res
+        during combat (excluding area-of-effect
+        Specials). This Style can be used only once
+        per turn.
+        ―――――――――――――――――――――――――
+
+        【Canto (Dist. +1; Max ４)】
+        After an attack, Assist skill, or structure
+        destruction, unit can move spaces = number
+        of spaces from start position to end position
+        of unit before the above, +1. (Max ４.)
+
+        【Truly Incited】
+        Grants bonus to Atk/Spd/Def/Res during
+        combat = number of spaces from start
+        position to end position of whoever
+        initiated combat × 2 (max 8).
+
+        【Range+ Style】
+        Change Style using the Style button at the
+        bottom of the screen.
+
+        A unit's Style is only active when that unit
+        is taking an action. Style use is disabled when
+        unit is deployed using Pair Up or when unit is
+        equipped with multiple skills that have a Style.
+
+        Cannot move through spaces within X spaces
+        of foe that has triggered the Bulwark effect
+        (does not apply if unit has a Pass skill;
+        X = unit's Range when using this Style).
+        Unit suffers a counterattack if any of the
+        following conditions are met: foe is armored
+        with Range = unit's Range prior to using this
+        Style, foe can counterattack regardless of
+        unit's range, or foe's Range is the same as the
+        distance between unit and foe. After-combat
+        movement effects do not occur. Skill effect's
+        Range is treated as the unit's Range prior to
+        using this Style.
+    SEARCH:
+      - 暗き妖艶の斧
+      - 黑暗妖豔之斧
+      - 黑暗妖艳之斧
+      - Doting Axe
   暗器の技量1:
     .:
       - 暗器の技量１
@@ -158635,6 +159554,220 @@ MSID - Skill:
       - 暗夜的龍石
       - 暗夜的龙石
       - Dusk Dragonstone
+  暗夜爆砕陣:
+    .:
+      - 暗夜爆砕陣
+      - 暗夜爆破陣
+      - 暗夜爆破阵
+      - Dark Inferno
+    H:
+      - |-
+        $a奥義発動可能状態で、
+        自分から攻撃した時、戦闘前、特定範囲の敵に
+        （自分の攻撃－敵の守備ｏｒ魔防）×１．５のダメージ
+
+        ターン開始時、自分に【迅走】を付与、
+        最も近い敵とその周囲２マス以内の敵に
+        【パニック】、【不和】を付与
+        （敵の次回行動終了まで）、
+        最も近い敵のマスとその周囲２マスのマスに
+        【天脈・瘴気】を付与（１ターン）
+
+        ターン開始時スキル発動後、
+        自分の【不利な状態異常】を解除
+        （同タイミングで付与される
+        　【不利な状態異常】は解除されない）
+
+        戦闘中、受けた攻撃のダメージを４０％軽減
+        （範囲奥義を除く）、
+        【神速追撃：ダメージ○％】が発動した時に
+        ○が９９以下であれば１００とする
+
+        下記のいずれかの条件を満たしている時、
+        戦闘中、最初の追撃のダメージ＋速さの６０％
+        （条件Ａ：この戦闘で範囲奥義を発動済みの時
+        　条件Ｂ：戦闘開始時に奥義発動可能状態の時
+        　条件Ｃ：自分が【再攻撃】した時）
+
+        奥義を発動した戦闘後、
+        戦闘相手を中心とした縦３×横３マスの敵に
+        【パニック】、【不和】を付与
+        （敵の次回行動終了まで）、
+        戦闘相手を中心とした縦３×横３マスのマスに
+        【天脈・瘴気】を付与（１ターン）
+
+        【迅走】
+        移動＋２（１ターン、同系統効果重複時、最大値適用）
+
+        【パニック】
+        強化を＋ではなく－とする状態異常
+
+        【不和】
+        戦闘中、攻撃、速さ、守備、魔防が
+        周囲２マス以内の味方の数（上限３）＋２だけ減少
+
+        【天脈・瘴気】
+        付与されたマスに入る者は以下の効果を受ける
+
+        敵は、戦闘中、攻撃、速さ、守備、魔防－５、
+        強化の＋が無効になる
+      - |-
+        $a若為可發動奧義的狀態，
+        由自己發動攻擊時，於戰鬥前，對特定範圍內的敵人
+        給予（自己的攻擊－敵人的防守ｏｒ魔防）×１．５倍的傷害
+
+        回合開始時，賦予自己【快跑】的效果，
+        為離自己最近的敵人與其周圍２格內的敵人
+        附加【慌亂】、【不和】的異常狀態
+        （直到敵人下次行動結束），
+        賦予離自己最近的敵人的格子和其周圍２格的格子
+        【天脈・瘴氣】的效果（１回合）
+
+        發動回合開始技能後，
+        解除自己的【不利的異常狀態】
+        （無法解除同一時間賦予的
+        　【不利的異常狀態】）
+
+        將戰鬥中受到的攻擊傷害降低４０％
+        （範圍奧義除外），
+        發動【神速追擊：傷害○％】時，
+        若○的數值為９９以下，將以１００計算
+
+        滿足下列任一條件時，
+        戰鬥中的初次追擊傷害＋（速度×６０％）
+        （條件Ａ：在此次戰鬥已發動範圍奧義時
+        　條件Ｂ：戰鬥開始時為可發動奧義的狀態時
+        　條件Ｃ：自己已進行【再次攻擊】時）
+
+        在發動奧義的戰鬥後，
+        為位於戰鬥對手縱向３格×橫向３格內的敵人
+        附加【慌亂】、【不和】的異常狀態
+        （直到敵人下次行動結束），
+        賦予位於戰鬥對手縱向３格×橫向３格的格子
+        【天脈・瘴氣】的效果（１回合）
+
+        【快跑】
+        移動＋２（１回合，若有多個相同系統效果，僅取最大值）
+
+        【慌亂】
+        強化狀態由＋轉－的異常狀態
+
+        【不和】
+        戰鬥中的攻擊、速度、防守、魔防下降
+        （下降數值為：周圍２格內的我方人數（上限３）＋２）
+
+        【天脈・瘴氣】
+        進入被賦予此效果的格子中的對象會受到以下效果
+
+        敵人在戰鬥中的攻擊、速度、防守、魔防－５，
+        抵銷＋強化狀態
+      - |-
+        $a若为可发动奥义的状态，
+        由自己发动攻击时，于战斗前，对特定范围内的敌人
+        给予（自己的攻击－敌人的防守ｏｒ魔防）×１．５倍的伤害
+
+        回合开始时，赋予自己【快跑】的效果，
+        为离自己最近的敌人与其周围２格内的敌人
+        附加【慌乱】、【不和】的异常状态
+        （直到敌人下次行动结束），
+        赋予离自己最近的敌人的格子和其周围２格的格子
+        【天脉・瘴气】的效果（１回合）
+
+        发动回合开始技能后，
+        解除自己的【不利的异常状态】
+        （无法解除同一时间赋予的
+        　【不利的异常状态】）
+
+        将战斗中受到的攻击伤害降低４０％
+        （范围奥义除外），
+        发动【神速追击：伤害○％】时，
+        若○的数值为９９以下，将以１００计算
+
+        满足下列任一条件时，
+        战斗中的初次追击伤害＋（速度×６０％）
+        （条件Ａ：在此次战斗已发动范围奥义时
+        　条件Ｂ：战斗开始时为可发动奥义的状态时
+        　条件Ｃ：自己已进行【再次攻击】时）
+
+        在发动奥义的战斗后，
+        为位于战斗对手纵向３格×横向３格内的敌人
+        附加【慌乱】、【不和】的异常状态
+        （直到敌人下次行动结束），
+        赋予位于战斗对手纵向３格×横向３格的格子
+        【天脉・瘴气】的效果（１回合）
+
+        【快跑】
+        移动＋２（１回合，若有多个相同系统效果，仅取最大值）
+
+        【慌乱】
+        强化状态由＋转－的异常状态
+
+        【不和】
+        战斗中的攻击、速度、防守、魔防下降
+        （下降数值为：周围２格内的我方人数（上限３）＋２）
+
+        【天脉・瘴气】
+        进入被赋予此效果的格子中的对象会受到以下效果
+
+        敌人在战斗中的攻击、速度、防守、魔防－５，
+        抵消＋强化状态
+      - |-
+        $aIf unit's Special is ready, before combat this
+        unit initiates, foes in an area near target take
+        damage equal to 1.5 × (unit's Atk minus foe's
+        Def or Res).
+
+        At the start of turn, grants【Gallop】to unit,
+        inflicts【Panic】and【Discord】on closest
+        foes and any foe within 2 spaces of those
+        foes through their next actions, and applies
+        【Divine Vein (Haze)】on closest foes' spaces
+        and on each space within 2 spaces of those
+        spaces for 1 turn.
+
+        After start-of-turn skills trigger, neutralizes any
+        Penalty on unit (excludes Penalty effects
+        being applied at the same time).
+
+        Reduces damage from foe's attacks during
+        combat by 40% (excluding area-of-effect
+        Specials) and if Potent Follow X% has
+        triggered and X ≤ 99, then X = 100.
+
+        If unit's Special triggered before this combat
+        or is ready at start of combat, or if unit
+        triggered Cadenza, unit's first follow-up attack
+        deals damage = 60% of unit's Spd during
+        combat.
+
+        After combat, if unit's Special triggered,
+        inflicts【Panic】and【Discord】on foes
+        within 3 rows and 3 columns centered on
+        target through their next actions and applies
+        【Divine Vein (Haze)】to spaces within 3 rows
+        and 3 columns centered on target for 1 turn.
+
+        【Gallop】
+        Unit can move 2 extra spaces (that turn only;
+        only highest value applied; does not stack).
+
+        【Panic】
+        Converts bonuses on unit into penalties.
+
+        【Discord】
+        Inflicts Atk/Spd/Def/Res-X on unit during
+        combat (X = 2 + number of allies within
+        2 spaces of unit; max 5).
+
+        【Divine Vein (Haze)】
+        Applies the following effects on space:
+        Inflicts Atk/Spd/Def/Res-5 on foe and
+        neutralizes foe's bonuses during combat.
+    SEARCH:
+      - 暗夜爆砕陣
+      - 暗夜爆破陣
+      - 暗夜爆破阵
+      - Dark Inferno
   暗夜竜のブレス:
     .:
       - 暗夜竜のブレス
@@ -239786,6 +240919,125 @@ MSID - Skill:
         another action when triggered, status effects
         like Share Spoils, or effects that grant unit
         another action if an Assist skill is used.
+  紋章カミラ:
+    H:
+      - |-
+        $a奥義発動時、奥義発動カウント最大値×４を
+        奥義ダメージに加算（範囲奥義を除く）
+
+        【跳躍飛翔】が可能
+
+        ターン開始時、自分に「移動＋１」（重複しない）、
+        「自分が移動可能な地形を平地のように移動可能」
+        を付与（１ターン）
+
+        ターン開始時スキル発動後、
+        自分の【不利な状態異常】を解除
+        （同タイミングで付与される
+        　【不利な状態異常】は解除されない）
+
+        下記のいずれかの条件を満たしている時、
+        戦闘中、攻撃、速さ＋５
+        （条件Ａ：敵が歩行、重装の時
+        　条件Ｂ：自分または敵の周囲２マス以内に
+        　下記のいずれかのマスがある時
+        　・天脈が付与されたマス
+        　・防御地形のマス
+        　・飛行が侵入可能かつそれ以外の移動タイプが
+        　　平地のように移動できない地形のマス
+        　　（侵入不可を含む））
+
+        【跳躍飛翔】
+        下記のマスを平地のように通過可能
+        （自分が進入不可、かつ、飛行が進入可能なマスで、
+        　そのマスが連続していないマス）
+      - |-
+        $a發動奧義時，增加奧義發動計量最大值×４的奧義傷害
+        （範圍奧義除外）
+
+        可【跳躍飛翔】
+
+        回合開始時，賦予自己「移動＋１」（不可累計）、
+        「可在自己能移動的地形如在平地般移動」的效果
+        （１回合）
+
+        發動回合開始技能後，
+        解除自己的【不利的異常狀態】
+        （無法解除同一時間賦予的
+        　【不利的異常狀態】）
+
+        滿足下列任一條件時，
+        戰鬥中的攻擊及速度＋５
+        （條件Ａ：敵人為步行、重裝時
+        　條件Ｂ：自己或敵人周圍２格以內
+        　有下述的任一格子時
+        　・被賦予天脈的格子
+        　・防禦地形的格子
+        　・飛行能夠進入且其他的移動方式
+        　　無法如在平地般移動的地形格子
+        　　（包括無法進入的格子））
+
+        【跳躍飛翔】
+        可如在平地般穿過下述格子
+        （自己無法進入，且飛行單位可進入的格子，
+        　且該格子未與同類格子相鄰）
+      - |-
+        $a发动奥义时，增加奥义发动计量最大值×４的奥义伤害
+        （范围奥义除外）
+
+        可【跳跃飞翔】
+
+        回合开始时，赋予自己「移动＋１」（不可累计）、
+        「可在自己能移动的地形如在平地般移动」的效果
+        （１回合）
+
+        发动回合开始技能后，
+        解除自己的【不利的异常状态】
+        （无法解除同一时间赋予的
+        　【不利的异常状态】）
+
+        满足下列任一条件时，
+        战斗中的攻击及速度＋５
+        （条件Ａ：敌人为步行、重装时
+        　条件Ｂ：自己或敌人周围２格以内
+        　有下述的任一格子时
+        　・被赋予天脉的格子
+        　・防御地形的格子
+        　・飞行能够进入且其他的移动方式
+        　　无法如在平地般移动的地形格子
+        　　（包括无法进入的格子））
+
+        【跳跃飞翔】
+        可如在平地般穿过下述格子
+        （自己无法进入，且飞行单位可进入的格子，
+        　且该格子未与同类格子相邻）
+      - |-
+        $aWhen Special triggers, boosts damage by
+        unit's max Special cooldown count value × 4
+        (excluding area-of-effect Specials).
+
+        Enables【Leap】.
+
+        At start of turn, grants "unit can move 1 extra
+        space (does not stack)" and "unit cannot be
+        slowed by terrain (does not apply to
+        impassable terrain)" to unit for 1 turn.
+
+        After start-of-turn skills trigger, neutralizes any
+        Penalty on unit (excludes Penalty effects being
+        applied at the same time).
+
+        If foe is infantry or armored, or if any space
+        within 2 spaces of unit or foe has a Divine Vein
+        effect applied, is defensive terrain, or counts as
+        difficult or impassable terrain for units other
+        than flying, grants Atk/Spd+5 during combat.
+
+        【Leap】
+        Unit can move through spaces that are
+        normally impassable by unit and passable
+        by flying units, as long as those spaces are not
+        contiguous.
   紋章カムイ女:
     H:
       - |-
@@ -267827,6 +269079,144 @@ MSID - Skill:
       - 居高臨下
       - 居高临下
       - Trample
+  見下す者・滑空:
+    .:
+      - 見下す者・滑空
+      - 居高臨下・滑翔
+      - 居高临下・滑翔
+      - Trample Drift
+    H:
+      - |-
+        自分から攻撃した時、または、
+        戦闘開始時、敵のＨＰが７５％以上の時、
+        戦闘中、攻撃、速さ＋１０、
+        与えるダメージ＋７
+        （範囲奥義を含む（巨影の範囲奥義は除く））、
+        最初に受けた攻撃と２回攻撃のダメージ－７、かつ
+        下記のいずれかの条件を満たしている時、
+        戦闘中、さらに、攻撃、速さ＋２、
+        与えるダメージ＋５
+        （範囲奥義を含む（巨影の範囲奥義は除く））
+        （条件Ａ：敵が歩行、重装の時
+        　条件Ｂ：自分または敵の周囲２マス以内に
+        　下記のいずれかのマスがある時
+        　・天脈が付与されたマス
+        　・防御地形のマス
+        　・飛行が侵入可能かつそれ以外の移動タイプが
+        　　平地のように移動できない地形のマス
+        　　（侵入不可を含む））
+
+        自分から攻撃した時、
+        追撃可能なら自分の攻撃の直後に追撃を行う
+
+        自分から攻撃していて
+        移動後のマスが移動前と異なる時、
+        装備している奥義によって異なる効果を発動
+        （・範囲奥義なら、
+        　戦闘前（範囲奥義発動前）に奥義発動カウント－１
+        　（巨影の範囲奥義を除く）
+        　・範囲奥義を除く、攻撃時に発動する奥義なら、
+        　戦闘中、自分の最初の攻撃前に奥義発動カウント－１）
+      - |-
+        由自己發動攻擊時，
+        或戰鬥開始時，若敵人的ＨＰ為７５％以上，
+        戰鬥中的攻擊及速度＋１０，
+        給予的傷害＋７
+        （包括範圍奧義（巨影的範圍奧義除外）），
+        將戰鬥中一開始受到的攻擊和攻擊２次的傷害－７，
+        且滿足下列任一條件時，
+        戰鬥中的攻擊及速度再＋２，
+        給予的傷害再＋５
+        （包括範圍奧義（巨影的範圍奧義除外））
+        （條件Ａ：敵人為步行、重裝時
+        　條件Ｂ：自己或敵人周圍２格以內
+        　有下述的任一格子時
+        　・被賦予天脈的格子
+        　・防禦地形的格子
+        　・飛行能夠進入且其他的移動方式
+        　　無法如在平地般移動的地形格子
+        　　（包括無法進入的格子））
+
+        由自己發動攻擊時，
+        若可進行追擊，則會在自己攻擊後立刻進行追擊
+
+        由自己發動攻擊，
+        且移動後的格子與移動前不同時，
+        依照裝備的奧義發動不同效果
+        （・裝備範圍奧義時：
+        　戰鬥前（範圍奧義發動前）奧義發動計量－１
+        　（巨影的範圍奧義除外）
+        　・裝備有在攻擊時發動的奧義（範圍奧義除外）時：
+        　戰鬥中，自己在初次攻擊前奧義發動計量－１）
+      - |-
+        由自己发动攻击时，
+        或战斗开始时，若敌人的ＨＰ为７５％以上，
+        战斗中的攻击及速度＋１０，
+        给予的伤害＋７
+        （包括范围奥义（巨影的范围奥义除外）），
+        将战斗中一开始受到的攻击和攻击２次的伤害－７，
+        且满足下列任一条件时，
+        战斗中的攻击及速度再＋２，
+        给予的伤害再＋５
+        （包括范围奥义（巨影的范围奥义除外））
+        （条件Ａ：敌人为步行、重装时
+        　条件Ｂ：自己或敌人周围２格以内
+        　有下述的任一格子时
+        　・被赋予天脉的格子
+        　・防御地形的格子
+        　・飞行能够进入且其他的移动方式
+        　　无法如在平地般移动的地形格子
+        　　（包括无法进入的格子））
+
+        由自己发动攻击时，
+        若可进行追击，则会在自己攻击后立刻进行追击
+
+        由自己发动攻击，
+        且移动后的格子与移动前不同时，
+        依照装备的奥义发动不同效果
+        （・装备范围奥义时：
+        　战斗前（范围奥义发动前）奥义发动计量－１
+        　（巨影的范围奥义除外）
+        　・装备有在攻击时发动的奥义（范围奥义除外）时：
+        　战斗中，自己在初次攻击前奥义发动计量－１）
+      - |-
+        If unit initiates combat or if foe's HP ≥ 75%
+        at start of combat, grants Atk/Spd+10 to unit,
+        unit deals +7 damage (including area-of-effect
+        Specials; excluding Røkkr area-of-effect
+        Specials), and reduces damage from foe's first
+        attack by 7 during combat ("first attack"
+        normally means only the first strike; for effects
+        that grant "unit attacks twice," it means the first
+        and second strikes), and also, if foe is infantry
+        or armored, or if any space within 2 spaces of
+        unit or foe has a Divine Vein effect applied, is
+        defensive terrain, or counts as difficult or
+        impassable terrain for units other than flying,
+        grants an additional Atk/Spd+2 to unit and unit
+        deals +5 damage during combat (including
+        area-of-effect Specials; excluding Røkkr
+        area-of-effect Specials).
+
+        If unit initiates combat, unit can make a
+        follow-up attack before foe can counterattack.
+
+        If unit initiates combat after moving to a
+        different space, triggers the following effects
+        depending on unit's equipped Special: if
+        unit has an area-of-effect Special equipped,
+        grants Special cooldown count-1 to unit
+        before Special triggers before combat
+        (excluding Røkkr area-of-effect Specials);
+        if unit has a Special that triggers when unit
+        attacks (excluding area-of-effect Specials),
+        grants Special cooldown count-1 to unit before
+        unit's first attack during combat.
+    SEARCH:
+      - 見下す者･滑空
+      - 居高臨下･滑翔
+      - 居高临下･滑翔
+      - Trample Drift
   見切り・反撃不可1:
     .:
       - 見切り・反撃不可１
@@ -323887,13 +325277,11 @@ MSID - Skill:
         Change Style using the Style button at the
         bottom of the screen.
 
-        A unit's Style is only active when that unit is
-        taking an action. If unit is deployed using
-        Pair Up or is equipped with skills (excluding
-        status effects) that can trigger other Styles,
-        this arcane weapon's Style does not take
-        effect (the Styles of the other skills can
-        still be triggered).
+        A unit's Style is only active when that unit
+        is taking an action. This arcane weapon's Style
+        is disabled when unit is deployed using Pair Up
+        or when unit is equipped with skills (excluding
+        status effects) that have a Style.
 
         Cannot move through spaces within X spaces
         of foe that has triggered the Bulwark effect
@@ -326738,13 +328126,11 @@ MSID - Skill:
         Change Style using the Style button at the
         bottom of the screen.
 
-        A unit's Style is only active when that unit is
-        taking an action. If unit is deployed using
-        Pair Up or is equipped with skills (excluding
-        status effects) that can trigger other Styles,
-        this arcane weapon's Style does not take
-        effect (the Styles of the other skills can
-        still be triggered).
+        A unit's Style is only active when that unit
+        is taking an action. This arcane weapon's Style
+        is disabled when unit is deployed using Pair Up
+        or when unit is equipped with skills (excluding
+        status effects) that have a Style.
 
         Cannot move through spaces within X spaces
         of foe that has triggered the Bulwark effect
@@ -351456,6 +352842,17 @@ MPID - Person:
       - 娜琪
       - 娜琪
       - Nagi
+    VOICE:
+      - 島本須美
+      - 島本須美(Sumi Shimamoto)
+      - 岛本须美(Sumi Shimamoto)
+      - Colleen O'Shaughnessey
+  ナギEX01:
+    ILLUST:
+      - ひと和
+      - ひと和(Hitowa)
+      - ひと和(Hitowa)
+      - Hitowa (ひと和)
     VOICE:
       - 島本須美
       - 島本須美(Sumi Shimamoto)
@@ -376210,9 +377607,9 @@ MPID - Person:
       - Fading Shadow
     ILLUST:
       - わいあっと
-      - わいあっと(Waiatto)
-      - わいあっと(Waiatto)
-      - Waiatto (わいあっと)
+      - わいあっと(Yat)
+      - わいあっと(Yat)
+      - Yat (わいあっと)
     SEARCH:
       - ゆーりす
       - 尤里斯
@@ -402868,6 +404265,52 @@ MPID - Person:
       - 加隈亜衣(Ai Kakuma)
       - 加隈亜衣(Ai Kakuma)
       - Tara Platt
+  紋章カミラ:
+    .:
+      - カミラ
+      - 卡美拉
+      - 卡美拉
+      - Camilla
+    H:
+      - |-
+        異なるエレオス大陸に顕現した紋章士のひとり。
+        「暗き妖艶の腕輪」に宿る。
+        （『ファイアーエムブレム　ｉｆ・エンゲージ』）
+      - |-
+        於另一個艾雷歐斯大陸顯現的紋章士之一。
+        寄宿於「黑暗妖豔的手鐲」中。
+        （登場作品：
+        　『ファイアーエムブレム　ｉｆ・ENGAGE』）
+      - |-
+        于另一个艾雷欧斯大陆显现的纹章士之一。
+        寄宿于「黑暗妖艳的手镯」中。
+        （登场作品：
+        　『ファイアーエムブレム　ｉｆ・ENGAGE』）
+      - |-
+        One of the Emblems who were summoned to
+        another Elyos. Resides in the Bracelet of the
+        Doting Sister. Appears in Fire Emblem Fates /
+        Fire Emblem Engage.
+    HONOR:
+      - 暗夜の紋章士
+      - 暗夜紋章士
+      - 暗夜纹章士
+      - Of Revelation
+    ILLUST:
+      - ゲソきんぐ
+      - ゲソきんぐ(Gesoking)
+      - ゲソきんぐ(Gesoking)
+      - Gesoking (ゲソきんぐ)
+    SEARCH:
+      - かみら
+      - 卡美拉
+      - 卡美拉
+      - Camilla
+    VOICE:
+      - 沢城みゆき
+      - 沢城みゆき(Miyuki Sawashiro)
+      - 沢城みゆき(Miyuki Sawashiro)
+      - Misty Lee
   紋章カムイ女:
     .:
       - カムイ
@@ -432696,6 +434139,17 @@ MDAID - Dress Accessory:
       - |-
         A red headband given by Ike. Its thick
         fabric soaks up plenty of sweat.
+  神将の鉢巻・金:
+    .:
+      - 神将の鉢巻・金
+      - 神將的頭帶・金
+      - 神将的头带・金
+      - Gold Vanguard's Band
+    H:
+      - 紋章士英雄カミラに勝利した証。
+      - 戰勝紋章士英雄卡美拉的證明。
+      - 战胜纹章士英雄卡美拉的证明。
+      - Proof of victory over Emblem Camilla.
   神祖の頭飾り:
     .:
       - 神祖の頭飾り
@@ -544102,6 +545556,92 @@ MID:
             Clear the Bound Hero Battle against Fiora &
             Farina on Lunatic or higher difficulty using
             only armored allies.
+    S202612HERO01:
+      A1:
+        .:
+          - 特殊：蘇る豪腕ガルシア突破
+          - 特殊:突破重新振作的力士賈西亞
+          - 特殊:突破重新振作的力士贾西亚
+          - Defeat Garcia
+        H:
+          - |-
+            アスク王国の王子アルフォンスを自軍に入れて、
+            大英雄戦・蘇る豪腕ガルシアをクリア。
+          - |-
+            將亞斯克王國的王子阿爾馮斯編入我軍，
+            過關大英雄戰・重新振作的力士賈西亞。
+          - |-
+            将亚斯克王国的王子阿尔冯斯编入我军，
+            过关大英雄战・重新振作的力士贾西亚。
+          - |-
+            Clear the Grand Hero Battle against Garcia:
+            Warrior Reborn with Alfonse: Prince of Askr
+            on your team.
+      A2:
+        H:
+          - |-
+            蘇る豪腕ガルシアを自軍に入れて、
+            大英雄戦・蘇る豪腕ガルシア
+            ルナティック以上をクリア。
+          - |-
+            將重新振作的力士賈西亞編入我軍，
+            過關大英雄戰・重新振作的力士賈西亞(超難以上)。
+          - |-
+            将重新振作的力士贾西亚编入我军，
+            过关大英雄战・重新振作的力士贾西亚(超难以上)。
+          - |-
+            Clear the Grand Hero Battle against Garcia:
+            Warrior Reborn on Lunatic or higher difficulty
+            with Garcia: Warrior Reborn on your team.
+      A3:
+        .:
+          - 特殊：蘇る豪腕ガルシア撃破
+          - 特殊:擊敗重新振作的力士賈西亞
+          - 特殊:击败重新振作的力士贾西亚
+          - Defeat Garcia
+        H:
+          - |-
+            アスク王国の王子アルフォンスで、
+            レベル４０以上の蘇る豪腕ガルシアを撃破。
+          - |-
+            以亞斯克王國的王子阿爾馮斯
+            擊敗等級40以上的重新振作的力士賈西亞。
+          - |-
+            以亚斯克王国的王子阿尔冯斯
+            击败等级40以上的重新振作的力士贾西亚。
+          - |-
+            Defeat Garcia: Warrior Reborn at level 40 or
+            higher with Alfonse: Prince of Askr.
+      A4:
+        H:
+          - |-
+            蘇る豪腕ガルシアで、
+            レベル４０以上の蘇る豪腕ガルシアを撃破。
+          - |-
+            以重新振作的力士賈西亞
+            擊敗等級40以上的重新振作的力士賈西亞。
+          - |-
+            以重新振作的力士贾西亚
+            击败等级40以上的重新振作的力士贾西亚。
+          - |-
+            Defeat Garcia: Warrior Reborn at level 40 or
+            higher with Garcia: Warrior Reborn.
+      A5:
+        H:
+          - |-
+            全員飛行の仲間で、
+            大英雄戦・蘇る豪腕ガルシア
+            ルナティック以上をクリア。
+          - |-
+            我軍全員為飛行，
+            過關大英雄戰・重新振作的力士賈西亞(超難以上)。
+          - |-
+            我军全员为飞行，
+            过关大英雄战・重新振作的力士贾西亚(超难以上)。
+          - |-
+            Clear the Grand Hero Battle against Garcia:
+            Warrior Reborn on Lunatic or higher difficulty
+            using only flying allies.
     S202612KINEN01:
       A1:
         .:
@@ -576006,6 +577546,11 @@ MID:
         - 薔薇風暴的到來
         - 蔷薇风暴的到来
         - Rose Tempest
+      202612R:
+        - 復刻・聖光の守護者たち
+        - 復刻・聖光的守護者們
+        - 复刻・圣光的守护者们
+        - "Revival: The Protectors"
   PRESENT:
     ACTIVE:
       EMPTY:
@@ -603246,6 +604791,17 @@ MID:
         - 芬布爾維特
         - 芬布尔维特
         - M & C Hero Battle
+    L0108:
+      .:
+        - カミラ
+        - 卡美拉
+        - 卡美拉
+        - Camilla
+      HONOR:
+        - 暗夜の紋章士
+        - 暗夜紋章士
+        - 暗夜纹章士
+        - Of Revelation
     MJOLNIR:
       .:
         - ミョルニル
@@ -605230,6 +606786,11 @@ MID:
       - 白銀使者們
       - 白银使者们
       - Snowy Feathers
+    PB338:
+      - 暗夜の紋章士
+      - 暗夜紋章士
+      - 暗夜纹章士
+      - Of Revelation
     PC001:
       - 一石二鳥
       - 一石二鳥
@@ -615567,6 +617128,11 @@ MID:
         - 技能篇３３７
         - 技能篇３３７
         - Skill Studies 337
+      PB338:
+        - スキル編３３８
+        - 技能篇３３８
+        - 技能篇３３８
+        - Skill Studies 338
       PC001:
         - 超難問１
         - 超難題１
@@ -651875,6 +653441,26 @@ MID:
                 Effective against colorless foes! Can
                 unleash a barrage of Specials as her
                 magic power steadily grows!
+      v1100c:
+        legend:
+          01:
+            紋章カミラ:
+              - |-
+                舞擁（まいあが）れ、暗夜の紋章士！突貫し、
+                強い範囲奥義と再攻撃で殲滅！初撃を耐える
+                敵にも威力を増した追撃を畳み掛け、葬る！
+              - |-
+                舞擁、暗夜紋章士！突襲並以強大的範圍奧義
+                及再次攻擊殲滅敵人！對能承受一開始的攻擊的
+                敵人，也能以增強威力的追擊將其葬送！
+              - |-
+                舞拥、暗夜纹章士！突袭并以强大的范围奥义
+                及再次攻击歼灭敌人！对能承受一开始的攻击的
+                敌人，也能以增强威力的追击将其葬送！
+              - |-
+                Eradicates foes with her AOE Special
+                and Cadenza! Any still standing get
+                hit with a powerful follow-up attack!
   TITLE:
     ASK:
       NAME:
@@ -675524,6 +677110,11 @@ MID:
         - 忍法！忍術！忍者殺法！
         - 忍法！忍术！忍者杀法！
         - Ninja Techniques!
+      202612:
+        - 贈り物を受け取るがよい！
+        - 收下禮物吧！
+        - 收下礼物吧！
+        - "'Tis a Gift! It's Yours!"
     TITLE:
       - 投票大戦
       - 投票大戰
